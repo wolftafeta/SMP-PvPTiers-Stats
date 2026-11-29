@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T18:30:18+00:00",
+ "generated_at": "2026-11-29T18:31:11+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -2014,7 +2014,7 @@
   {
    "ign": "scariestdeez",
    "uuid": "69277c2f-b4ed-4916-a1e8-f7cdb245797a",
-   "tier": "LT2",
+   "tier": "LT3",
    "retired": false,
    "warns": 1.0,
    "pending_warns": 0.0,
@@ -2937,6 +2937,14 @@
   }
  ],
  "events": [
+  {
+   "id": 67,
+   "kind": "manual:tier",
+   "summary": "scariestdeez tier → LT3",
+   "actor": "tafetawolf",
+   "undone": false,
+   "at": "2026-11-29T18:30:25+00:00"
+  },
   {
    "id": 66,
    "kind": "manual:tier",
