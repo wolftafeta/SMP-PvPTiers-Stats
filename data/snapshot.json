@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T18:31:11+00:00",
+ "generated_at": "2026-11-29T18:41:12+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -2498,9 +2498,9 @@
      "points_delta": 3,
      "pending": false,
      "own_test": false,
-     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1576651535734014157",
-     "event_id": 65,
-     "at": "2026-11-29T17:30:19+00:00"
+     "link": "https://discord.com/channels/981948043903533176/990386505920954378/1576651264283115642",
+     "event_id": 68,
+     "at": "2026-11-29T18:40:26+00:00"
     }
    ],
    "purchases": []
@@ -2938,6 +2938,14 @@
  ],
  "events": [
   {
+   "id": 68,
+   "kind": "points",
+   "summary": "4-1 W wonexxY · +3 pts → 3",
+   "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-11-29T18:40:26+00:00"
+  },
+  {
    "id": 67,
    "kind": "manual:tier",
    "summary": "scariestdeez tier → LT3",
@@ -2958,7 +2966,7 @@
    "kind": "points",
    "summary": "4-1 W wonexxY · +3 pts → 3",
    "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
-   "undone": false,
+   "undone": true,
    "at": "2026-11-29T17:30:19+00:00"
   },
   {
