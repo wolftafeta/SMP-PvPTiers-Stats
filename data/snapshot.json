@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T17:00:15+00:00",
+ "generated_at": "2026-11-29T17:20:34+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -715,11 +715,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 21,
+   "points": 22,
    "points_spent": 0,
-   "total_points": 21,
+   "total_points": 22,
    "points_record": {
-    "wins": 8,
+    "wins": 9,
     "losses": 0
    },
    "warns_record": {
@@ -862,6 +862,23 @@
      "link": null,
      "event_id": 48,
      "at": "2026-11-21T11:00:00+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-3",
+     "won": true,
+     "opponent": "Rixenya",
+     "opponent_tier": null,
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 1,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1576629685872361513",
+     "event_id": 64,
+     "at": "2026-11-29T16:03:30+00:00"
     }
    ],
    "purchases": []
@@ -1473,6 +1490,28 @@
    "purchases": []
   },
   {
+   "ign": "MeowMeowJavaiv",
+   "uuid": "d80b1c28-56a7-4925-baa5-84a7834011b5",
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [],
+   "purchases": []
+  },
+  {
    "ign": "MilanesaCyborg",
    "uuid": "68c99c91-b4a3-474d-8116-81d4bbbd886f",
    "tier": "LT2",
@@ -1542,11 +1581,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 2.0,
-   "points": 30,
+   "points": 31,
    "points_spent": 0,
-   "total_points": 30,
+   "total_points": 31,
    "points_record": {
-    "wins": 10,
+    "wins": 11,
     "losses": 0
    },
    "warns_record": {
@@ -1740,6 +1779,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1576275008635015311",
      "event_id": 57,
      "at": "2026-11-29T11:32:28+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-3",
+     "won": true,
+     "opponent": "MeowMeowJavaiv",
+     "opponent_tier": null,
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 1,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1576576381285048380",
+     "event_id": 63,
+     "at": "2026-11-29T12:31:42+00:00"
     }
    ],
    "purchases": []
@@ -1932,6 +1988,28 @@
      "event_id": 62
     }
    ]
+  },
+  {
+   "ign": "Rixenya",
+   "uuid": "edd4191c-acc8-4e27-9918-4facce4bb64f",
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [],
+   "purchases": []
   },
   {
    "ign": "scariestdeez",
@@ -2242,6 +2320,46 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1576263056659583004",
      "event_id": 56,
      "at": "2026-11-29T11:32:16+00:00"
+    }
+   ],
+   "purchases": []
+  },
+  {
+   "ign": "Tbotliam",
+   "uuid": "97169897-6448-4fc2-a8b5-8262cf9eab4d",
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 1
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [
+    {
+     "kind": "points",
+     "score": "0-4",
+     "won": false,
+     "opponent": "MeowMeowJavaiv",
+     "opponent_tier": null,
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1576576381285048380",
+     "event_id": 63,
+     "at": "2026-11-29T12:31:42+00:00"
     }
    ],
    "purchases": []
@@ -2779,6 +2897,22 @@
   }
  ],
  "events": [
+  {
+   "id": 64,
+   "kind": "test:fail",
+   "summary": "Rixenya · stays HT3",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-11-29T16:03:30+00:00"
+  },
+  {
+   "id": 63,
+   "kind": "test:fail",
+   "summary": "MeowMeowJavaiv · stays HT3",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-11-29T12:31:42+00:00"
+  },
   {
    "id": 62,
    "kind": "manual:shop",
