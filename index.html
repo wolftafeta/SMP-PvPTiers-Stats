@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PvPTiers Stats</title>
+<meta name="description" content="Live warns, defenses and HT3 points of the PvPTiers SMP high tiers.">
+<link rel="icon" href="https://cdn.discordapp.com/emojis/1409471512456462377.webp?size=96">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <img src="https://cdn.discordapp.com/emojis/1409471512456462377.webp?size=96" alt="" width="36" height="36">
+    <div>
+      <h1>PvPTiers SMP</h1>
+      <p id="updated" class="muted">loading…</p>
+    </div>
+  </div>
+  <nav class="tabs" role="tablist">
+    <button class="tab active" data-tab="warns">Warns</button>
+    <button class="tab" data-tab="points">HT3 points</button>
+    <button class="tab" data-tab="players">Players</button>
+    <button class="tab" data-tab="events">Recent</button>
+  </nav>
+</header>
+
+<main>
+  <section id="tab-warns" class="panel active">
+    <div class="toolbar">
+      <label class="check"><input type="checkbox" id="warns-retired"> show retired</label>
+      <span class="muted" id="warns-count"></span>
+    </div>
+    <div class="table-wrap">
+      <table id="warns-table">
+        <thead><tr><th>Player</th><th>Tier</th><th class="num">Warns</th><th class="num">Defenses</th><th class="num">Record</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="tab-points" class="panel">
+    <div class="toolbar"><span class="muted" id="points-count"></span></div>
+    <div class="table-wrap">
+      <table id="points-table">
+        <thead><tr><th>#</th><th>Player</th><th class="num">Points</th><th class="num">Spent</th><th class="num">Total</th><th class="num">Record</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="tab-players" class="panel">
+    <div class="toolbar">
+      <input type="search" id="search" placeholder="Search a player…" autocomplete="off">
+    </div>
+    <div id="player-list" class="cards"></div>
+  </section>
+
+  <section id="tab-events" class="panel">
+    <ul id="events" class="events"></ul>
+  </section>
+</main>
+
+<div id="modal" class="modal" hidden>
+  <div class="modal-card">
+    <button class="close" id="modal-close" aria-label="Close">×</button>
+    <div id="modal-body"></div>
+  </div>
+</div>
+
+<footer class="muted">
+  Data: <a id="api-link" href="data/snapshot.json">snapshot.json</a> · updates automatically after every result.
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
