@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T17:20:34+00:00",
+ "generated_at": "2026-11-29T17:31:05+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -2466,6 +2466,46 @@
    "purchases": []
   },
   {
+   "ign": "wonexxY",
+   "uuid": "011c1762-162c-4893-9758-e35022b3da1e",
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 3,
+   "points_spent": 0,
+   "total_points": 3,
+   "points_record": {
+    "wins": 1,
+    "losses": 0
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [
+    {
+     "kind": "points",
+     "score": "4-1",
+     "won": true,
+     "opponent": null,
+     "opponent_tier": null,
+     "test_tier": null,
+     "candidate_passed": null,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 3,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1576651535734014157",
+     "event_id": 65,
+     "at": "2026-11-29T17:30:19+00:00"
+    }
+   ],
+   "purchases": []
+  },
+  {
    "ign": "x_sweat_x",
    "uuid": "77c9efd3-66ba-4647-8db3-e28761ea8e18",
    "tier": "LT2",
@@ -2897,6 +2937,14 @@
   }
  ],
  "events": [
+  {
+   "id": 65,
+   "kind": "points",
+   "summary": "4-1 W wonexxY · +3 pts → 3",
+   "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-11-29T17:30:19+00:00"
+  },
   {
    "id": 64,
    "kind": "test:fail",
