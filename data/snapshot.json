@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T18:41:12+00:00",
+ "generated_at": "2026-11-30T11:19:13+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -2751,11 +2751,11 @@
   {
    "ign": "xzTito",
    "uuid": "75e0902d-8e37-4c78-bee9-b0a9da93f380",
-   "tier": "LT2",
+   "tier": "LT3",
    "retired": false,
    "warns": 0.0,
-   "pending_warns": 1.5,
-   "defenses": 2.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
    "points": 0,
    "points_spent": 0,
    "total_points": 0,
@@ -2937,6 +2937,14 @@
   }
  ],
  "events": [
+  {
+   "id": 69,
+   "kind": "test:demote",
+   "summary": "xzTito · LT2 → LT3 · warns/defenses reset",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-11-30T11:18:27+00:00"
+  },
   {
    "id": 68,
    "kind": "points",
