@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T11:19:13+00:00",
+ "generated_at": "2026-11-30T11:37:59+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -1801,6 +1801,28 @@
    "purchases": []
   },
   {
+   "ign": "P1vt05",
+   "uuid": "cdd116a3-ef11-47a0-809b-ca36b5b3de9c",
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [],
+   "purchases": []
+  },
+  {
    "ign": "Ranush",
    "uuid": "4045a48b-87a6-42ea-8901-026e70149e59",
    "tier": "LT2",
@@ -2009,6 +2031,46 @@
     "losses": 0
    },
    "fights": [],
+   "purchases": []
+  },
+  {
+   "ign": "RonaldoEgo",
+   "uuid": "2b9e8c26-531d-4edb-ae51-24d1e6fd059c",
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 3,
+   "points_spent": 0,
+   "total_points": 3,
+   "points_record": {
+    "wins": 1,
+    "losses": 0
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [
+    {
+     "kind": "points",
+     "score": "4-0",
+     "won": true,
+     "opponent": "P1vt05",
+     "opponent_tier": null,
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 3,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1576925056867500150",
+     "event_id": 70,
+     "at": "2026-11-30T11:37:12+00:00"
+    }
+   ],
    "purchases": []
   },
   {
@@ -2813,11 +2875,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 13,
+   "points": 16,
    "points_spent": 0,
-   "total_points": 13,
+   "total_points": 16,
    "points_record": {
-    "wins": 5,
+    "wins": 6,
     "losses": 0
    },
    "warns_record": {
@@ -2909,6 +2971,23 @@
      "link": null,
      "event_id": 51,
      "at": "2026-11-27T11:00:00+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-0",
+     "won": true,
+     "opponent": "P1vt05",
+     "opponent_tier": null,
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 3,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1576925056867500150",
+     "event_id": 70,
+     "at": "2026-11-30T11:37:12+00:00"
     }
    ],
    "purchases": []
@@ -2937,6 +3016,14 @@
   }
  ],
  "events": [
+  {
+   "id": 70,
+   "kind": "test:fail",
+   "summary": "P1vt05 · stays HT3",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-11-30T11:37:12+00:00"
+  },
   {
    "id": 69,
    "kind": "test:demote",
