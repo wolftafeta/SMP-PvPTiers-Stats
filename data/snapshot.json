@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T20:45:14+00:00",
+ "generated_at": "2026-12-01T22:40:58+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -1885,6 +1885,28 @@
    "purchases": []
   },
   {
+   "ign": "qPylix",
+   "uuid": "35c04d57-c78b-48aa-87c7-ffdd847b42fe",
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [],
+   "purchases": []
+  },
+  {
    "ign": "Ranush",
    "uuid": "4045a48b-87a6-42ea-8901-026e70149e59",
    "tier": "LT2",
@@ -2183,11 +2205,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 15,
+   "points": 16,
    "points_spent": 0,
-   "total_points": 15,
+   "total_points": 16,
    "points_record": {
-    "wins": 6,
+    "wins": 7,
     "losses": 0
    },
    "warns_record": {
@@ -2296,6 +2318,23 @@
      "link": null,
      "event_id": 51,
      "at": "2026-11-27T11:00:00+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-3",
+     "won": true,
+     "opponent": "qPylix",
+     "opponent_tier": null,
+     "test_tier": "HT3",
+     "candidate_passed": true,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 1,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577454290992365599",
+     "event_id": 76,
+     "at": "2026-12-01T22:40:11+00:00"
     }
    ],
    "purchases": []
@@ -3102,6 +3141,14 @@
   }
  ],
  "events": [
+  {
+   "id": 76,
+   "kind": "test:pass",
+   "summary": "qPylix · LT3 → HT3",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-01T22:40:11+00:00"
+  },
   {
    "id": 75,
    "kind": "manual:shop",
