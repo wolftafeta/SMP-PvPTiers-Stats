@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T12:53:02+00:00",
+ "generated_at": "2026-12-01T12:54:25+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -2602,7 +2602,7 @@
    "total_points": 3,
    "points_record": {
     "wins": 1,
-    "losses": 0
+    "losses": 1
    },
    "warns_record": {
     "wins": 0,
@@ -2625,6 +2625,23 @@
      "link": "https://discord.com/channels/981948043903533176/990386505920954378/1576651264283115642",
      "event_id": 68,
      "at": "2026-11-29T18:40:26+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "3-4",
+     "won": false,
+     "opponent": "Dalft",
+     "opponent_tier": null,
+     "test_tier": "HT3",
+     "candidate_passed": true,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577306339711914074",
+     "event_id": 74,
+     "at": "2026-12-01T12:53:56+00:00"
     }
    ],
    "purchases": []
@@ -3079,11 +3096,27 @@
  ],
  "events": [
   {
-   "id": 72,
+   "id": 74,
    "kind": "test:pass",
    "summary": "Dalft · LT3 → HT3",
    "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
    "undone": false,
+   "at": "2026-12-01T12:53:56+00:00"
+  },
+  {
+   "id": 73,
+   "kind": "test:pass",
+   "summary": "Dalft · LT3 → HT3",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": true,
+   "at": "2026-12-01T12:53:40+00:00"
+  },
+  {
+   "id": 72,
+   "kind": "test:pass",
+   "summary": "Dalft · LT3 → HT3",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": true,
    "at": "2026-12-01T12:52:17+00:00"
   },
   {
