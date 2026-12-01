@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T20:10:28+00:00",
+ "generated_at": "2026-12-01T12:53:02+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -284,6 +284,28 @@
   {
    "ign": "Cowyz",
    "uuid": null,
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [],
+   "purchases": []
+  },
+  {
+   "ign": "Dalft",
+   "uuid": "e52fb0e6-5c6d-4445-b513-5cfb9d31d5a0",
    "tier": "HT3",
    "retired": false,
    "warns": 0.0,
@@ -3056,6 +3078,14 @@
   }
  ],
  "events": [
+  {
+   "id": 72,
+   "kind": "test:pass",
+   "summary": "Dalft · LT3 → HT3",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-01T12:52:17+00:00"
+  },
   {
    "id": 71,
    "kind": "points",
