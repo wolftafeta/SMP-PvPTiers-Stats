@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T19:16:59+00:00",
+ "generated_at": "2026-12-02T19:33:55+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -2041,7 +2041,7 @@
    "ign": "Ranush",
    "uuid": "4045a48b-87a6-42ea-8901-026e70149e59",
    "tier": "LT2",
-   "retired": false,
+   "retired": true,
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 2.0,
@@ -3516,6 +3516,14 @@
   }
  ],
  "events": [
+  {
+   "id": 84,
+   "kind": "test:retire",
+   "summary": "Ranush · retired at LT2",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-02T19:33:08+00:00"
+  },
   {
    "id": 83,
    "kind": "points",
