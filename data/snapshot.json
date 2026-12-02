@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T19:36:20+00:00",
+ "generated_at": "2026-12-02T20:03:54+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -418,8 +418,8 @@
      "score": "4-2",
      "won": true,
      "opponent": "MilanesaCyborg",
-     "opponent_tier": "HT3",
-     "test_tier": "LT2",
+     "opponent_tier": "LT2",
+     "test_tier": "HT2",
      "candidate_passed": false,
      "warns_delta": -1.0,
      "defenses_delta": 1.0,
@@ -427,8 +427,8 @@
      "pending": false,
      "own_test": false,
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577770204627476561",
-     "event_id": 85,
-     "at": "2026-12-02T19:35:30+00:00"
+     "event_id": 87,
+     "at": "2026-12-02T20:03:28+00:00"
     }
    ],
    "purchases": [
@@ -992,11 +992,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 3,
+   "points": 6,
    "points_spent": 0,
-   "total_points": 3,
+   "total_points": 6,
    "points_record": {
-    "wins": 1,
+    "wins": 2,
     "losses": 0
    },
    "warns_record": {
@@ -1020,6 +1020,23 @@
      "link": null,
      "event_id": 48,
      "at": "2026-11-21T11:00:00+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-0",
+     "won": true,
+     "opponent": "y2fg",
+     "opponent_tier": null,
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 3,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577777145785221324",
+     "event_id": 86,
+     "at": "2026-12-02T20:03:06+00:00"
     }
    ],
    "purchases": []
@@ -1747,7 +1764,7 @@
      "won": false,
      "opponent": "DogTM",
      "opponent_tier": "LT2",
-     "test_tier": "LT2",
+     "test_tier": "HT2",
      "candidate_passed": false,
      "warns_delta": 0,
      "defenses_delta": 0,
@@ -1755,8 +1772,8 @@
      "pending": false,
      "own_test": true,
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577770204627476561",
-     "event_id": 85,
-     "at": "2026-12-02T19:35:30+00:00"
+     "event_id": 87,
+     "at": "2026-12-02T20:03:28+00:00"
     }
    ],
    "purchases": []
@@ -2427,11 +2444,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 1,
+   "points": 4,
    "points_spent": 15,
-   "total_points": 16,
+   "total_points": 19,
    "points_record": {
-    "wins": 7,
+    "wins": 8,
     "losses": 1
    },
    "warns_record": {
@@ -2574,6 +2591,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577713091917910036",
      "event_id": 78,
      "at": "2026-12-02T15:48:34+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-1",
+     "won": true,
+     "opponent": null,
+     "opponent_tier": null,
+     "test_tier": null,
+     "candidate_passed": null,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 3,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/981948043903533176/990386505920954378/1577766467263270933",
+     "event_id": 88,
+     "at": "2026-12-02T20:03:34+00:00"
     }
    ],
    "purchases": [
@@ -2832,6 +2866,46 @@
     "losses": 0
    },
    "fights": [],
+   "purchases": []
+  },
+  {
+   "ign": "Turtiled",
+   "uuid": "911bbab0-d1f9-4ed6-8da8-d479569a12ba",
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 1
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [
+    {
+     "kind": "points",
+     "score": "2-4",
+     "won": false,
+     "opponent": "y2fg",
+     "opponent_tier": null,
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577777145785221324",
+     "event_id": 86,
+     "at": "2026-12-02T20:03:06+00:00"
+    }
+   ],
    "purchases": []
   },
   {
@@ -3379,6 +3453,28 @@
    "purchases": []
   },
   {
+   "ign": "y2fg",
+   "uuid": "d731f14c-3b1e-430c-ab4f-bb84bfafca64",
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [],
+   "purchases": []
+  },
+  {
    "ign": "ZO0MING",
    "uuid": "a99b0971-d03c-4f95-84e6-6b5624c7ffbd",
    "tier": "HT3",
@@ -3552,11 +3648,35 @@
  ],
  "events": [
   {
-   "id": 85,
+   "id": 88,
+   "kind": "points",
+   "summary": "4-1 W Seismical · +3 pts → 4",
+   "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-02T20:03:34+00:00"
+  },
+  {
+   "id": 87,
    "kind": "test:fail",
    "summary": "MilanesaCyborg · stays LT2",
    "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
    "undone": false,
+   "at": "2026-12-02T20:03:27+00:00"
+  },
+  {
+   "id": 86,
+   "kind": "test:fail",
+   "summary": "y2fg · stays HT3",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-02T20:03:06+00:00"
+  },
+  {
+   "id": 85,
+   "kind": "test:fail",
+   "summary": "MilanesaCyborg · stays LT2",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": true,
    "at": "2026-12-02T19:35:30+00:00"
   },
   {
