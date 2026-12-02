@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T20:07:32+00:00",
+ "generated_at": "2026-12-02T20:11:25+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -1071,11 +1071,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 23,
+   "points": 26,
    "points_spent": 0,
-   "total_points": 23,
+   "total_points": 26,
    "points_record": {
-    "wins": 8,
+    "wins": 9,
     "losses": 0
    },
    "warns_record": {
@@ -1218,6 +1218,23 @@
      "link": null,
      "event_id": 47,
      "at": "2026-11-19T11:00:00+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-0",
+     "won": true,
+     "opponent": "Rainzified",
+     "opponent_tier": null,
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 3,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577779044240466073",
+     "event_id": 90,
+     "at": "2026-12-02T20:10:38+00:00"
     }
    ],
    "purchases": []
@@ -2070,6 +2087,28 @@
   {
    "ign": "qPylix",
    "uuid": "35c04d57-c78b-48aa-87c7-ffdd847b42fe",
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [],
+   "purchases": []
+  },
+  {
+   "ign": "Rainzified",
+   "uuid": "7132b1bd-6f51-498d-8f40-2839aabaf53e",
    "tier": "HT3",
    "retired": false,
    "warns": 0.0,
@@ -3647,6 +3686,14 @@
   }
  ],
  "events": [
+  {
+   "id": 90,
+   "kind": "test:fail",
+   "summary": "Rainzified · stays HT3",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-02T20:10:38+00:00"
+  },
   {
    "id": 89,
    "kind": "test:fail",
