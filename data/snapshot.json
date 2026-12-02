@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T21:07:21+00:00",
+ "generated_at": "2026-12-02T21:45:29+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -1843,11 +1843,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 2.0,
-   "points": 31,
+   "points": 34,
    "points_spent": 0,
-   "total_points": 31,
+   "total_points": 34,
    "points_record": {
-    "wins": 11,
+    "wins": 12,
     "losses": 0
    },
    "warns_record": {
@@ -2058,6 +2058,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1576576381285048380",
      "event_id": 63,
      "at": "2026-11-29T12:31:42+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-1",
+     "won": true,
+     "opponent": null,
+     "opponent_tier": null,
+     "test_tier": null,
+     "candidate_passed": null,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 3,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/981948043903533176/990386505920954378/1577802601674842276",
+     "event_id": 93,
+     "at": "2026-12-02T21:44:42+00:00"
     }
    ],
    "purchases": []
@@ -3711,6 +3728,14 @@
  ],
  "events": [
   {
+   "id": 93,
+   "kind": "points",
+   "summary": "4-1 W oSilasghg · +3 pts → 34",
+   "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-02T21:44:42+00:00"
+  },
+  {
    "id": 92,
    "kind": "points",
    "summary": "4-0 W SLIZMUSS · +3 pts → 21",
@@ -4181,14 +4206,6 @@
    "actor": "seed (points log 2026-10-29)",
    "undone": false,
    "at": "2026-10-29T11:00:00+00:00"
-  },
-  {
-   "id": 33,
-   "kind": "seed:roster",
-   "summary": "roster seeded",
-   "actor": "seed",
-   "undone": false,
-   "at": "2026-11-29T11:31:44+00:00"
   }
  ]
 }
