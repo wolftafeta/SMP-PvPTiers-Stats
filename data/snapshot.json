@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T15:52:34+00:00",
+ "generated_at": "2026-12-02T15:59:11+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -748,6 +748,28 @@
    "purchases": []
   },
   {
+   "ign": "F4nix",
+   "uuid": "9b37fb48-e61d-411c-b825-f80fad2886f2",
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [],
+   "purchases": []
+  },
+  {
    "ign": "GLuther",
    "uuid": null,
    "tier": "HT3",
@@ -1244,7 +1266,7 @@
     "losses": 0
    },
    "warns_record": {
-    "wins": 1,
+    "wins": 2,
     "losses": 0
    },
    "fights": [
@@ -1264,6 +1286,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577713091917910036",
      "event_id": 78,
      "at": "2026-12-02T15:48:34+00:00"
+    },
+    {
+     "kind": "warns",
+     "score": "4-0",
+     "won": true,
+     "opponent": "F4nix",
+     "opponent_tier": "HT3",
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": -1.0,
+     "defenses_delta": 1.0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577715554456830074",
+     "event_id": 80,
+     "at": "2026-12-02T15:58:22+00:00"
     }
    ],
    "purchases": []
@@ -2079,7 +2118,7 @@
    "total_points": 18,
    "points_record": {
     "wins": 1,
-    "losses": 3
+    "losses": 4
    },
    "warns_record": {
     "wins": 0,
@@ -2153,6 +2192,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577713091917910036",
      "event_id": 78,
      "at": "2026-12-02T15:48:34+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "2-4",
+     "won": false,
+     "opponent": "F4nix",
+     "opponent_tier": null,
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577715554456830074",
+     "event_id": 80,
+     "at": "2026-12-02T15:58:22+00:00"
     }
    ],
    "purchases": [
@@ -3204,7 +3260,7 @@
    "total_points": 16,
    "points_record": {
     "wins": 6,
-    "losses": 0
+    "losses": 1
    },
    "warns_record": {
     "wins": 0,
@@ -3312,6 +3368,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1576925056867500150",
      "event_id": 70,
      "at": "2026-11-30T11:37:12+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "1-4",
+     "won": false,
+     "opponent": "F4nix",
+     "opponent_tier": null,
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577715554456830074",
+     "event_id": 80,
+     "at": "2026-12-02T15:58:22+00:00"
     }
    ],
    "purchases": [
@@ -3347,6 +3420,14 @@
   }
  ],
  "events": [
+  {
+   "id": 80,
+   "kind": "test:fail",
+   "summary": "F4nix · stays HT3",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-02T15:58:22+00:00"
+  },
   {
    "id": 79,
    "kind": "test:pass",
