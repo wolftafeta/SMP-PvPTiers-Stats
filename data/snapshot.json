@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T19:15:00+00:00",
+ "generated_at": "2026-12-02T19:16:59+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -2558,11 +2558,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 15,
+   "points": 18,
    "points_spent": 0,
-   "total_points": 15,
+   "total_points": 18,
    "points_record": {
-    "wins": 5,
+    "wins": 6,
     "losses": 0
    },
    "warns_record": {
@@ -2654,6 +2654,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1576239129602035833",
      "event_id": 53,
      "at": "2026-11-29T11:31:52+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-0",
+     "won": true,
+     "opponent": null,
+     "opponent_tier": null,
+     "test_tier": null,
+     "candidate_passed": null,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 3,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/981948043903533176/990386505920954378/1577765004986417216",
+     "event_id": 83,
+     "at": "2026-12-02T19:16:13+00:00"
     }
    ],
    "purchases": []
@@ -3499,6 +3516,14 @@
   }
  ],
  "events": [
+  {
+   "id": 83,
+   "kind": "points",
+   "summary": "4-0 W SLIZMUSS · +3 pts → 18",
+   "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-02T19:16:12+00:00"
+  },
   {
    "id": 82,
    "kind": "points",
