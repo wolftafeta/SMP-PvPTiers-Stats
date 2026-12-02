@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T22:40:58+00:00",
+ "generated_at": "2026-12-02T15:49:24+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -1235,7 +1235,7 @@
    "retired": false,
    "warns": 0.0,
    "pending_warns": 0.0,
-   "defenses": 1.0,
+   "defenses": 2.0,
    "points": 0,
    "points_spent": 0,
    "total_points": 0,
@@ -1244,10 +1244,28 @@
     "losses": 0
    },
    "warns_record": {
-    "wins": 0,
+    "wins": 1,
     "losses": 0
    },
-   "fights": [],
+   "fights": [
+    {
+     "kind": "warns",
+     "score": "4-2",
+     "won": true,
+     "opponent": "Swalified",
+     "opponent_tier": "HT3",
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": -1.0,
+     "defenses_delta": 1.0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577713091917910036",
+     "event_id": 78,
+     "at": "2026-12-02T15:48:34+00:00"
+    }
+   ],
    "purchases": []
   },
   {
@@ -2027,7 +2045,7 @@
    "total_points": 18,
    "points_record": {
     "wins": 1,
-    "losses": 2
+    "losses": 3
    },
    "warns_record": {
     "wins": 0,
@@ -2084,6 +2102,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1576239129602035833",
      "event_id": 53,
      "at": "2026-11-29T11:31:52+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "0-4",
+     "won": false,
+     "opponent": "Swalified",
+     "opponent_tier": null,
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577713091917910036",
+     "event_id": 78,
+     "at": "2026-12-02T15:48:34+00:00"
     }
    ],
    "purchases": [
@@ -2205,12 +2240,12 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 16,
-   "points_spent": 0,
+   "points": 1,
+   "points_spent": 15,
    "total_points": 16,
    "points_record": {
     "wins": 7,
-    "losses": 0
+    "losses": 1
    },
    "warns_record": {
     "wins": 0,
@@ -2335,9 +2370,33 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577454290992365599",
      "event_id": 76,
      "at": "2026-12-01T22:40:11+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "1-4",
+     "won": false,
+     "opponent": "Swalified",
+     "opponent_tier": null,
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577713091917910036",
+     "event_id": 78,
+     "at": "2026-12-02T15:48:34+00:00"
     }
    ],
-   "purchases": []
+   "purchases": [
+    {
+     "amount": 15,
+     "item": "CD Reduction",
+     "at": "2026-12-02T12:06:34+00:00",
+     "event_id": 77
+    }
+   ]
   },
   {
    "ign": "SLIZMUSS",
@@ -2445,6 +2504,28 @@
      "at": "2026-11-29T11:31:52+00:00"
     }
    ],
+   "purchases": []
+  },
+  {
+   "ign": "Swalified",
+   "uuid": "c0c3b024-2bd9-44bb-9aaa-5588eb82b7e3",
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [],
    "purchases": []
   },
   {
@@ -3141,6 +3222,22 @@
   }
  ],
  "events": [
+  {
+   "id": 78,
+   "kind": "test:fail",
+   "summary": "Swalified · stays HT3",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-02T15:48:34+00:00"
+  },
+  {
+   "id": 77,
+   "kind": "manual:shop",
+   "summary": "Seismical: CD Reduction",
+   "actor": "tafetawolf",
+   "undone": false,
+   "at": "2026-12-02T12:06:33+00:00"
+  },
   {
    "id": 76,
    "kind": "test:pass",
