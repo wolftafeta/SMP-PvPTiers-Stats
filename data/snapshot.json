@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T15:49:24+00:00",
+ "generated_at": "2026-12-02T15:52:34+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -1273,7 +1273,7 @@
    "uuid": "cccc1df2-5925-4c79-8366-42661dead042",
    "tier": "LT2",
    "retired": false,
-   "warns": 1.0,
+   "warns": 2.0,
    "pending_warns": 1.5,
    "defenses": 0.0,
    "points": 0,
@@ -1285,7 +1285,7 @@
    },
    "warns_record": {
     "wins": 0,
-    "losses": 2
+    "losses": 3
    },
    "fights": [
     {
@@ -1321,6 +1321,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1576541514652192990",
      "event_id": 58,
      "at": "2026-11-29T11:32:36+00:00"
+    },
+    {
+     "kind": "warns",
+     "score": "2-4",
+     "won": false,
+     "opponent": "Whake",
+     "opponent_tier": "HT3",
+     "test_tier": "LT2",
+     "candidate_passed": true,
+     "warns_delta": 1.0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577713892317073438",
+     "event_id": 79,
+     "at": "2026-12-02T15:51:45+00:00"
     }
    ],
    "purchases": []
@@ -1363,7 +1380,7 @@
     "losses": 0
    },
    "warns_record": {
-    "wins": 3,
+    "wins": 4,
     "losses": 1
    },
    "fights": [
@@ -1434,6 +1451,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1576240706035388479",
      "event_id": 54,
      "at": "2026-11-29T11:32:00+00:00"
+    },
+    {
+     "kind": "warns",
+     "score": "4-3",
+     "won": true,
+     "opponent": "Whake",
+     "opponent_tier": "HT3",
+     "test_tier": "LT2",
+     "candidate_passed": true,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577713892317073438",
+     "event_id": 79,
+     "at": "2026-12-02T15:51:45+00:00"
     }
    ],
    "purchases": []
@@ -2710,6 +2744,97 @@
    "purchases": []
   },
   {
+   "ign": "Whake",
+   "uuid": "7ccf2a8b-36dd-41e7-bfd4-d258f9653471",
+   "tier": "LT2",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "warns_record": {
+    "wins": 3,
+    "losses": 1
+   },
+   "fights": [
+    {
+     "kind": "warns",
+     "score": "4-0",
+     "won": true,
+     "opponent": "Ebyyy_",
+     "opponent_tier": "HT3",
+     "test_tier": "LT2",
+     "candidate_passed": true,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": true,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577713892317073438",
+     "event_id": 79,
+     "at": "2026-12-02T15:51:45+00:00"
+    },
+    {
+     "kind": "warns",
+     "score": "4-1",
+     "won": true,
+     "opponent": "GLuther",
+     "opponent_tier": "HT3",
+     "test_tier": "LT2",
+     "candidate_passed": true,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": true,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577713892317073438",
+     "event_id": 79,
+     "at": "2026-12-02T15:51:45+00:00"
+    },
+    {
+     "kind": "warns",
+     "score": "4-2",
+     "won": true,
+     "opponent": "Jocler",
+     "opponent_tier": "LT2",
+     "test_tier": "LT2",
+     "candidate_passed": true,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": true,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577713892317073438",
+     "event_id": 79,
+     "at": "2026-12-02T15:51:45+00:00"
+    },
+    {
+     "kind": "warns",
+     "score": "3-4",
+     "won": false,
+     "opponent": "kayjxd",
+     "opponent_tier": "LT2",
+     "test_tier": "LT2",
+     "candidate_passed": true,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": true,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577713892317073438",
+     "event_id": 79,
+     "at": "2026-12-02T15:51:45+00:00"
+    }
+   ],
+   "purchases": []
+  },
+  {
    "ign": "wonexxY",
    "uuid": "011c1762-162c-4893-9758-e35022b3da1e",
    "tier": "HT3",
@@ -3222,6 +3347,14 @@
   }
  ],
  "events": [
+  {
+   "id": 79,
+   "kind": "test:pass",
+   "summary": "Whake · HT3 → LT2 · warns/defenses reset",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-02T15:51:45+00:00"
+  },
   {
    "id": 78,
    "kind": "test:fail",
