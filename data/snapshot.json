@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T20:11:25+00:00",
+ "generated_at": "2026-12-02T20:24:09+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -3261,8 +3261,8 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 21,
-   "points_spent": 0,
+   "points": 6,
+   "points_spent": 15,
    "total_points": 21,
    "points_record": {
     "wins": 8,
@@ -3410,7 +3410,14 @@
      "at": "2026-11-27T19:15:00+00:00"
     }
    ],
-   "purchases": []
+   "purchases": [
+    {
+     "amount": 15,
+     "item": "Custom Role",
+     "at": "2026-12-02T20:23:23+00:00",
+     "event_id": 91
+    }
+   ]
   },
   {
    "ign": "Xpera",
@@ -3686,6 +3693,14 @@
   }
  ],
  "events": [
+  {
+   "id": 91,
+   "kind": "manual:shop",
+   "summary": "Xenox25: Custom Role",
+   "actor": "tafetawolf",
+   "undone": false,
+   "at": "2026-12-02T20:23:23+00:00"
+  },
   {
    "id": 90,
    "kind": "test:fail",
