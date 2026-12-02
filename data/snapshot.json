@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T15:59:11+00:00",
+ "generated_at": "2026-12-02T18:53:10+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -1643,6 +1643,46 @@
    "purchases": []
   },
   {
+   "ign": "MATEOXXW",
+   "uuid": "0aa4a4be-7ab9-4573-9000-ec3cd31c0876",
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 1
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [
+    {
+     "kind": "points",
+     "score": "0-4",
+     "won": false,
+     "opponent": "reluctate",
+     "opponent_tier": null,
+     "test_tier": "HT3",
+     "candidate_passed": true,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577759351483924563",
+     "event_id": 81,
+     "at": "2026-12-02T18:52:24+00:00"
+    }
+   ],
+   "purchases": []
+  },
+  {
    "ign": "MeowMeowJavaiv",
    "uuid": "d80b1c28-56a7-4925-baa5-84a7834011b5",
    "tier": "HT3",
@@ -2219,6 +2259,28 @@
      "event_id": 62
     }
    ]
+  },
+  {
+   "ign": "reluctate",
+   "uuid": "2202b092-f502-489c-b429-2ab638f067ca",
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [],
+   "purchases": []
   },
   {
    "ign": "Rixenya",
@@ -3420,6 +3482,14 @@
   }
  ],
  "events": [
+  {
+   "id": 81,
+   "kind": "test:pass",
+   "summary": "reluctate · LT3 → HT3 · bridging to LT2",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-02T18:52:24+00:00"
+  },
   {
    "id": 80,
    "kind": "test:fail",
