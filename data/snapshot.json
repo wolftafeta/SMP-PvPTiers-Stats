@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T20:03:54+00:00",
+ "generated_at": "2026-12-02T20:07:32+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -427,8 +427,8 @@
      "pending": false,
      "own_test": false,
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577770204627476561",
-     "event_id": 87,
-     "at": "2026-12-02T20:03:28+00:00"
+     "event_id": 89,
+     "at": "2026-12-02T20:06:45+00:00"
     }
    ],
    "purchases": [
@@ -1772,8 +1772,8 @@
      "pending": false,
      "own_test": true,
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577770204627476561",
-     "event_id": 87,
-     "at": "2026-12-02T20:03:28+00:00"
+     "event_id": 89,
+     "at": "2026-12-02T20:06:45+00:00"
     }
    ],
    "purchases": []
@@ -3648,6 +3648,14 @@
  ],
  "events": [
   {
+   "id": 89,
+   "kind": "test:fail",
+   "summary": "MilanesaCyborg · stays LT2",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-02T20:06:45+00:00"
+  },
+  {
    "id": 88,
    "kind": "points",
    "summary": "4-1 W Seismical · +3 pts → 4",
@@ -3660,7 +3668,7 @@
    "kind": "test:fail",
    "summary": "MilanesaCyborg · stays LT2",
    "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
-   "undone": false,
+   "undone": true,
    "at": "2026-12-02T20:03:27+00:00"
   },
   {
