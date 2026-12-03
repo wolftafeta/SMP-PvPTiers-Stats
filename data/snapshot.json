@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T01:32:35+00:00",
+ "generated_at": "2026-12-03T02:33:00+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -1460,7 +1460,7 @@
    "tier": "LT2",
    "retired": false,
    "warns": 0.0,
-   "pending_warns": 0.0,
+   "pending_warns": 1.0,
    "defenses": 0.0,
    "points": 0,
    "points_spent": 0,
@@ -1471,7 +1471,7 @@
    },
    "warns_record": {
     "wins": 4,
-    "losses": 1
+    "losses": 2
    },
    "fights": [
     {
@@ -1558,6 +1558,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577713892317073438",
      "event_id": 79,
      "at": "2026-12-02T15:51:45+00:00"
+    },
+    {
+     "kind": "warns",
+     "score": "2-4",
+     "won": false,
+     "opponent": "LucasInATung",
+     "opponent_tier": "HT3",
+     "test_tier": "LT2",
+     "candidate_passed": true,
+     "warns_delta": 1.0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": true,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577875067520425984",
+     "event_id": 97,
+     "at": "2026-12-03T02:32:12+00:00"
     }
    ],
    "purchases": []
@@ -1689,6 +1706,97 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1576240745214382241",
      "event_id": 55,
      "at": "2026-11-29T11:32:08+00:00"
+    }
+   ],
+   "purchases": []
+  },
+  {
+   "ign": "LucasInATung",
+   "uuid": "cc07513e-097f-4447-950b-724b9f7301a8",
+   "tier": "LT2",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "warns_record": {
+    "wins": 4,
+    "losses": 0
+   },
+   "fights": [
+    {
+     "kind": "warns",
+     "score": "4-1",
+     "won": true,
+     "opponent": "apollothegreat12",
+     "opponent_tier": "HT3",
+     "test_tier": "LT2",
+     "candidate_passed": true,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": true,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577875067520425984",
+     "event_id": 97,
+     "at": "2026-12-03T02:32:12+00:00"
+    },
+    {
+     "kind": "warns",
+     "score": "4-2",
+     "won": true,
+     "opponent": "euclidw",
+     "opponent_tier": "HT3",
+     "test_tier": "LT2",
+     "candidate_passed": true,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": true,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577875067520425984",
+     "event_id": 97,
+     "at": "2026-12-03T02:32:12+00:00"
+    },
+    {
+     "kind": "warns",
+     "score": "4-2",
+     "won": true,
+     "opponent": "kayjxd",
+     "opponent_tier": "LT2",
+     "test_tier": "LT2",
+     "candidate_passed": true,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": true,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577875067520425984",
+     "event_id": 97,
+     "at": "2026-12-03T02:32:12+00:00"
+    },
+    {
+     "kind": "warns",
+     "score": "4-1",
+     "won": true,
+     "opponent": "Whake",
+     "opponent_tier": "LT2",
+     "test_tier": "LT2",
+     "candidate_passed": true,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": true,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577875067520425984",
+     "event_id": 97,
+     "at": "2026-12-03T02:32:12+00:00"
     }
    ],
    "purchases": []
@@ -3105,7 +3213,7 @@
    "tier": "LT2",
    "retired": false,
    "warns": 0.0,
-   "pending_warns": 0.0,
+   "pending_warns": 1.5,
    "defenses": 0.0,
    "points": 0,
    "points_spent": 0,
@@ -3116,7 +3224,7 @@
    },
    "warns_record": {
     "wins": 3,
-    "losses": 1
+    "losses": 2
    },
    "fights": [
     {
@@ -3186,6 +3294,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577713892317073438",
      "event_id": 79,
      "at": "2026-12-02T15:51:45+00:00"
+    },
+    {
+     "kind": "warns",
+     "score": "1-4",
+     "won": false,
+     "opponent": "LucasInATung",
+     "opponent_tier": "HT3",
+     "test_tier": "LT2",
+     "candidate_passed": true,
+     "warns_delta": 1.5,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": true,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577875067520425984",
+     "event_id": 97,
+     "at": "2026-12-03T02:32:12+00:00"
     }
    ],
    "purchases": []
@@ -3789,6 +3914,14 @@
  ],
  "events": [
   {
+   "id": 97,
+   "kind": "test:pass",
+   "summary": "LucasInATung · HT3 → LT2 · warns/defenses reset · bridging to HT2",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-03T02:32:12+00:00"
+  },
+  {
    "id": 96,
    "kind": "test:pass",
    "summary": "BigHippo131 · LT3 → HT3",
@@ -4259,14 +4392,6 @@
    "actor": "seed (points log 2026-11-02)",
    "undone": false,
    "at": "2026-11-02T11:00:00+00:00"
-  },
-  {
-   "id": 37,
-   "kind": "points",
-   "summary": "4-0 W ZO0MING · +3 pts → 9; 4-0 W hep1s · +3 pts → 15",
-   "actor": "seed (points log 2026-11-01)",
-   "undone": false,
-   "at": "2026-11-01T11:00:00+00:00"
   }
  ]
 }
