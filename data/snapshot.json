@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T15:08:34+00:00",
+ "generated_at": "2026-12-03T17:09:49+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -1503,8 +1503,8 @@
    "uuid": "713ba02c-ac33-47d0-bae3-10ca9fe4d21e",
    "tier": "LT2",
    "retired": false,
-   "warns": 1.0,
-   "pending_warns": 0.0,
+   "warns": 0.0,
+   "pending_warns": 1.0,
    "defenses": 0.0,
    "points": 0,
    "points_spent": 0,
@@ -1614,11 +1614,11 @@
      "warns_delta": 1.0,
      "defenses_delta": 0,
      "points_delta": 0,
-     "pending": false,
+     "pending": true,
      "own_test": false,
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577875067520425984",
-     "event_id": 98,
-     "at": "2026-12-03T07:06:20+00:00"
+     "event_id": 101,
+     "at": "2026-12-03T17:09:01+00:00"
     }
    ],
    "purchases": []
@@ -1788,8 +1788,8 @@
      "pending": false,
      "own_test": true,
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577875067520425984",
-     "event_id": 98,
-     "at": "2026-12-03T07:06:20+00:00"
+     "event_id": 101,
+     "at": "2026-12-03T17:09:01+00:00"
     },
     {
      "kind": "warns",
@@ -1805,8 +1805,8 @@
      "pending": false,
      "own_test": true,
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577875067520425984",
-     "event_id": 98,
-     "at": "2026-12-03T07:06:20+00:00"
+     "event_id": 101,
+     "at": "2026-12-03T17:09:01+00:00"
     },
     {
      "kind": "warns",
@@ -1822,8 +1822,8 @@
      "pending": false,
      "own_test": true,
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577875067520425984",
-     "event_id": 98,
-     "at": "2026-12-03T07:06:20+00:00"
+     "event_id": 101,
+     "at": "2026-12-03T17:09:01+00:00"
     },
     {
      "kind": "warns",
@@ -1839,8 +1839,8 @@
      "pending": false,
      "own_test": true,
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577875067520425984",
-     "event_id": 98,
-     "at": "2026-12-03T07:06:20+00:00"
+     "event_id": 101,
+     "at": "2026-12-03T17:09:01+00:00"
     }
    ],
    "purchases": []
@@ -3256,8 +3256,8 @@
    "uuid": "7ccf2a8b-36dd-41e7-bfd4-d258f9653471",
    "tier": "LT2",
    "retired": false,
-   "warns": 1.5,
-   "pending_warns": 0.0,
+   "warns": 0.0,
+   "pending_warns": 1.5,
    "defenses": 0.0,
    "points": 0,
    "points_spent": 0,
@@ -3350,11 +3350,11 @@
      "warns_delta": 1.5,
      "defenses_delta": 0,
      "points_delta": 0,
-     "pending": false,
+     "pending": true,
      "own_test": false,
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577875067520425984",
-     "event_id": 98,
-     "at": "2026-12-03T07:06:20+00:00"
+     "event_id": 101,
+     "at": "2026-12-03T17:09:01+00:00"
     }
    ],
    "purchases": []
@@ -3975,6 +3975,14 @@
  ],
  "events": [
   {
+   "id": 101,
+   "kind": "test:pass",
+   "summary": "LucasInATung · HT3 → LT2 · warns/defenses reset · bridging to HT2",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-03T17:09:01+00:00"
+  },
+  {
    "id": 100,
    "kind": "test:pass",
    "summary": "hadley15 · LT3 → HT3",
@@ -3995,7 +4003,7 @@
    "kind": "test:pass",
    "summary": "LucasInATung · HT3 → LT2 · warns/defenses reset",
    "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
-   "undone": false,
+   "undone": true,
    "at": "2026-12-03T07:06:20+00:00"
   },
   {
@@ -4445,14 +4453,6 @@
    "actor": "seed (points log 2026-11-12)",
    "undone": false,
    "at": "2026-11-12T11:00:00+00:00"
-  },
-  {
-   "id": 41,
-   "kind": "points",
-   "summary": "4-3 W apollothegreat12 · +1 pts → 7",
-   "actor": "seed (points log 2026-11-10)",
-   "undone": false,
-   "at": "2026-11-10T11:00:00+00:00"
   }
  ]
 }
