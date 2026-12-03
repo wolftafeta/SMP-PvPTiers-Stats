@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T00:35:35+00:00",
+ "generated_at": "2026-12-03T01:32:35+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -279,6 +279,28 @@
      "at": "2026-10-29T11:00:00+00:00"
     }
    ],
+   "purchases": []
+  },
+  {
+   "ign": "BigHippo131",
+   "uuid": "e95a7349-9efd-4772-b673-7cf20f4533f1",
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [],
    "purchases": []
   },
   {
@@ -3767,6 +3789,14 @@
  ],
  "events": [
   {
+   "id": 96,
+   "kind": "test:pass",
+   "summary": "BigHippo131 · LT3 → HT3",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-03T01:31:50+00:00"
+  },
+  {
    "id": 95,
    "kind": "test:fail",
    "summary": "slovzy · stays HT3",
@@ -4237,14 +4267,6 @@
    "actor": "seed (points log 2026-11-01)",
    "undone": false,
    "at": "2026-11-01T11:00:00+00:00"
-  },
-  {
-   "id": 36,
-   "kind": "points",
-   "summary": "4-1 W hep1s · +3 pts → 3; 4-1 W Waffles1112 · +3 pts → 6; 4-0 W hep1s · +3 pts → 6; 4-0 W hep1s · +3 pts → 9; 4-1 W Gnomity · +3 pts → 10; 4-0 W hep1s · +3 pts → 12; 4-1 W Gnomity · +3 pts → 13; 4-1 W Xenox25 · +3 pts → 12",
-   "actor": "seed (points log 2026-10-31)",
-   "undone": false,
-   "at": "2026-10-31T11:00:00+00:00"
   }
  ]
 }
