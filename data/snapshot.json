@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T17:09:49+00:00",
+ "generated_at": "2026-12-03T17:12:20+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -3444,8 +3444,8 @@
      "pending": false,
      "own_test": false,
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1578065216350986341",
-     "event_id": 100,
-     "at": "2026-12-03T15:07:47+00:00"
+     "event_id": 102,
+     "at": "2026-12-03T17:11:34+00:00"
     }
    ],
    "purchases": []
@@ -3975,6 +3975,14 @@
  ],
  "events": [
   {
+   "id": 102,
+   "kind": "test:pass",
+   "summary": "hadley15 · LT3 → HT3",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-03T17:11:33+00:00"
+  },
+  {
    "id": 101,
    "kind": "test:pass",
    "summary": "LucasInATung · HT3 → LT2 · warns/defenses reset · bridging to HT2",
@@ -3987,7 +3995,7 @@
    "kind": "test:pass",
    "summary": "hadley15 · LT3 → HT3",
    "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
-   "undone": false,
+   "undone": true,
    "at": "2026-12-03T15:07:47+00:00"
   },
   {
@@ -4445,14 +4453,6 @@
    "actor": "seed (points log 2026-11-13)",
    "undone": false,
    "at": "2026-11-13T11:00:00+00:00"
-  },
-  {
-   "id": 42,
-   "kind": "points",
-   "summary": "4-0 W euclidw · +3 pts → 26",
-   "actor": "seed (points log 2026-11-12)",
-   "undone": false,
-   "at": "2026-11-12T11:00:00+00:00"
   }
  ]
 }
