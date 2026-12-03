@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T17:39:14+00:00",
+ "generated_at": "2026-12-03T21:42:39+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -594,7 +594,7 @@
    "total_points": 30,
    "points_record": {
     "wins": 11,
-    "losses": 1
+    "losses": 2
    },
    "warns_record": {
     "wins": 0,
@@ -804,6 +804,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1576263056659583004",
      "event_id": 56,
      "at": "2026-11-29T11:32:16+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "3-4",
+     "won": false,
+     "opponent": "aeroxial",
+     "opponent_tier": null,
+     "test_tier": "HT3",
+     "candidate_passed": true,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1578051042313113732",
+     "event_id": 106,
+     "at": "2026-12-03T21:41:53+00:00"
     }
    ],
    "purchases": []
@@ -4010,6 +4027,14 @@
  ],
  "events": [
   {
+   "id": 106,
+   "kind": "test:pass",
+   "summary": "aeroxial · LT3 → HT3",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-03T21:41:53+00:00"
+  },
+  {
    "id": 105,
    "kind": "points",
    "summary": "4-1 W Swalified · +3 pts → 3",
@@ -4062,7 +4087,7 @@
    "kind": "test:pass",
    "summary": "aeroxial · LT3 → HT3",
    "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
-   "undone": false,
+   "undone": true,
    "at": "2026-12-03T14:11:28+00:00"
   },
   {
@@ -4480,14 +4505,6 @@
    "actor": "seed (points log 2026-11-19)",
    "undone": false,
    "at": "2026-11-19T11:00:00+00:00"
-  },
-  {
-   "id": 46,
-   "kind": "points",
-   "summary": "4-1 W oSilasghg · +3 pts → 9; 4-0 W SLIZMUSS · +3 pts → 6; 4-0 W Khevi · +3 pts → 11; 4-1 W oSilasghg · +3 pts → 12",
-   "actor": "seed (points log 2026-11-18)",
-   "undone": false,
-   "at": "2026-11-18T11:00:00+00:00"
   }
  ]
 }
