@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T14:12:13+00:00",
+ "generated_at": "2026-12-03T15:08:34+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -1083,6 +1083,28 @@
      "at": "2026-12-02T20:03:06+00:00"
     }
    ],
+   "purchases": []
+  },
+  {
+   "ign": "hadley15",
+   "uuid": "41d10410-6aea-4faf-96c2-e41c23cf00e5",
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [],
    "purchases": []
   },
   {
@@ -3350,7 +3372,7 @@
    "total_points": 5,
    "points_record": {
     "wins": 2,
-    "losses": 1
+    "losses": 2
    },
    "warns_record": {
     "wins": 0,
@@ -3407,6 +3429,23 @@
      "link": "https://discord.com/channels/981948043903533176/990386505920954378/1577764570678689792",
      "event_id": 82,
      "at": "2026-12-02T19:14:13+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "1-4",
+     "won": false,
+     "opponent": "hadley15",
+     "opponent_tier": null,
+     "test_tier": "HT3",
+     "candidate_passed": true,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1578065216350986341",
+     "event_id": 100,
+     "at": "2026-12-03T15:07:47+00:00"
     }
    ],
    "purchases": []
@@ -3936,6 +3975,14 @@
  ],
  "events": [
   {
+   "id": 100,
+   "kind": "test:pass",
+   "summary": "hadley15 · LT3 → HT3",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-03T15:07:47+00:00"
+  },
+  {
    "id": 99,
    "kind": "test:pass",
    "summary": "aeroxial · LT3 → HT3",
@@ -4406,14 +4453,6 @@
    "actor": "seed (points log 2026-11-10)",
    "undone": false,
    "at": "2026-11-10T11:00:00+00:00"
-  },
-  {
-   "id": 40,
-   "kind": "points",
-   "summary": "4-1 W ZO0MING · +3 pts → 12; 4-2 W Khevi · +2 pts → 5; 4-2 W Gnomity · +2 pts → 15; 4-1 W Gnomity · +3 pts → 18; 4-0 W apollothegreat12 · +3 pts → 6",
-   "actor": "seed (points log 2026-11-08)",
-   "undone": false,
-   "at": "2026-11-08T11:00:00+00:00"
   }
  ]
 }
