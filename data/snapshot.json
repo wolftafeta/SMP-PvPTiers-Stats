@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T11:41:26+00:00",
+ "generated_at": "2026-12-04T14:09:06+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -641,6 +641,28 @@
      "at": "2026-11-29T11:00:00+00:00"
     }
    ],
+   "purchases": []
+  },
+  {
+   "ign": "Eeclipsee__",
+   "uuid": "4a15ce02-d171-4cf7-9675-91dc92f46996",
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [],
    "purchases": []
   },
   {
@@ -3957,11 +3979,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 1,
+   "points": 2,
    "points_spent": 15,
-   "total_points": 16,
+   "total_points": 17,
    "points_record": {
-    "wins": 6,
+    "wins": 7,
     "losses": 1
    },
    "warns_record": {
@@ -4087,6 +4109,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577715554456830074",
      "event_id": 80,
      "at": "2026-12-02T15:58:22+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-3",
+     "won": true,
+     "opponent": "Eeclipsee__",
+     "opponent_tier": null,
+     "test_tier": "HT3",
+     "candidate_passed": true,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 1,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1578412644585578621",
+     "event_id": 108,
+     "at": "2026-12-04T14:08:20+00:00"
     }
    ],
    "purchases": [
@@ -4122,6 +4161,14 @@
   }
  ],
  "events": [
+  {
+   "id": 108,
+   "kind": "test:pass",
+   "summary": "Eeclipsee__ · LT3 → HT3",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-04T14:08:20+00:00"
+  },
   {
    "id": 107,
    "kind": "test:fail",
@@ -4593,14 +4640,6 @@
    "actor": "seed (points log 2026-11-22)",
    "undone": false,
    "at": "2026-11-22T11:00:00+00:00"
-  },
-  {
-   "id": 48,
-   "kind": "points",
-   "summary": "4-0 W graecicle · +3 pts → 3; 4-0 W 6rvzy · +3 pts → 3; 4-0 W Gnomity · +3 pts → 21; 4-3 W Seismical · +1 pts → 7; 4-3 W Ebyyy_ · +1 pts → 1; 4-3 W euclidw · +1 pts → 27",
-   "actor": "seed (points log 2026-11-21)",
-   "undone": false,
-   "at": "2026-11-21T11:00:00+00:00"
   }
  ]
 }
