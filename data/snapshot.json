@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T21:42:39+00:00",
+ "generated_at": "2026-12-04T11:41:26+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -85,6 +85,28 @@
   {
    "ign": "aeroxial",
    "uuid": "29e7d1ab-aefe-492b-8da1-aec9f3c3054c",
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [],
+   "purchases": []
+  },
+  {
+   "ign": "aerviix",
+   "uuid": "93361fed-462d-41db-a8a3-4c74dc25813a",
    "tier": "HT3",
    "retired": false,
    "warns": 0.0,
@@ -259,6 +281,46 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1576263056659583004",
      "event_id": 56,
      "at": "2026-11-29T11:32:16+00:00"
+    }
+   ],
+   "purchases": []
+  },
+  {
+   "ign": "astln",
+   "uuid": "ebe7b79c-f2d9-4e09-bfe1-b38c3b50b818",
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 1
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [
+    {
+     "kind": "points",
+     "score": "1-4",
+     "won": false,
+     "opponent": "aerviix",
+     "opponent_tier": null,
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1578375466484629517",
+     "event_id": 107,
+     "at": "2026-12-04T11:40:37+00:00"
     }
    ],
    "purchases": []
@@ -1778,7 +1840,7 @@
    "retired": false,
    "warns": 0.0,
    "pending_warns": 0.0,
-   "defenses": 0.0,
+   "defenses": 1.0,
    "points": 0,
    "points_spent": 0,
    "total_points": 0,
@@ -1787,7 +1849,7 @@
     "losses": 0
    },
    "warns_record": {
-    "wins": 4,
+    "wins": 5,
     "losses": 0
    },
    "fights": [
@@ -1858,6 +1920,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577875067520425984",
      "event_id": 103,
      "at": "2026-12-03T17:14:32+00:00"
+    },
+    {
+     "kind": "warns",
+     "score": "4-2",
+     "won": true,
+     "opponent": "aerviix",
+     "opponent_tier": "HT3",
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": -1.0,
+     "defenses_delta": 1.0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1578375466484629517",
+     "event_id": 107,
+     "at": "2026-12-04T11:40:37+00:00"
     }
    ],
    "purchases": []
@@ -3197,7 +3276,7 @@
    "total_points": 0,
    "points_record": {
     "wins": 0,
-    "losses": 1
+    "losses": 2
    },
    "warns_record": {
     "wins": 0,
@@ -3220,6 +3299,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577777145785221324",
      "event_id": 86,
      "at": "2026-12-02T20:03:06+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "0-4",
+     "won": false,
+     "opponent": "aerviix",
+     "opponent_tier": null,
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1578375466484629517",
+     "event_id": 107,
+     "at": "2026-12-04T11:40:37+00:00"
     }
    ],
    "purchases": []
@@ -4027,6 +4123,14 @@
  ],
  "events": [
   {
+   "id": 107,
+   "kind": "test:fail",
+   "summary": "aerviix · stays HT3",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-04T11:40:37+00:00"
+  },
+  {
    "id": 106,
    "kind": "test:pass",
    "summary": "aeroxial · LT3 → HT3",
@@ -4497,14 +4601,6 @@
    "actor": "seed (points log 2026-11-21)",
    "undone": false,
    "at": "2026-11-21T11:00:00+00:00"
-  },
-  {
-   "id": 47,
-   "kind": "points",
-   "summary": "4-1 W Seismical · +3 pts → 6; 4-0 W oSilasghg · +3 pts → 15; 4-2 W hep1s · +2 pts → 23; 4-2 W apollothegreat12 · +2 pts → 9",
-   "actor": "seed (points log 2026-11-19)",
-   "undone": false,
-   "at": "2026-11-19T11:00:00+00:00"
   }
  ]
 }
