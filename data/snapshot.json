@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T14:09:06+00:00",
+ "generated_at": "2026-12-04T17:34:19+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -2113,11 +2113,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 2.0,
-   "points": 38,
+   "points": 40,
    "points_spent": 0,
-   "total_points": 38,
+   "total_points": 40,
    "points_record": {
-    "wins": 14,
+    "wins": 15,
     "losses": 0
    },
    "warns_record": {
@@ -2379,6 +2379,23 @@
      "link": "https://discord.com/channels/981948043903533176/990386505920954378/1578098647755784346",
      "event_id": 104,
      "at": "2026-12-03T17:21:29+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-2",
+     "won": true,
+     "opponent": "Sulue",
+     "opponent_tier": null,
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 2,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1578464281437933620",
+     "event_id": 109,
+     "at": "2026-12-04T17:33:32+00:00"
     }
    ],
    "purchases": []
@@ -2707,13 +2724,31 @@
    "total_points": 0,
    "points_record": {
     "wins": 0,
-    "losses": 0
+    "losses": 1
    },
    "warns_record": {
     "wins": 0,
     "losses": 0
    },
-   "fights": [],
+   "fights": [
+    {
+     "kind": "points",
+     "score": "1-4",
+     "won": false,
+     "opponent": "Sulue",
+     "opponent_tier": null,
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1578464281437933620",
+     "event_id": 109,
+     "at": "2026-12-04T17:33:32+00:00"
+    }
+   ],
    "purchases": []
   },
   {
@@ -3124,6 +3159,28 @@
   {
    "ign": "slovzy",
    "uuid": "9c4d4540-cee0-46f8-99ae-31fa1cac5766",
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [],
+   "purchases": []
+  },
+  {
+   "ign": "Sulue",
+   "uuid": "f595e323-8daf-4f77-ab32-73983eb9f7fa",
    "tier": "HT3",
    "retired": false,
    "warns": 0.0,
@@ -4162,6 +4219,14 @@
  ],
  "events": [
   {
+   "id": 109,
+   "kind": "test:fail",
+   "summary": "Sulue · stays HT3",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-04T17:33:31+00:00"
+  },
+  {
    "id": 108,
    "kind": "test:pass",
    "summary": "Eeclipsee__ · LT3 → HT3",
@@ -4632,14 +4697,6 @@
    "actor": "seed (points log 2026-11-25)",
    "undone": false,
    "at": "2026-11-25T11:00:00+00:00"
-  },
-  {
-   "id": 49,
-   "kind": "points",
-   "summary": "4-1 W Xenox25 · +3 pts → 17; 4-2 W apollothegreat12 · +2 pts → 11; 4-2 W apollothegreat12 · +2 pts → 13; 4-0 W Raxify · +3 pts → 3; 4-0 W oSilasghg · +3 pts → 18",
-   "actor": "seed (points log 2026-11-22)",
-   "undone": false,
-   "at": "2026-11-22T11:00:00+00:00"
   }
  ]
 }
