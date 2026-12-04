@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T17:34:19+00:00",
+ "generated_at": "2026-12-04T20:45:17+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -2113,11 +2113,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 2.0,
-   "points": 40,
+   "points": 43,
    "points_spent": 0,
-   "total_points": 40,
+   "total_points": 43,
    "points_record": {
-    "wins": 15,
+    "wins": 16,
     "losses": 0
    },
    "warns_record": {
@@ -2396,6 +2396,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1578464281437933620",
      "event_id": 109,
      "at": "2026-12-04T17:33:32+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-1",
+     "won": true,
+     "opponent": "Seismical",
+     "opponent_tier": null,
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 3,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1578512348124160093",
+     "event_id": 110,
+     "at": "2026-12-04T20:44:31+00:00"
     }
    ],
    "purchases": []
@@ -4036,11 +4053,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 2,
+   "points": 5,
    "points_spent": 15,
-   "total_points": 17,
+   "total_points": 20,
    "points_record": {
-    "wins": 7,
+    "wins": 8,
     "losses": 1
    },
    "warns_record": {
@@ -4183,6 +4200,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1578412644585578621",
      "event_id": 108,
      "at": "2026-12-04T14:08:20+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-0",
+     "won": true,
+     "opponent": "Seismical",
+     "opponent_tier": null,
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 3,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1578512348124160093",
+     "event_id": 110,
+     "at": "2026-12-04T20:44:31+00:00"
     }
    ],
    "purchases": [
@@ -4218,6 +4252,14 @@
   }
  ],
  "events": [
+  {
+   "id": 110,
+   "kind": "test:fail",
+   "summary": "Seismical · stays HT3",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-04T20:44:31+00:00"
+  },
   {
    "id": 109,
    "kind": "test:fail",
@@ -4689,14 +4731,6 @@
    "actor": "seed (points log 2026-11-27)",
    "undone": false,
    "at": "2026-11-27T11:00:00+00:00"
-  },
-  {
-   "id": 50,
-   "kind": "points",
-   "summary": "4-0 W Seismical · +3 pts → 10",
-   "actor": "seed (points log 2026-11-25)",
-   "undone": false,
-   "at": "2026-11-25T11:00:00+00:00"
   }
  ]
 }
