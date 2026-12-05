@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T11:09:51+00:00",
+ "generated_at": "2026-12-05T13:04:50+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -1409,6 +1409,28 @@
   {
    "ign": "Ice68",
    "uuid": "82bbc878-fdca-4b6a-a723-9f6bea90185e",
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [],
+   "purchases": []
+  },
+  {
+   "ign": "Igorsoon",
+   "uuid": "4e4b5b5b-c83b-478b-b340-2f8466a3511f",
    "tier": "HT3",
    "retired": false,
    "warns": 0.0,
@@ -3073,11 +3095,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 24,
+   "points": 25,
    "points_spent": 0,
-   "total_points": 24,
+   "total_points": 25,
    "points_record": {
-    "wins": 8,
+    "wins": 9,
     "losses": 0
    },
    "warns_record": {
@@ -3220,6 +3242,23 @@
      "link": "https://discord.com/channels/981948043903533176/990386505920954378/1578514585906839552",
      "event_id": 113,
      "at": "2026-12-05T11:03:37+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-3",
+     "won": true,
+     "opponent": "Igorsoon",
+     "opponent_tier": null,
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 1,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1578758859382722583",
+     "event_id": 115,
+     "at": "2026-12-05T13:04:03+00:00"
     }
    ],
    "purchases": []
@@ -3741,6 +3780,46 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1578065216350986341",
      "event_id": 102,
      "at": "2026-12-03T17:11:34+00:00"
+    }
+   ],
+   "purchases": []
+  },
+  {
+   "ign": "Wonexy",
+   "uuid": "af2e5ed6-1d5d-4bfb-858a-dd74b1a40d5b",
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 1
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [
+    {
+     "kind": "points",
+     "score": "0-4",
+     "won": false,
+     "opponent": "Igorsoon",
+     "opponent_tier": null,
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1578758859382722583",
+     "event_id": 115,
+     "at": "2026-12-05T13:04:03+00:00"
     }
    ],
    "purchases": []
@@ -4338,6 +4417,14 @@
  ],
  "events": [
   {
+   "id": 115,
+   "kind": "test:fail",
+   "summary": "Igorsoon · stays HT3",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-05T13:04:03+00:00"
+  },
+  {
    "id": 114,
    "kind": "test:fail",
    "summary": "Seismical · stays HT3",
@@ -4808,14 +4895,6 @@
    "actor": "[1.21+] SMP PvP Community #high-results#0000 via #🏆┃high-results",
    "undone": false,
    "at": "2026-11-29T11:32:16+00:00"
-  },
-  {
-   "id": 55,
-   "kind": "test:fail",
-   "summary": "ZO0MING · stays HT3",
-   "actor": "[1.21+] SMP PvP Community #high-results#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-11-29T11:32:08+00:00"
   }
  ]
 }
