@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T20:48:00+00:00",
+ "generated_at": "2026-12-05T11:04:15+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -1530,7 +1530,7 @@
    "uuid": "cccc1df2-5925-4c79-8366-42661dead042",
    "tier": "LT2",
    "retired": false,
-   "warns": 2.0,
+   "warns": 4.0,
    "pending_warns": 1.5,
    "defenses": 0.0,
    "points": 0,
@@ -1542,7 +1542,7 @@
    },
    "warns_record": {
     "wins": 0,
-    "losses": 3
+    "losses": 4
    },
    "fights": [
     {
@@ -1595,6 +1595,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577713892317073438",
      "event_id": 79,
      "at": "2026-12-02T15:51:45+00:00"
+    },
+    {
+     "kind": "warns",
+     "score": "0-4",
+     "won": false,
+     "opponent": "Viruslmao",
+     "opponent_tier": "LT2",
+     "test_tier": "HT1",
+     "candidate_passed": false,
+     "warns_delta": 2.0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577806869580226701",
+     "event_id": 112,
+     "at": "2026-12-05T11:03:23+00:00"
     }
    ],
    "purchases": []
@@ -2030,7 +2047,7 @@
    "uuid": "68c99c91-b4a3-474d-8116-81d4bbbd886f",
    "tier": "LT2",
    "retired": false,
-   "warns": 0.0,
+   "warns": 1.5,
    "pending_warns": 0.0,
    "defenses": 0.0,
    "points": 0,
@@ -2042,7 +2059,7 @@
    },
    "warns_record": {
     "wins": 0,
-    "losses": 1
+    "losses": 2
    },
    "fights": [
     {
@@ -2061,6 +2078,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577770204627476561",
      "event_id": 89,
      "at": "2026-12-02T20:06:45+00:00"
+    },
+    {
+     "kind": "warns",
+     "score": "1-4",
+     "won": false,
+     "opponent": "Viruslmao",
+     "opponent_tier": "LT2",
+     "test_tier": "HT1",
+     "candidate_passed": false,
+     "warns_delta": 1.5,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577806869580226701",
+     "event_id": 112,
+     "at": "2026-12-05T11:03:23+00:00"
     }
    ],
    "purchases": []
@@ -3056,11 +3090,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 21,
+   "points": 24,
    "points_spent": 0,
-   "total_points": 21,
+   "total_points": 24,
    "points_record": {
-    "wins": 7,
+    "wins": 8,
     "losses": 0
    },
    "warns_record": {
@@ -3186,6 +3220,23 @@
      "link": "https://discord.com/channels/981948043903533176/990386505920954378/1577792773908865035",
      "event_id": 92,
      "at": "2026-12-02T21:06:32+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-0",
+     "won": true,
+     "opponent": null,
+     "opponent_tier": null,
+     "test_tier": null,
+     "candidate_passed": null,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 3,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/981948043903533176/990386505920954378/1578514585906839552",
+     "event_id": 113,
+     "at": "2026-12-05T11:03:37+00:00"
     }
    ],
    "purchases": []
@@ -3359,7 +3410,7 @@
    "uuid": "bc8dbbf9-ed93-4d07-96b7-33103598fb0b",
    "tier": "LT2",
    "retired": false,
-   "warns": 2.0,
+   "warns": 3.5,
    "pending_warns": 0.0,
    "defenses": 0.0,
    "points": 0,
@@ -3371,9 +3422,27 @@
    },
    "warns_record": {
     "wins": 0,
-    "losses": 0
+    "losses": 1
    },
-   "fights": [],
+   "fights": [
+    {
+     "kind": "warns",
+     "score": "1-4",
+     "won": false,
+     "opponent": "Viruslmao",
+     "opponent_tier": "LT2",
+     "test_tier": "HT1",
+     "candidate_passed": false,
+     "warns_delta": 1.5,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577806869580226701",
+     "event_id": 112,
+     "at": "2026-12-05T11:03:23+00:00"
+    }
+   ],
    "purchases": []
   },
   {
@@ -3449,10 +3518,113 @@
     "losses": 0
    },
    "warns_record": {
-    "wins": 0,
-    "losses": 0
+    "wins": 5,
+    "losses": 1
    },
-   "fights": [],
+   "fights": [
+    {
+     "kind": "warns",
+     "score": "4-1",
+     "won": true,
+     "opponent": "xzTito",
+     "opponent_tier": "LT3",
+     "test_tier": "HT1",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": true,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577806869580226701",
+     "event_id": 112,
+     "at": "2026-12-05T11:03:23+00:00"
+    },
+    {
+     "kind": "warns",
+     "score": "4-1",
+     "won": true,
+     "opponent": "MilanesaCyborg",
+     "opponent_tier": "LT2",
+     "test_tier": "HT1",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": true,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577806869580226701",
+     "event_id": 112,
+     "at": "2026-12-05T11:03:23+00:00"
+    },
+    {
+     "kind": "warns",
+     "score": "4-1",
+     "won": true,
+     "opponent": "Tundra42",
+     "opponent_tier": "LT2",
+     "test_tier": "HT1",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": true,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577806869580226701",
+     "event_id": 112,
+     "at": "2026-12-05T11:03:23+00:00"
+    },
+    {
+     "kind": "warns",
+     "score": "4-0",
+     "won": true,
+     "opponent": "Jocler",
+     "opponent_tier": "LT2",
+     "test_tier": "HT1",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": true,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577806869580226701",
+     "event_id": 112,
+     "at": "2026-12-05T11:03:24+00:00"
+    },
+    {
+     "kind": "warns",
+     "score": "4-2",
+     "won": true,
+     "opponent": "ZunaMeow",
+     "opponent_tier": "HT2",
+     "test_tier": "HT1",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": true,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577806869580226701",
+     "event_id": 112,
+     "at": "2026-12-05T11:03:24+00:00"
+    },
+    {
+     "kind": "warns",
+     "score": "0-4",
+     "won": false,
+     "opponent": "zivahlol",
+     "opponent_tier": "HT1",
+     "test_tier": "HT1",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": true,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577806869580226701",
+     "event_id": 112,
+     "at": "2026-12-05T11:03:24+00:00"
+    }
+   ],
    "purchases": []
   },
   {
@@ -4047,7 +4219,7 @@
    "retired": false,
    "warns": 0.0,
    "pending_warns": 0.0,
-   "defenses": 0.0,
+   "defenses": 1.0,
    "points": 0,
    "points_spent": 0,
    "total_points": 0,
@@ -4056,10 +4228,28 @@
     "losses": 0
    },
    "warns_record": {
-    "wins": 0,
+    "wins": 1,
     "losses": 0
    },
-   "fights": [],
+   "fights": [
+    {
+     "kind": "warns",
+     "score": "4-0",
+     "won": true,
+     "opponent": "Viruslmao",
+     "opponent_tier": "LT2",
+     "test_tier": "HT1",
+     "candidate_passed": false,
+     "warns_delta": -1.0,
+     "defenses_delta": 1.0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577806869580226701",
+     "event_id": 112,
+     "at": "2026-12-05T11:03:23+00:00"
+    }
+   ],
    "purchases": []
   },
   {
@@ -4267,7 +4457,7 @@
    "uuid": "de9ad780-e34e-488c-9f98-8dbcf4fd03a8",
    "tier": "HT2",
    "retired": false,
-   "warns": 0.0,
+   "warns": 2.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
    "points": 0,
@@ -4279,13 +4469,47 @@
    },
    "warns_record": {
     "wins": 0,
-    "losses": 0
+    "losses": 1
    },
-   "fights": [],
+   "fights": [
+    {
+     "kind": "warns",
+     "score": "2-4",
+     "won": false,
+     "opponent": "Viruslmao",
+     "opponent_tier": "LT2",
+     "test_tier": "HT1",
+     "candidate_passed": false,
+     "warns_delta": 2.0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577806869580226701",
+     "event_id": 112,
+     "at": "2026-12-05T11:03:23+00:00"
+    }
+   ],
    "purchases": []
   }
  ],
  "events": [
+  {
+   "id": 113,
+   "kind": "points",
+   "summary": "4-0 W SLIZMUSS · +3 pts → 24",
+   "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-05T11:03:37+00:00"
+  },
+  {
+   "id": 112,
+   "kind": "test:fail",
+   "summary": "Viruslmao · stays LT1",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-05T11:03:23+00:00"
+  },
   {
    "id": 111,
    "kind": "test:fail",
@@ -4749,22 +4973,6 @@
    "actor": "[1.21+] SMP PvP Community #high-results#0000 via #🏆┃high-results",
    "undone": false,
    "at": "2026-11-29T11:32:00+00:00"
-  },
-  {
-   "id": 53,
-   "kind": "test:unretire",
-   "summary": "Xpera · unretired at HT3",
-   "actor": "[1.21+] SMP PvP Community #high-results#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-11-29T11:31:52+00:00"
-  },
-  {
-   "id": 52,
-   "kind": "points",
-   "summary": "4-2 W Ebyyy_ · +2 pts → 3",
-   "actor": "seed (points log 2026-11-29)",
-   "undone": false,
-   "at": "2026-11-29T11:00:00+00:00"
   }
  ]
 }
