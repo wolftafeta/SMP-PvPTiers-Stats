@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T13:04:50+00:00",
+ "generated_at": "2026-12-05T15:15:51+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -3095,9 +3095,9 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 25,
+   "points": 24,
    "points_spent": 0,
-   "total_points": 25,
+   "total_points": 24,
    "points_record": {
     "wins": 9,
     "losses": 0
@@ -3228,23 +3228,6 @@
     },
     {
      "kind": "points",
-     "score": "4-0",
-     "won": true,
-     "opponent": null,
-     "opponent_tier": null,
-     "test_tier": null,
-     "candidate_passed": null,
-     "warns_delta": 0,
-     "defenses_delta": 0,
-     "points_delta": 3,
-     "pending": false,
-     "own_test": false,
-     "link": "https://discord.com/channels/981948043903533176/990386505920954378/1578514585906839552",
-     "event_id": 113,
-     "at": "2026-12-05T11:03:37+00:00"
-    },
-    {
-     "kind": "points",
      "score": "4-3",
      "won": true,
      "opponent": "Igorsoon",
@@ -3259,6 +3242,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1578758859382722583",
      "event_id": 115,
      "at": "2026-12-05T13:04:03+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-0",
+     "won": true,
+     "opponent": null,
+     "opponent_tier": null,
+     "test_tier": null,
+     "candidate_passed": null,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 3,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/981948043903533176/990386505920954378/1578514585906839552",
+     "event_id": 116,
+     "at": "2026-12-05T15:15:11+00:00"
     }
    ],
    "purchases": []
@@ -4417,6 +4417,14 @@
  ],
  "events": [
   {
+   "id": 116,
+   "kind": "points",
+   "summary": "4-0 W SLIZMUSS · +3 pts → 24",
+   "actor": "tafetawolf via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-05T15:15:11+00:00"
+  },
+  {
    "id": 115,
    "kind": "test:fail",
    "summary": "Igorsoon · stays HT3",
@@ -4437,7 +4445,7 @@
    "kind": "points",
    "summary": "4-0 W SLIZMUSS · +3 pts → 24",
    "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
-   "undone": false,
+   "undone": true,
    "at": "2026-12-05T11:03:37+00:00"
   },
   {
@@ -4887,14 +4895,6 @@
    "actor": "[1.21+] SMP PvP Community #high-results#0000 via #🏆┃high-results",
    "undone": false,
    "at": "2026-11-29T11:32:28+00:00"
-  },
-  {
-   "id": 56,
-   "kind": "test:fail",
-   "summary": "Cowyz · stays HT3",
-   "actor": "[1.21+] SMP PvP Community #high-results#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-11-29T11:32:16+00:00"
   }
  ]
 }
