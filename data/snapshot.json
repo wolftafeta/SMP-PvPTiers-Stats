@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T16:24:18+00:00",
+ "generated_at": "2026-12-06T16:35:00+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -3444,11 +3444,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 3,
+   "points": 9,
    "points_spent": 0,
-   "total_points": 3,
+   "total_points": 9,
    "points_record": {
-    "wins": 1,
+    "wins": 3,
     "losses": 0
    },
    "warns_record": {
@@ -3472,6 +3472,40 @@
      "link": "https://discord.com/channels/981948043903533176/990386505920954378/1578102955347935265",
      "event_id": 105,
      "at": "2026-12-03T17:38:27+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-1",
+     "won": true,
+     "opponent": null,
+     "opponent_tier": null,
+     "test_tier": null,
+     "candidate_passed": null,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 3,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/981948043903533176/990386505920954378/1579174012909522946",
+     "event_id": 122,
+     "at": "2026-12-06T16:34:14+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-1",
+     "won": true,
+     "opponent": null,
+     "opponent_tier": null,
+     "test_tier": null,
+     "candidate_passed": null,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 3,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/981948043903533176/990386505920954378/1579173517080142026",
+     "event_id": 123,
+     "at": "2026-12-06T16:34:43+00:00"
     }
    ],
    "purchases": []
@@ -4586,6 +4620,22 @@
  ],
  "events": [
   {
+   "id": 123,
+   "kind": "points",
+   "summary": "4-1 W Swalified · +3 pts → 9",
+   "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-06T16:34:43+00:00"
+  },
+  {
+   "id": 122,
+   "kind": "points",
+   "summary": "4-1 W Swalified · +3 pts → 6",
+   "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-06T16:34:14+00:00"
+  },
+  {
    "id": 121,
    "kind": "test:fail",
    "summary": "69Crispy_ · stays HT3",
@@ -5048,22 +5098,6 @@
    "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
    "undone": false,
    "at": "2026-11-29T16:03:30+00:00"
-  },
-  {
-   "id": 63,
-   "kind": "test:fail",
-   "summary": "MeowMeowJavaiv · stays HT3",
-   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-11-29T12:31:42+00:00"
-  },
-  {
-   "id": 62,
-   "kind": "manual:shop",
-   "summary": "Raxify: Cooldown Reduce (-15, from #ht3-points-log)",
-   "actor": "seed (ht3-points-log)",
-   "undone": false,
-   "at": "2026-10-02T19:58:00+00:00"
   }
  ]
 }
