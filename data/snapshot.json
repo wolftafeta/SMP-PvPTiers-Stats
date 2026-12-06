@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T15:15:51+00:00",
+ "generated_at": "2026-12-06T16:07:56+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -20,6 +20,28 @@
   ]
  },
  "players": [
+  {
+   "ign": "69Crispy_",
+   "uuid": null,
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [],
+   "purchases": []
+  },
   {
    "ign": "69Crispy__",
    "uuid": "afad7029-18a6-4b1b-91c9-c98f892a93b1",
@@ -961,12 +983,12 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 22,
+   "points": 25,
    "points_spent": 0,
-   "total_points": 22,
+   "total_points": 25,
    "points_record": {
-    "wins": 9,
-    "losses": 0
+    "wins": 10,
+    "losses": 1
    },
    "warns_record": {
     "wins": 0,
@@ -1125,6 +1147,40 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1576629685872361513",
      "event_id": 64,
      "at": "2026-11-29T16:03:30+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "3-4",
+     "won": false,
+     "opponent": "LunaWasMe",
+     "opponent_tier": null,
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1579154948455927985",
+     "event_id": 119,
+     "at": "2026-12-06T16:07:24+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-0",
+     "won": true,
+     "opponent": "69Crispy_",
+     "opponent_tier": null,
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 3,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1579156861381247123",
+     "event_id": 121,
+     "at": "2026-12-06T16:07:39+00:00"
     }
    ],
    "purchases": []
@@ -1238,11 +1294,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 26,
+   "points": 29,
    "points_spent": 0,
-   "total_points": 26,
+   "total_points": 29,
    "points_record": {
-    "wins": 9,
+    "wins": 10,
     "losses": 0
    },
    "warns_record": {
@@ -1402,6 +1458,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577779044240466073",
      "event_id": 90,
      "at": "2026-12-02T20:10:38+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-0",
+     "won": true,
+     "opponent": "69Crispy_",
+     "opponent_tier": null,
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 3,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1579156861381247123",
+     "event_id": 121,
+     "at": "2026-12-06T16:07:39+00:00"
     }
    ],
    "purchases": []
@@ -1493,8 +1566,8 @@
   {
    "ign": "ItsN1ko",
    "uuid": "1d68b02c-4869-42e9-8b06-c218617ab2a3",
-   "tier": "LT2",
-   "retired": false,
+   "tier": "HT2",
+   "retired": true,
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 2.0,
@@ -1506,7 +1579,7 @@
     "losses": 0
    },
    "warns_record": {
-    "wins": 2,
+    "wins": 3,
     "losses": 0
    },
    "fights": [
@@ -1543,6 +1616,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577715554456830074",
      "event_id": 80,
      "at": "2026-12-02T15:58:22+00:00"
+    },
+    {
+     "kind": "warns",
+     "score": "4-0",
+     "won": true,
+     "opponent": "LunaWasMe",
+     "opponent_tier": "HT3",
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": -1.0,
+     "defenses_delta": 1.0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1579154948455927985",
+     "event_id": 119,
+     "at": "2026-12-06T16:07:24+00:00"
     }
    ],
    "purchases": []
@@ -1983,6 +2073,28 @@
      "at": "2026-12-04T11:40:37+00:00"
     }
    ],
+   "purchases": []
+  },
+  {
+   "ign": "LunaWasMe",
+   "uuid": "3330d559-c5e0-467f-95c5-2918e693f610",
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [],
    "purchases": []
   },
   {
@@ -3095,11 +3207,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 24,
+   "points": 27,
    "points_spent": 0,
-   "total_points": 24,
+   "total_points": 27,
    "points_record": {
-    "wins": 9,
+    "wins": 10,
     "losses": 0
    },
    "warns_record": {
@@ -3259,6 +3371,23 @@
      "link": "https://discord.com/channels/981948043903533176/990386505920954378/1578514585906839552",
      "event_id": 116,
      "at": "2026-12-05T15:15:11+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-0",
+     "won": true,
+     "opponent": null,
+     "opponent_tier": null,
+     "test_tier": null,
+     "candidate_passed": null,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 3,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/981948043903533176/990386505920954378/1578514585906839552",
+     "event_id": 118,
+     "at": "2026-12-06T16:07:18+00:00"
     }
    ],
    "purchases": []
@@ -4393,6 +4522,46 @@
    ]
   },
   {
+   "ign": "Zooming",
+   "uuid": "521aa5ce-2a09-4e09-94ce-709f92786ead",
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 1
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [
+    {
+     "kind": "points",
+     "score": "0-4",
+     "won": false,
+     "opponent": "LunaWasMe",
+     "opponent_tier": null,
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1579154948455927985",
+     "event_id": 119,
+     "at": "2026-12-06T16:07:24+00:00"
+    }
+   ],
+   "purchases": []
+  },
+  {
    "ign": "ZunaMeow",
    "uuid": "de9ad780-e34e-488c-9f98-8dbcf4fd03a8",
    "tier": "HT2",
@@ -4416,6 +4585,46 @@
   }
  ],
  "events": [
+  {
+   "id": 121,
+   "kind": "test:fail",
+   "summary": "69Crispy_ · stays HT3",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-06T16:07:39+00:00"
+  },
+  {
+   "id": 120,
+   "kind": "test:retire",
+   "summary": "ItsN1ko · retired at HT2",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-06T16:07:34+00:00"
+  },
+  {
+   "id": 119,
+   "kind": "test:fail",
+   "summary": "LunaWasMe · stays HT3",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-06T16:07:24+00:00"
+  },
+  {
+   "id": 118,
+   "kind": "points",
+   "summary": "4-0 W SLIZMUSS · +3 pts → 27",
+   "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-06T16:07:18+00:00"
+  },
+  {
+   "id": 117,
+   "kind": "test:fail",
+   "summary": "Viruslmao · stays LT1",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": true,
+   "at": "2026-12-06T16:07:05+00:00"
+  },
   {
    "id": 116,
    "kind": "points",
@@ -4855,46 +5064,6 @@
    "actor": "seed (ht3-points-log)",
    "undone": false,
    "at": "2026-10-02T19:58:00+00:00"
-  },
-  {
-   "id": 61,
-   "kind": "manual:shop",
-   "summary": "DogTM: 3 Months Custom Role (-15, from #ht3-points-log)",
-   "actor": "seed (ht3-points-log)",
-   "undone": false,
-   "at": "2026-09-16T13:18:00+00:00"
-  },
-  {
-   "id": 60,
-   "kind": "manual:tier",
-   "summary": "oSilasghg tier LT2 → HT3 (staff: he is HT3 now)",
-   "actor": "staff via chat",
-   "undone": false,
-   "at": "2026-11-29T11:54:37+00:00"
-  },
-  {
-   "id": 59,
-   "kind": "points",
-   "summary": "4-3 W Xenox25 · +1 pts → 21",
-   "actor": "seed fix (27 Nov high-results)",
-   "undone": false,
-   "at": "2026-11-27T19:15:00+00:00"
-  },
-  {
-   "id": 58,
-   "kind": "test:pass",
-   "summary": "DogTM · HT3 → LT2 · warns/defenses reset · bridging to HT2",
-   "actor": "[1.21+] SMP PvP Community #high-results#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-11-29T11:32:36+00:00"
-  },
-  {
-   "id": 57,
-   "kind": "test:unretire",
-   "summary": "Ranush · unretired at LT2",
-   "actor": "[1.21+] SMP PvP Community #high-results#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-11-29T11:32:28+00:00"
   }
  ]
 }
