@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T04:21:12+00:00",
+ "generated_at": "2026-12-07T06:17:21+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -3640,7 +3640,7 @@
   {
    "ign": "Tbotliam",
    "uuid": "97169897-6448-4fc2-a8b5-8262cf9eab4d",
-   "tier": "HT3",
+   "tier": "LT3",
    "retired": false,
    "warns": 0.0,
    "pending_warns": 0.0,
@@ -4707,6 +4707,14 @@
  ],
  "events": [
   {
+   "id": 127,
+   "kind": "manual:tier",
+   "summary": "Tbotliam tier → LT3",
+   "actor": "tafetawolf",
+   "undone": false,
+   "at": "2026-12-07T06:16:35+00:00"
+  },
+  {
    "id": 126,
    "kind": "test:fail",
    "summary": "Tbotliam · stays HT3",
@@ -5177,14 +5185,6 @@
    "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
    "undone": false,
    "at": "2026-11-29T18:40:26+00:00"
-  },
-  {
-   "id": 67,
-   "kind": "manual:tier",
-   "summary": "scariestdeez tier → LT3",
-   "actor": "tafetawolf",
-   "undone": false,
-   "at": "2026-11-29T18:30:25+00:00"
   }
  ]
 }
