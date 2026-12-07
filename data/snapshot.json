@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T12:12:05+00:00",
+ "generated_at": "2026-12-07T12:28:39+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -4064,11 +4064,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 0,
+   "points": 2,
    "points_spent": 0,
-   "total_points": 0,
+   "total_points": 2,
    "points_record": {
-    "wins": 0,
+    "wins": 2,
     "losses": 1
    },
    "warns_record": {
@@ -4092,30 +4092,7 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1578758859382722583",
      "event_id": 115,
      "at": "2026-12-05T13:04:03+00:00"
-    }
-   ],
-   "purchases": []
-  },
-  {
-   "ign": "Wonexyy",
-   "uuid": null,
-   "tier": "HT3",
-   "retired": false,
-   "warns": 0.0,
-   "pending_warns": 0.0,
-   "defenses": 0.0,
-   "points": 1,
-   "points_spent": 0,
-   "total_points": 1,
-   "points_record": {
-    "wins": 1,
-    "losses": 0
-   },
-   "warns_record": {
-    "wins": 0,
-    "losses": 0
-   },
-   "fights": [
+    },
     {
      "kind": "points",
      "score": "4-3",
@@ -4130,10 +4107,49 @@
      "pending": false,
      "own_test": false,
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1579470360728969329",
-     "event_id": 128,
-     "at": "2026-12-07T12:11:20+00:00"
+     "event_id": 129,
+     "at": "2026-12-07T12:27:52+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-3",
+     "won": true,
+     "opponent": "Shyime",
+     "opponent_tier": null,
+     "test_tier": "HT3",
+     "candidate_passed": true,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 1,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1579474560514785452",
+     "event_id": 130,
+     "at": "2026-12-07T12:28:00+00:00"
     }
    ],
+   "purchases": []
+  },
+  {
+   "ign": "Wonexyy",
+   "uuid": null,
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [],
    "purchases": []
   },
   {
@@ -4769,11 +4785,27 @@
  ],
  "events": [
   {
-   "id": 128,
+   "id": 130,
+   "kind": "test:pass",
+   "summary": "Shyime · HT3 → HT3",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-07T12:28:00+00:00"
+  },
+  {
+   "id": 129,
    "kind": "test:pass",
    "summary": "Shyime · LT3 → HT3",
    "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
    "undone": false,
+   "at": "2026-12-07T12:27:52+00:00"
+  },
+  {
+   "id": 128,
+   "kind": "test:pass",
+   "summary": "Shyime · LT3 → HT3",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": true,
    "at": "2026-12-07T12:11:19+00:00"
   },
   {
@@ -5231,22 +5263,6 @@
    "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
    "undone": false,
    "at": "2026-11-30T20:09:41+00:00"
-  },
-  {
-   "id": 70,
-   "kind": "test:fail",
-   "summary": "P1vt05 · stays HT3",
-   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-11-30T11:37:12+00:00"
-  },
-  {
-   "id": 69,
-   "kind": "test:demote",
-   "summary": "xzTito · LT2 → LT3 · warns/defenses reset",
-   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-11-30T11:18:27+00:00"
   }
  ]
 }
