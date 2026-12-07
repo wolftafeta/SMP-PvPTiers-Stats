@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T03:57:00+00:00",
+ "generated_at": "2026-12-07T04:21:12+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -1001,11 +1001,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 25,
+   "points": 27,
    "points_spent": 0,
-   "total_points": 25,
+   "total_points": 27,
    "points_record": {
-    "wins": 10,
+    "wins": 11,
     "losses": 1
    },
    "warns_record": {
@@ -1199,6 +1199,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1579156861381247123",
      "event_id": 121,
      "at": "2026-12-06T16:07:39+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-2",
+     "won": true,
+     "opponent": "Tbotliam",
+     "opponent_tier": null,
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 2,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1579351851474751511",
+     "event_id": 126,
+     "at": "2026-12-07T04:20:24+00:00"
     }
    ],
    "purchases": []
@@ -2180,18 +2197,36 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 0,
+   "points": 3,
    "points_spent": 0,
-   "total_points": 0,
+   "total_points": 3,
    "points_record": {
-    "wins": 0,
+    "wins": 1,
     "losses": 0
    },
    "warns_record": {
     "wins": 0,
     "losses": 0
    },
-   "fights": [],
+   "fights": [
+    {
+     "kind": "points",
+     "score": "4-0",
+     "won": true,
+     "opponent": "Tbotliam",
+     "opponent_tier": null,
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 3,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1579351851474751511",
+     "event_id": 126,
+     "at": "2026-12-07T04:20:24+00:00"
+    }
+   ],
    "purchases": []
   },
   {
@@ -4672,6 +4707,14 @@
  ],
  "events": [
   {
+   "id": 126,
+   "kind": "test:fail",
+   "summary": "Tbotliam · stays HT3",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-07T04:20:24+00:00"
+  },
+  {
    "id": 125,
    "kind": "test:fail",
    "summary": "reluctate · stays HT3",
@@ -5142,14 +5185,6 @@
    "actor": "tafetawolf",
    "undone": false,
    "at": "2026-11-29T18:30:25+00:00"
-  },
-  {
-   "id": 66,
-   "kind": "manual:tier",
-   "summary": "XAK__ tier → LT3",
-   "actor": "tafetawolf",
-   "undone": false,
-   "at": "2026-11-29T18:29:32+00:00"
   }
  ]
 }
