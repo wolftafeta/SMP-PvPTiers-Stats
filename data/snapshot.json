@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T12:28:39+00:00",
+ "generated_at": "2026-12-07T14:29:27+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -4124,8 +4124,8 @@
      "pending": false,
      "own_test": false,
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1579474560514785452",
-     "event_id": 130,
-     "at": "2026-12-07T12:28:00+00:00"
+     "event_id": 131,
+     "at": "2026-12-07T14:28:41+00:00"
     }
    ],
    "purchases": []
@@ -4785,11 +4785,19 @@
  ],
  "events": [
   {
-   "id": 130,
+   "id": 131,
    "kind": "test:pass",
    "summary": "Shyime · HT3 → HT3",
    "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
    "undone": false,
+   "at": "2026-12-07T14:28:41+00:00"
+  },
+  {
+   "id": 130,
+   "kind": "test:pass",
+   "summary": "Shyime · HT3 → HT3",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": true,
    "at": "2026-12-07T12:28:00+00:00"
   },
   {
@@ -5255,14 +5263,6 @@
    "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
    "undone": true,
    "at": "2026-12-01T12:52:17+00:00"
-  },
-  {
-   "id": 71,
-   "kind": "points",
-   "summary": "4-2 W Droodfull · +2 pts → 2",
-   "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-11-30T20:09:41+00:00"
   }
  ]
 }
