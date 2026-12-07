@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T06:17:21+00:00",
+ "generated_at": "2026-12-07T12:12:05+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -3287,6 +3287,28 @@
    ]
   },
   {
+   "ign": "Shyime",
+   "uuid": "56d346ab-f008-4ba5-aa0c-b2ecaed7c6ae",
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [],
+   "purchases": []
+  },
+  {
    "ign": "SLIZMUSS",
    "uuid": "6bc0f34e-2c3c-4d20-a645-b2937b8dc7a2",
    "tier": "HT3",
@@ -4075,6 +4097,46 @@
    "purchases": []
   },
   {
+   "ign": "Wonexyy",
+   "uuid": null,
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 1,
+   "points_spent": 0,
+   "total_points": 1,
+   "points_record": {
+    "wins": 1,
+    "losses": 0
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [
+    {
+     "kind": "points",
+     "score": "4-3",
+     "won": true,
+     "opponent": "Shyime",
+     "opponent_tier": null,
+     "test_tier": "HT3",
+     "candidate_passed": true,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 1,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1579470360728969329",
+     "event_id": 128,
+     "at": "2026-12-07T12:11:20+00:00"
+    }
+   ],
+   "purchases": []
+  },
+  {
    "ign": "x_sweat_x",
    "uuid": "77c9efd3-66ba-4647-8db3-e28761ea8e18",
    "tier": "LT2",
@@ -4707,6 +4769,14 @@
  ],
  "events": [
   {
+   "id": 128,
+   "kind": "test:pass",
+   "summary": "Shyime · LT3 → HT3",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-07T12:11:19+00:00"
+  },
+  {
    "id": 127,
    "kind": "manual:tier",
    "summary": "Tbotliam tier → LT3",
@@ -5177,14 +5247,6 @@
    "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
    "undone": false,
    "at": "2026-11-30T11:18:27+00:00"
-  },
-  {
-   "id": 68,
-   "kind": "points",
-   "summary": "4-1 W wonexxY · +3 pts → 3",
-   "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-11-29T18:40:26+00:00"
   }
  ]
 }
