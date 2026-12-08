@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T22:21:18+00:00",
+ "generated_at": "2026-12-08T06:05:54+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -700,7 +700,7 @@
    "total_points": 30,
    "points_record": {
     "wins": 11,
-    "losses": 2
+    "losses": 3
    },
    "warns_record": {
     "wins": 0,
@@ -927,6 +927,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1578051042313113732",
      "event_id": 106,
      "at": "2026-12-03T21:41:53+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "2-4",
+     "won": false,
+     "opponent": "apollothegreat12",
+     "opponent_tier": null,
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1579740584392917106",
+     "event_id": 133,
+     "at": "2026-12-08T06:05:06+00:00"
     }
    ],
    "purchases": []
@@ -3637,6 +3654,46 @@
    "purchases": []
   },
   {
+   "ign": "swingleft",
+   "uuid": "10bf4be9-3b49-4a68-aebc-c9d6128a9c18",
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 1
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [
+    {
+     "kind": "points",
+     "score": "1-4",
+     "won": false,
+     "opponent": "apollothegreat12",
+     "opponent_tier": null,
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1579740584392917106",
+     "event_id": 133,
+     "at": "2026-12-08T06:05:06+00:00"
+    }
+   ],
+   "purchases": []
+  },
+  {
    "ign": "Tankrx",
    "uuid": "2c3cba7b-d6a2-4b68-98ff-44c580b30201",
    "tier": "LT2",
@@ -3721,9 +3778,9 @@
    "uuid": "bc8dbbf9-ed93-4d07-96b7-33103598fb0b",
    "tier": "LT2",
    "retired": false,
-   "warns": 2.0,
+   "warns": 1.0,
    "pending_warns": 0.0,
-   "defenses": 0.0,
+   "defenses": 1.0,
    "points": 0,
    "points_spent": 0,
    "total_points": 0,
@@ -3732,10 +3789,28 @@
     "losses": 0
    },
    "warns_record": {
-    "wins": 0,
+    "wins": 1,
     "losses": 0
    },
-   "fights": [],
+   "fights": [
+    {
+     "kind": "warns",
+     "score": "4-2",
+     "won": true,
+     "opponent": "apollothegreat12",
+     "opponent_tier": "HT3",
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": -1.0,
+     "defenses_delta": 1.0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1579740584392917106",
+     "event_id": 133,
+     "at": "2026-12-08T06:05:06+00:00"
+    }
+   ],
    "purchases": []
   },
   {
@@ -4802,6 +4877,14 @@
  ],
  "events": [
   {
+   "id": 133,
+   "kind": "test:fail",
+   "summary": "apollothegreat12 · stays HT3",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-08T06:05:06+00:00"
+  },
+  {
    "id": 132,
    "kind": "points",
    "summary": "4-2 W SLIZMUSS · +2 pts → 29",
@@ -5272,14 +5355,6 @@
    "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
    "undone": false,
    "at": "2026-12-01T12:53:56+00:00"
-  },
-  {
-   "id": 73,
-   "kind": "test:pass",
-   "summary": "Dalft · LT3 → HT3",
-   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
-   "undone": true,
-   "at": "2026-12-01T12:53:40+00:00"
   }
  ]
 }
