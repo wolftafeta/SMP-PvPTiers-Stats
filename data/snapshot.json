@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T19:08:10+00:00",
+ "generated_at": "2026-12-09T23:54:45+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -3900,7 +3900,7 @@
    },
    "warns_record": {
     "wins": 1,
-    "losses": 0
+    "losses": 1
    },
    "fights": [
     {
@@ -3919,6 +3919,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1576263056659583004",
      "event_id": 56,
      "at": "2026-11-29T11:32:16+00:00"
+    },
+    {
+     "kind": "warns",
+     "score": "0-4",
+     "won": false,
+     "opponent": "Tundra42",
+     "opponent_tier": "LT2",
+     "test_tier": "HT2",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": true,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1580371962071359651",
+     "event_id": 143,
+     "at": "2026-12-09T23:53:57+00:00"
     }
    ],
    "purchases": []
@@ -3968,9 +3985,9 @@
    "uuid": "bc8dbbf9-ed93-4d07-96b7-33103598fb0b",
    "tier": "LT2",
    "retired": false,
-   "warns": 1.0,
+   "warns": 0.0,
    "pending_warns": 0.0,
-   "defenses": 1.0,
+   "defenses": 2.0,
    "points": 0,
    "points_spent": 0,
    "total_points": 0,
@@ -3979,7 +3996,7 @@
     "losses": 0
    },
    "warns_record": {
-    "wins": 1,
+    "wins": 2,
     "losses": 0
    },
    "fights": [
@@ -3999,6 +4016,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1579740584392917106",
      "event_id": 133,
      "at": "2026-12-08T06:05:06+00:00"
+    },
+    {
+     "kind": "warns",
+     "score": "4-0",
+     "won": true,
+     "opponent": "Tankrx",
+     "opponent_tier": "LT2",
+     "test_tier": "HT2",
+     "candidate_passed": false,
+     "warns_delta": -2.0,
+     "defenses_delta": 1.0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1580371962071359651",
+     "event_id": 143,
+     "at": "2026-12-09T23:53:57+00:00"
     }
    ],
    "purchases": []
@@ -5118,6 +5152,14 @@
  ],
  "events": [
   {
+   "id": 143,
+   "kind": "test:fail",
+   "summary": "Tankrx · stays LT2",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-09T23:53:57+00:00"
+  },
+  {
    "id": 142,
    "kind": "points",
    "summary": "4-0 W Swalified · +3 pts → 18",
@@ -5588,14 +5630,6 @@
    "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
    "undone": false,
    "at": "2026-12-02T19:33:08+00:00"
-  },
-  {
-   "id": 83,
-   "kind": "points",
-   "summary": "4-0 W SLIZMUSS · +3 pts → 18",
-   "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-12-02T19:16:12+00:00"
   }
  ]
 }
