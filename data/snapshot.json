@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T15:25:52+00:00",
+ "generated_at": "2026-12-09T17:01:34+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -2373,11 +2373,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 2.0,
-   "points": 55,
+   "points": 58,
    "points_spent": 0,
-   "total_points": 55,
+   "total_points": 58,
    "points_record": {
-    "wins": 20,
+    "wins": 21,
     "losses": 0
    },
    "warns_record": {
@@ -2741,6 +2741,23 @@
      "link": "https://discord.com/channels/981948043903533176/990386505920954378/1579571817700401315",
      "event_id": 134,
      "at": "2026-12-08T07:22:28+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-0",
+     "won": true,
+     "opponent": null,
+     "opponent_tier": null,
+     "test_tier": null,
+     "candidate_passed": null,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 3,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/981948043903533176/990386505920954378/1580267816492474368",
+     "event_id": 136,
+     "at": "2026-12-09T17:00:46+00:00"
     }
    ],
    "purchases": []
@@ -4933,6 +4950,14 @@
  ],
  "events": [
   {
+   "id": 136,
+   "kind": "points",
+   "summary": "4-0 W oSilasghg · +3 pts → 58",
+   "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-09T17:00:46+00:00"
+  },
+  {
    "id": 135,
    "kind": "test:pass",
    "summary": "kyotojackson · LT3 → HT3",
@@ -5403,14 +5428,6 @@
    "actor": "tafetawolf",
    "undone": false,
    "at": "2026-12-02T12:06:33+00:00"
-  },
-  {
-   "id": 76,
-   "kind": "test:pass",
-   "summary": "qPylix · LT3 → HT3",
-   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-12-01T22:40:11+00:00"
   }
  ]
 }
