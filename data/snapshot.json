@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T17:26:16+00:00",
+ "generated_at": "2026-12-09T18:06:21+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -390,6 +390,28 @@
   {
    "ign": "BigHippo131",
    "uuid": "e95a7349-9efd-4772-b673-7cf20f4533f1",
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [],
+   "purchases": []
+  },
+  {
+   "ign": "chalkyxv",
+   "uuid": "8083e56d-fd9c-4c20-bd19-ded4c1aa3f8c",
    "tier": "HT3",
    "retired": false,
    "warns": 0.0,
@@ -4165,7 +4187,7 @@
    "total_points": 6,
    "points_record": {
     "wins": 3,
-    "losses": 2
+    "losses": 3
    },
    "warns_record": {
     "wins": 0,
@@ -4256,6 +4278,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1580274197580488975",
      "event_id": 137,
      "at": "2026-12-09T17:25:29+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "0-4",
+     "won": false,
+     "opponent": "chalkyxv",
+     "opponent_tier": null,
+     "test_tier": "HT3",
+     "candidate_passed": true,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1580284286576103556",
+     "event_id": 138,
+     "at": "2026-12-09T18:05:35+00:00"
     }
    ],
    "purchases": []
@@ -4989,6 +5028,14 @@
  ],
  "events": [
   {
+   "id": 138,
+   "kind": "test:pass",
+   "summary": "chalkyxv · LT3 → HT3",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-09T18:05:35+00:00"
+  },
+  {
    "id": 137,
    "kind": "test:pass",
    "summary": "Jevreji · LT3 → HT3",
@@ -5459,14 +5506,6 @@
    "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
    "undone": false,
    "at": "2026-12-02T15:51:45+00:00"
-  },
-  {
-   "id": 78,
-   "kind": "test:fail",
-   "summary": "Swalified · stays HT3",
-   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-12-02T15:48:34+00:00"
   }
  ]
 }
