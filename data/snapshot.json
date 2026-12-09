@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T17:01:34+00:00",
+ "generated_at": "2026-12-09T17:26:16+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -1704,6 +1704,28 @@
      "at": "2026-12-06T16:07:24+00:00"
     }
    ],
+   "purchases": []
+  },
+  {
+   "ign": "Jevreji",
+   "uuid": "74f7a473-b998-4c22-a3d2-835e8d68de44",
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [],
    "purchases": []
   },
   {
@@ -4138,11 +4160,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 5,
+   "points": 6,
    "points_spent": 0,
-   "total_points": 5,
+   "total_points": 6,
    "points_record": {
-    "wins": 2,
+    "wins": 3,
     "losses": 2
    },
    "warns_record": {
@@ -4217,6 +4239,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1578065216350986341",
      "event_id": 102,
      "at": "2026-12-03T17:11:34+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-3",
+     "won": true,
+     "opponent": "Jevreji",
+     "opponent_tier": null,
+     "test_tier": "HT3",
+     "candidate_passed": true,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 1,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1580274197580488975",
+     "event_id": 137,
+     "at": "2026-12-09T17:25:29+00:00"
     }
    ],
    "purchases": []
@@ -4950,6 +4989,14 @@
  ],
  "events": [
   {
+   "id": 137,
+   "kind": "test:pass",
+   "summary": "Jevreji · LT3 → HT3",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-09T17:25:29+00:00"
+  },
+  {
    "id": 136,
    "kind": "points",
    "summary": "4-0 W oSilasghg · +3 pts → 58",
@@ -5420,14 +5467,6 @@
    "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
    "undone": false,
    "at": "2026-12-02T15:48:34+00:00"
-  },
-  {
-   "id": 77,
-   "kind": "manual:shop",
-   "summary": "Seismical: CD Reduction",
-   "actor": "tafetawolf",
-   "undone": false,
-   "at": "2026-12-02T12:06:33+00:00"
   }
  ]
 }
