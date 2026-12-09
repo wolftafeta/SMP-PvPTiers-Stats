@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T18:09:28+00:00",
+ "generated_at": "2026-12-09T18:33:17+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -3726,11 +3726,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 9,
+   "points": 12,
    "points_spent": 0,
-   "total_points": 9,
+   "total_points": 12,
    "points_record": {
-    "wins": 3,
+    "wins": 4,
     "losses": 0
    },
    "warns_record": {
@@ -3788,6 +3788,23 @@
      "link": "https://discord.com/channels/981948043903533176/990386505920954378/1579173517080142026",
      "event_id": 123,
      "at": "2026-12-06T16:34:43+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-1",
+     "won": true,
+     "opponent": null,
+     "opponent_tier": null,
+     "test_tier": null,
+     "candidate_passed": null,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 3,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/981948043903533176/990386505920954378/1580287753269280804",
+     "event_id": 140,
+     "at": "2026-12-09T18:32:29+00:00"
     }
    ],
    "purchases": []
@@ -5067,6 +5084,14 @@
  ],
  "events": [
   {
+   "id": 140,
+   "kind": "points",
+   "summary": "4-1 W Swalified · +3 pts → 12",
+   "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-09T18:32:29+00:00"
+  },
+  {
    "id": 139,
    "kind": "test:pass",
    "summary": "GottesRecht · LT3 → HT3",
@@ -5537,14 +5562,6 @@
    "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
    "undone": false,
    "at": "2026-12-02T18:52:24+00:00"
-  },
-  {
-   "id": 80,
-   "kind": "test:fail",
-   "summary": "F4nix · stays HT3",
-   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-12-02T15:58:22+00:00"
   }
  ]
 }
