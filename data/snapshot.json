@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T16:40:19+00:00",
+ "generated_at": "2026-12-10T16:47:18+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -4684,7 +4684,7 @@
   {
    "ign": "woollymammoths",
    "uuid": null,
-   "tier": null,
+   "tier": "HT2",
    "retired": false,
    "warns": 0.0,
    "pending_warns": 0.0,
@@ -5353,6 +5353,14 @@
  ],
  "events": [
   {
+   "id": 147,
+   "kind": "manual:tier",
+   "summary": "woollymammoths tier → HT2",
+   "actor": "tafetawolf",
+   "undone": false,
+   "at": "2026-12-10T16:46:32+00:00"
+  },
+  {
    "id": 146,
    "kind": "test:pass",
    "summary": "woollymammoths · HT3 → HT2 · warns/defenses reset",
@@ -5823,14 +5831,6 @@
    "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
    "undone": false,
    "at": "2026-12-02T20:03:34+00:00"
-  },
-  {
-   "id": 87,
-   "kind": "test:fail",
-   "summary": "MilanesaCyborg · stays LT2",
-   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
-   "undone": true,
-   "at": "2026-12-02T20:03:27+00:00"
   }
  ]
 }
