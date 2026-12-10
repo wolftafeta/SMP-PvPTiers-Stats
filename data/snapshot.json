@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T16:47:18+00:00",
+ "generated_at": "2026-12-10T16:49:58+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -2579,11 +2579,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 2.0,
-   "points": 58,
+   "points": 61,
    "points_spent": 0,
-   "total_points": 58,
+   "total_points": 61,
    "points_record": {
-    "wins": 21,
+    "wins": 22,
     "losses": 0
    },
    "warns_record": {
@@ -2964,6 +2964,23 @@
      "link": "https://discord.com/channels/981948043903533176/990386505920954378/1580267816492474368",
      "event_id": 136,
      "at": "2026-12-09T17:00:46+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-1",
+     "won": true,
+     "opponent": "Raxify",
+     "opponent_tier": null,
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 3,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1580627445713871039",
+     "event_id": 148,
+     "at": "2026-12-10T16:49:10+00:00"
     }
    ],
    "purchases": []
@@ -4461,6 +4478,46 @@
    "purchases": []
   },
   {
+   "ign": "wonexxxy",
+   "uuid": null,
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 1
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [
+    {
+     "kind": "points",
+     "score": "2-4",
+     "won": false,
+     "opponent": "Raxify",
+     "opponent_tier": null,
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1580627445713871039",
+     "event_id": 148,
+     "at": "2026-12-10T16:49:10+00:00"
+    }
+   ],
+   "purchases": []
+  },
+  {
    "ign": "wonexxY",
    "uuid": "011c1762-162c-4893-9758-e35022b3da1e",
    "tier": "HT3",
@@ -5353,6 +5410,14 @@
  ],
  "events": [
   {
+   "id": 148,
+   "kind": "test:fail",
+   "summary": "Raxify · stays HT3",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-10T16:49:10+00:00"
+  },
+  {
    "id": 147,
    "kind": "manual:tier",
    "summary": "woollymammoths tier → HT2",
@@ -5823,14 +5888,6 @@
    "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
    "undone": false,
    "at": "2026-12-02T20:06:45+00:00"
-  },
-  {
-   "id": 88,
-   "kind": "points",
-   "summary": "4-1 W Seismical · +3 pts → 4",
-   "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-12-02T20:03:34+00:00"
   }
  ]
 }
