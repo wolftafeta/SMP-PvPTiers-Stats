@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T16:13:44+00:00",
+ "generated_at": "2026-12-10T16:40:19+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -1925,7 +1925,7 @@
    "uuid": "1c4b8e17-ae22-47cf-a666-5ccbf6b4612d",
    "tier": "LT2",
    "retired": false,
-   "warns": 1.0,
+   "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
    "points": 0,
@@ -1937,27 +1937,9 @@
    },
    "warns_record": {
     "wins": 0,
-    "losses": 1
+    "losses": 0
    },
-   "fights": [
-    {
-     "kind": "warns",
-     "score": "2-4",
-     "won": false,
-     "opponent": "woollymammoths",
-     "opponent_tier": "HT3",
-     "test_tier": "HT2",
-     "candidate_passed": true,
-     "warns_delta": 1.0,
-     "defenses_delta": 0,
-     "points_delta": 0,
-     "pending": false,
-     "own_test": false,
-     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1580618314768588961",
-     "event_id": 146,
-     "at": "2026-12-10T16:12:53+00:00"
-    }
-   ],
+   "fights": [],
    "purchases": []
   },
   {
@@ -4063,7 +4045,7 @@
    "uuid": "2c3cba7b-d6a2-4b68-98ff-44c580b30201",
    "tier": "LT2",
    "retired": false,
-   "warns": 2.0,
+   "warns": 1.0,
    "pending_warns": 0.0,
    "defenses": 2.0,
    "points": 0,
@@ -4075,7 +4057,7 @@
    },
    "warns_record": {
     "wins": 1,
-    "losses": 2
+    "losses": 1
    },
    "fights": [
     {
@@ -4111,23 +4093,6 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1580371962071359651",
      "event_id": 143,
      "at": "2026-12-09T23:53:57+00:00"
-    },
-    {
-     "kind": "warns",
-     "score": "2-4",
-     "won": false,
-     "opponent": "woollymammoths",
-     "opponent_tier": "HT3",
-     "test_tier": "HT2",
-     "candidate_passed": true,
-     "warns_delta": 1.0,
-     "defenses_delta": 0,
-     "points_delta": 0,
-     "pending": false,
-     "own_test": false,
-     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1580618314768588961",
-     "event_id": 146,
-     "at": "2026-12-10T16:12:53+00:00"
     }
    ],
    "purchases": []
@@ -4177,7 +4142,7 @@
    "uuid": "b7cffce9-2a20-464c-b61f-2f99fc140e62",
    "tier": "LT2",
    "retired": false,
-   "warns": 1.0,
+   "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
    "points": 0,
@@ -4189,27 +4154,9 @@
    },
    "warns_record": {
     "wins": 0,
-    "losses": 1
+    "losses": 0
    },
-   "fights": [
-    {
-     "kind": "warns",
-     "score": "2-4",
-     "won": false,
-     "opponent": "woollymammoths",
-     "opponent_tier": "HT3",
-     "test_tier": "HT2",
-     "candidate_passed": true,
-     "warns_delta": 1.0,
-     "defenses_delta": 0,
-     "points_delta": 0,
-     "pending": false,
-     "own_test": false,
-     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1580618314768588961",
-     "event_id": 146,
-     "at": "2026-12-10T16:12:53+00:00"
-    }
-   ],
+   "fights": [],
    "purchases": []
   },
   {
@@ -4737,7 +4684,7 @@
   {
    "ign": "woollymammoths",
    "uuid": null,
-   "tier": "HT2",
+   "tier": null,
    "retired": false,
    "warns": 0.0,
    "pending_warns": 0.0,
@@ -4750,113 +4697,10 @@
     "losses": 0
    },
    "warns_record": {
-    "wins": 5,
-    "losses": 1
+    "wins": 0,
+    "losses": 0
    },
-   "fights": [
-    {
-     "kind": "warns",
-     "score": "4-0",
-     "won": true,
-     "opponent": "Iluminum_",
-     "opponent_tier": "HT3",
-     "test_tier": "HT2",
-     "candidate_passed": true,
-     "warns_delta": 0,
-     "defenses_delta": 0,
-     "points_delta": 0,
-     "pending": false,
-     "own_test": true,
-     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1580618314768588961",
-     "event_id": 146,
-     "at": "2026-12-10T16:12:53+00:00"
-    },
-    {
-     "kind": "warns",
-     "score": "4-1",
-     "won": true,
-     "opponent": "Waffles1112",
-     "opponent_tier": "HT3",
-     "test_tier": "HT2",
-     "candidate_passed": true,
-     "warns_delta": 0,
-     "defenses_delta": 0,
-     "points_delta": 0,
-     "pending": false,
-     "own_test": true,
-     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1580618314768588961",
-     "event_id": 146,
-     "at": "2026-12-10T16:12:53+00:00"
-    },
-    {
-     "kind": "warns",
-     "score": "4-2",
-     "won": true,
-     "opponent": "Kariity",
-     "opponent_tier": "LT2",
-     "test_tier": "HT2",
-     "candidate_passed": true,
-     "warns_delta": 0,
-     "defenses_delta": 0,
-     "points_delta": 0,
-     "pending": false,
-     "own_test": true,
-     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1580618314768588961",
-     "event_id": 146,
-     "at": "2026-12-10T16:12:53+00:00"
-    },
-    {
-     "kind": "warns",
-     "score": "4-2",
-     "won": true,
-     "opponent": "Tryh4rdy",
-     "opponent_tier": "LT2",
-     "test_tier": "HT2",
-     "candidate_passed": true,
-     "warns_delta": 0,
-     "defenses_delta": 0,
-     "points_delta": 0,
-     "pending": false,
-     "own_test": true,
-     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1580618314768588961",
-     "event_id": 146,
-     "at": "2026-12-10T16:12:53+00:00"
-    },
-    {
-     "kind": "warns",
-     "score": "4-2",
-     "won": true,
-     "opponent": "Tankrx",
-     "opponent_tier": "LT2",
-     "test_tier": "HT2",
-     "candidate_passed": true,
-     "warns_delta": 0,
-     "defenses_delta": 0,
-     "points_delta": 0,
-     "pending": false,
-     "own_test": true,
-     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1580618314768588961",
-     "event_id": 146,
-     "at": "2026-12-10T16:12:53+00:00"
-    },
-    {
-     "kind": "warns",
-     "score": "3-4",
-     "won": false,
-     "opponent": "ZunaMeow",
-     "opponent_tier": "HT2",
-     "test_tier": "HT2",
-     "candidate_passed": true,
-     "warns_delta": 0,
-     "defenses_delta": 0,
-     "points_delta": 0,
-     "pending": false,
-     "own_test": true,
-     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1580618314768588961",
-     "event_id": 146,
-     "at": "2026-12-10T16:12:53+00:00"
-    }
-   ],
+   "fights": [],
    "purchases": []
   },
   {
@@ -5500,28 +5344,10 @@
     "losses": 0
    },
    "warns_record": {
-    "wins": 1,
+    "wins": 0,
     "losses": 0
    },
-   "fights": [
-    {
-     "kind": "warns",
-     "score": "4-3",
-     "won": true,
-     "opponent": "woollymammoths",
-     "opponent_tier": "HT3",
-     "test_tier": "HT2",
-     "candidate_passed": true,
-     "warns_delta": 0,
-     "defenses_delta": 0,
-     "points_delta": 0,
-     "pending": false,
-     "own_test": false,
-     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1580618314768588961",
-     "event_id": 146,
-     "at": "2026-12-10T16:12:53+00:00"
-    }
-   ],
+   "fights": [],
    "purchases": []
   }
  ],
@@ -5531,7 +5357,7 @@
    "kind": "test:pass",
    "summary": "woollymammoths · HT3 → HT2 · warns/defenses reset",
    "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
-   "undone": false,
+   "undone": true,
    "at": "2026-12-10T16:12:53+00:00"
   },
   {
