@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T16:35:49+00:00",
+ "generated_at": "2026-12-11T17:44:28+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -3952,18 +3952,36 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 0,
+   "points": 3,
    "points_spent": 0,
-   "total_points": 0,
+   "total_points": 3,
    "points_record": {
-    "wins": 0,
+    "wins": 1,
     "losses": 0
    },
    "warns_record": {
     "wins": 0,
     "losses": 0
    },
-   "fights": [],
+   "fights": [
+    {
+     "kind": "points",
+     "score": "4-0",
+     "won": true,
+     "opponent": null,
+     "opponent_tier": null,
+     "test_tier": null,
+     "candidate_passed": null,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 3,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/981948043903533176/990386505920954378/1581003176780370007",
+     "event_id": 153,
+     "at": "2026-12-11T17:43:42+00:00"
+    }
+   ],
    "purchases": []
   },
   {
@@ -5535,6 +5553,14 @@
  ],
  "events": [
   {
+   "id": 153,
+   "kind": "points",
+   "summary": "4-0 W Sulue · +3 pts → 3",
+   "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-11T17:43:41+00:00"
+  },
+  {
    "id": 152,
    "kind": "test:fail",
    "summary": "Droodfull · stays HT3",
@@ -6005,14 +6031,6 @@
    "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
    "undone": true,
    "at": "2026-12-02T22:01:12+00:00"
-  },
-  {
-   "id": 93,
-   "kind": "points",
-   "summary": "4-1 W oSilasghg · +3 pts → 34",
-   "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-12-02T21:44:42+00:00"
   }
  ]
 }
