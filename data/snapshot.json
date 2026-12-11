@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T23:51:01+00:00",
+ "generated_at": "2026-12-11T12:34:25+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -3900,11 +3900,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 18,
+   "points": 21,
    "points_spent": 0,
-   "total_points": 18,
+   "total_points": 21,
    "points_record": {
-    "wins": 6,
+    "wins": 7,
     "losses": 0
    },
    "warns_record": {
@@ -4013,6 +4013,23 @@
      "link": "https://discord.com/channels/981948043903533176/990386505920954378/1580299561350467766",
      "event_id": 142,
      "at": "2026-12-09T19:07:24+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-0",
+     "won": true,
+     "opponent": null,
+     "opponent_tier": null,
+     "test_tier": null,
+     "candidate_passed": null,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 3,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/981948043903533176/990386505920954378/1580925235891404934",
+     "event_id": 150,
+     "at": "2026-12-11T12:33:38+00:00"
     }
    ],
    "purchases": []
@@ -5444,6 +5461,14 @@
  ],
  "events": [
   {
+   "id": 150,
+   "kind": "points",
+   "summary": "4-0 W Swalified · +3 pts → 21",
+   "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-11T12:33:38+00:00"
+  },
+  {
    "id": 149,
    "kind": "test:fail",
    "summary": "chalkyxv · stays HT3",
@@ -5914,14 +5939,6 @@
    "actor": "tafetawolf",
    "undone": false,
    "at": "2026-12-02T20:23:23+00:00"
-  },
-  {
-   "id": 90,
-   "kind": "test:fail",
-   "summary": "Rainzified · stays HT3",
-   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-12-02T20:10:38+00:00"
   }
  ]
 }
