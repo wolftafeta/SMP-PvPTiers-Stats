@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T16:34:18+00:00",
+ "generated_at": "2026-12-11T16:35:49+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -156,11 +156,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 18,
+   "points": 19,
    "points_spent": 0,
-   "total_points": 18,
+   "total_points": 19,
    "points_record": {
-    "wins": 8,
+    "wins": 9,
     "losses": 1
    },
    "warns_record": {
@@ -320,6 +320,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1580612840207683717",
      "event_id": 145,
      "at": "2026-12-10T15:51:08+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-3",
+     "won": true,
+     "opponent": "Droodfull",
+     "opponent_tier": null,
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 1,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1580986261412253846",
+     "event_id": 152,
+     "at": "2026-12-11T16:35:01+00:00"
     }
    ],
    "purchases": []
@@ -446,6 +463,46 @@
     "losses": 0
    },
    "fights": [],
+   "purchases": []
+  },
+  {
+   "ign": "chantepluer",
+   "uuid": "b3dcb351-561e-4ae7-92eb-b082abf0f28a",
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 1
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [
+    {
+     "kind": "points",
+     "score": "0-4",
+     "won": false,
+     "opponent": "Droodfull",
+     "opponent_tier": null,
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1580986261412253846",
+     "event_id": 152,
+     "at": "2026-12-11T16:35:00+00:00"
+    }
+   ],
    "purchases": []
   },
   {
@@ -5478,6 +5535,14 @@
  ],
  "events": [
   {
+   "id": 152,
+   "kind": "test:fail",
+   "summary": "Droodfull · stays HT3",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-11T16:34:58+00:00"
+  },
+  {
    "id": 151,
    "kind": "points",
    "summary": "4-0 W SLIZMUSS · +3 pts → 32",
@@ -5948,14 +6013,6 @@
    "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
    "undone": false,
    "at": "2026-12-02T21:44:42+00:00"
-  },
-  {
-   "id": 92,
-   "kind": "points",
-   "summary": "4-0 W SLIZMUSS · +3 pts → 21",
-   "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-12-02T21:06:32+00:00"
   }
  ]
 }
