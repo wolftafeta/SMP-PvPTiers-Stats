@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T17:44:28+00:00",
+ "generated_at": "2026-12-11T18:09:49+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -1510,7 +1510,7 @@
   {
    "ign": "hep1s",
    "uuid": "d068804c-a535-4b14-b8e5-258b4340bcc0",
-   "tier": "HT3",
+   "tier": "LT2",
    "retired": false,
    "warns": 0.0,
    "pending_warns": 0.0,
@@ -1523,8 +1523,8 @@
     "losses": 0
    },
    "warns_record": {
-    "wins": 0,
-    "losses": 0
+    "wins": 3,
+    "losses": 1
    },
    "fights": [
     {
@@ -1696,6 +1696,74 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1579156861381247123",
      "event_id": 121,
      "at": "2026-12-06T16:07:39+00:00"
+    },
+    {
+     "kind": "warns",
+     "score": "4-0",
+     "won": true,
+     "opponent": "69Crispy_",
+     "opponent_tier": "HT3",
+     "test_tier": "LT2",
+     "candidate_passed": true,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": true,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1581009921313472708",
+     "event_id": 154,
+     "at": "2026-12-11T18:08:59+00:00"
+    },
+    {
+     "kind": "warns",
+     "score": "4-0",
+     "won": true,
+     "opponent": "Rainzified",
+     "opponent_tier": "HT3",
+     "test_tier": "LT2",
+     "candidate_passed": true,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": true,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1581009921313472708",
+     "event_id": 154,
+     "at": "2026-12-11T18:08:59+00:00"
+    },
+    {
+     "kind": "warns",
+     "score": "4-2",
+     "won": true,
+     "opponent": "Tankrx",
+     "opponent_tier": "LT2",
+     "test_tier": "LT2",
+     "candidate_passed": true,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": true,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1581009921313472708",
+     "event_id": 154,
+     "at": "2026-12-11T18:08:59+00:00"
+    },
+    {
+     "kind": "warns",
+     "score": "3-4",
+     "won": false,
+     "opponent": "Tundra42",
+     "opponent_tier": "LT2",
+     "test_tier": "LT2",
+     "candidate_passed": true,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": true,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1581009921313472708",
+     "event_id": 154,
+     "at": "2026-12-11T18:08:59+00:00"
     }
    ],
    "purchases": []
@@ -4188,7 +4256,7 @@
    "uuid": "2c3cba7b-d6a2-4b68-98ff-44c580b30201",
    "tier": "LT2",
    "retired": false,
-   "warns": 1.0,
+   "warns": 2.0,
    "pending_warns": 0.0,
    "defenses": 2.0,
    "points": 0,
@@ -4200,7 +4268,7 @@
    },
    "warns_record": {
     "wins": 1,
-    "losses": 1
+    "losses": 2
    },
    "fights": [
     {
@@ -4236,6 +4304,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1580371962071359651",
      "event_id": 143,
      "at": "2026-12-09T23:53:57+00:00"
+    },
+    {
+     "kind": "warns",
+     "score": "2-4",
+     "won": false,
+     "opponent": "hep1s",
+     "opponent_tier": "HT3",
+     "test_tier": "LT2",
+     "candidate_passed": true,
+     "warns_delta": 1.0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1581009921313472708",
+     "event_id": 154,
+     "at": "2026-12-11T18:08:59+00:00"
     }
    ],
    "purchases": []
@@ -4318,7 +4403,7 @@
     "losses": 0
    },
    "warns_record": {
-    "wins": 2,
+    "wins": 3,
     "losses": 0
    },
    "fights": [
@@ -4355,6 +4440,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1580371962071359651",
      "event_id": 143,
      "at": "2026-12-09T23:53:57+00:00"
+    },
+    {
+     "kind": "warns",
+     "score": "4-3",
+     "won": true,
+     "opponent": "hep1s",
+     "opponent_tier": "HT3",
+     "test_tier": "LT2",
+     "candidate_passed": true,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1581009921313472708",
+     "event_id": 154,
+     "at": "2026-12-11T18:08:59+00:00"
     }
    ],
    "purchases": []
@@ -5553,6 +5655,14 @@
  ],
  "events": [
   {
+   "id": 154,
+   "kind": "test:pass",
+   "summary": "hep1s · HT3 → LT2 · warns/defenses reset",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-11T18:08:59+00:00"
+  },
+  {
    "id": 153,
    "kind": "points",
    "summary": "4-0 W Sulue · +3 pts → 3",
@@ -6023,14 +6133,6 @@
    "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
    "undone": false,
    "at": "2026-12-03T00:34:48+00:00"
-  },
-  {
-   "id": 94,
-   "kind": "test:fail",
-   "summary": "Viruslmao · stays LT1",
-   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
-   "undone": true,
-   "at": "2026-12-02T22:01:12+00:00"
   }
  ]
 }
