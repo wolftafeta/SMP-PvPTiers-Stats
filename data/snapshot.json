@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T18:09:49+00:00",
+ "generated_at": "2026-12-12T15:17:18+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -156,11 +156,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 19,
+   "points": 20,
    "points_spent": 0,
-   "total_points": 19,
+   "total_points": 20,
    "points_record": {
-    "wins": 9,
+    "wins": 10,
     "losses": 1
    },
    "warns_record": {
@@ -337,6 +337,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1580986261412253846",
      "event_id": 152,
      "at": "2026-12-11T16:35:01+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-3",
+     "won": true,
+     "opponent": "rayknowuhh",
+     "opponent_tier": null,
+     "test_tier": "HT3",
+     "candidate_passed": true,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 1,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1581328905103483012",
+     "event_id": 155,
+     "at": "2026-12-12T15:16:32+00:00"
     }
    ],
    "purchases": []
@@ -3417,6 +3434,28 @@
    ]
   },
   {
+   "ign": "rayknowuhh",
+   "uuid": "6b8c8d7a-cb5c-4555-895c-89201f569756",
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [],
+   "purchases": []
+  },
+  {
    "ign": "reluctate",
    "uuid": "2202b092-f502-489c-b429-2ab638f067ca",
    "tier": "HT3",
@@ -5655,6 +5694,14 @@
  ],
  "events": [
   {
+   "id": 155,
+   "kind": "test:pass",
+   "summary": "rayknowuhh · LT3 → HT3",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-12T15:16:32+00:00"
+  },
+  {
    "id": 154,
    "kind": "test:pass",
    "summary": "hep1s · HT3 → LT2 · warns/defenses reset",
@@ -6125,14 +6172,6 @@
    "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
    "undone": false,
    "at": "2026-12-03T01:31:50+00:00"
-  },
-  {
-   "id": 95,
-   "kind": "test:fail",
-   "summary": "slovzy · stays HT3",
-   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-12-03T00:34:48+00:00"
   }
  ]
 }
