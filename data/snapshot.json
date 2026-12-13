@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T15:17:18+00:00",
+ "generated_at": "2026-12-13T02:34:30+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -1837,11 +1837,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 3,
+   "points": 5,
    "points_spent": 0,
-   "total_points": 3,
+   "total_points": 5,
    "points_record": {
-    "wins": 1,
+    "wins": 2,
     "losses": 0
    },
    "warns_record": {
@@ -1865,6 +1865,23 @@
      "link": null,
      "event_id": 34,
      "at": "2026-10-29T11:00:00+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-2",
+     "won": true,
+     "opponent": "rwrss",
+     "opponent_tier": null,
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 2,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1581499323387220171",
+     "event_id": 156,
+     "at": "2026-12-13T02:33:42+00:00"
     }
    ],
    "purchases": []
@@ -3558,6 +3575,28 @@
    "purchases": []
   },
   {
+   "ign": "rwrss",
+   "uuid": "30bb7bf4-7ab5-4657-8d26-9b46135043f8",
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [],
+   "purchases": []
+  },
+  {
    "ign": "scariestdeez",
    "uuid": "69277c2f-b4ed-4916-a1e8-f7cdb245797a",
    "tier": "LT3",
@@ -4099,11 +4138,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 21,
+   "points": 24,
    "points_spent": 0,
-   "total_points": 21,
+   "total_points": 24,
    "points_record": {
-    "wins": 7,
+    "wins": 8,
     "losses": 0
    },
    "warns_record": {
@@ -4229,6 +4268,23 @@
      "link": "https://discord.com/channels/981948043903533176/990386505920954378/1580925235891404934",
      "event_id": 150,
      "at": "2026-12-11T12:33:38+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-0",
+     "won": true,
+     "opponent": "rwrss",
+     "opponent_tier": null,
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 3,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1581499323387220171",
+     "event_id": 156,
+     "at": "2026-12-13T02:33:42+00:00"
     }
    ],
    "purchases": []
@@ -5694,6 +5750,14 @@
  ],
  "events": [
   {
+   "id": 156,
+   "kind": "test:fail",
+   "summary": "rwrss · stays HT3",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-13T02:33:42+00:00"
+  },
+  {
    "id": 155,
    "kind": "test:pass",
    "summary": "rayknowuhh · LT3 → HT3",
@@ -6164,14 +6228,6 @@
    "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
    "undone": true,
    "at": "2026-12-03T02:32:12+00:00"
-  },
-  {
-   "id": 96,
-   "kind": "test:pass",
-   "summary": "BigHippo131 · LT3 → HT3",
-   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-12-03T01:31:50+00:00"
   }
  ]
 }
