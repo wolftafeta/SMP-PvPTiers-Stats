@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T05:20:58+00:00",
+ "generated_at": "2026-12-13T05:21:52+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -503,7 +503,7 @@
   {
    "ign": "BluKord",
    "uuid": "0b8f0650-d9c8-4b10-b653-d4a7e1dc400b",
-   "tier": null,
+   "tier": "LT2",
    "retired": false,
    "warns": 0.0,
    "pending_warns": 0.0,
@@ -516,10 +516,79 @@
     "losses": 0
    },
    "warns_record": {
-    "wins": 0,
+    "wins": 4,
     "losses": 0
    },
-   "fights": [],
+   "fights": [
+    {
+     "kind": "warns",
+     "score": "4-0",
+     "won": true,
+     "opponent": "Ebyyy_",
+     "opponent_tier": "HT3",
+     "test_tier": "LT2",
+     "candidate_passed": true,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": true,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1581540755338559552",
+     "event_id": 160,
+     "at": "2026-12-13T05:21:04+00:00"
+    },
+    {
+     "kind": "warns",
+     "score": "4-0",
+     "won": true,
+     "opponent": "5qas",
+     "opponent_tier": "HT3",
+     "test_tier": "LT2",
+     "candidate_passed": true,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": true,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1581540755338559552",
+     "event_id": 160,
+     "at": "2026-12-13T05:21:04+00:00"
+    },
+    {
+     "kind": "warns",
+     "score": "4-0",
+     "won": true,
+     "opponent": "Jocler",
+     "opponent_tier": "LT2",
+     "test_tier": "LT2",
+     "candidate_passed": true,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": true,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1581540755338559552",
+     "event_id": 160,
+     "at": "2026-12-13T05:21:04+00:00"
+    },
+    {
+     "kind": "warns",
+     "score": "4-0",
+     "won": true,
+     "opponent": "Tundra42",
+     "opponent_tier": "LT2",
+     "test_tier": "LT2",
+     "candidate_passed": true,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": true,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1581540755338559552",
+     "event_id": 160,
+     "at": "2026-12-13T05:21:04+00:00"
+    }
+   ],
    "purchases": []
   },
   {
@@ -2049,7 +2118,7 @@
    "uuid": "cccc1df2-5925-4c79-8366-42661dead042",
    "tier": "LT2",
    "retired": false,
-   "warns": 2.0,
+   "warns": 4.0,
    "pending_warns": 1.5,
    "defenses": 0.0,
    "points": 0,
@@ -2061,7 +2130,7 @@
    },
    "warns_record": {
     "wins": 0,
-    "losses": 3
+    "losses": 4
    },
    "fights": [
     {
@@ -2114,6 +2183,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577713892317073438",
      "event_id": 79,
      "at": "2026-12-02T15:51:45+00:00"
+    },
+    {
+     "kind": "warns",
+     "score": "0-4",
+     "won": false,
+     "opponent": "BluKord",
+     "opponent_tier": "HT3",
+     "test_tier": "LT2",
+     "candidate_passed": true,
+     "warns_delta": 2.0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1581540755338559552",
+     "event_id": 160,
+     "at": "2026-12-13T05:21:04+00:00"
     }
    ],
    "purchases": []
@@ -4611,7 +4697,7 @@
    "uuid": "bc8dbbf9-ed93-4d07-96b7-33103598fb0b",
    "tier": "LT2",
    "retired": false,
-   "warns": 0.0,
+   "warns": 2.0,
    "pending_warns": 0.0,
    "defenses": 2.0,
    "points": 0,
@@ -4623,7 +4709,7 @@
    },
    "warns_record": {
     "wins": 4,
-    "losses": 0
+    "losses": 1
    },
    "fights": [
     {
@@ -4693,6 +4779,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1581540267796861000",
      "event_id": 159,
      "at": "2026-12-13T05:20:09+00:00"
+    },
+    {
+     "kind": "warns",
+     "score": "0-4",
+     "won": false,
+     "opponent": "BluKord",
+     "opponent_tier": "HT3",
+     "test_tier": "LT2",
+     "candidate_passed": true,
+     "warns_delta": 2.0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1581540755338559552",
+     "event_id": 160,
+     "at": "2026-12-13T05:21:04+00:00"
     }
    ],
    "purchases": []
@@ -5908,6 +6011,14 @@
  ],
  "events": [
   {
+   "id": 160,
+   "kind": "test:pass",
+   "summary": "BluKord · HT3 → LT2 · warns/defenses reset",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-13T05:21:04+00:00"
+  },
+  {
    "id": 159,
    "kind": "test:unretire",
    "summary": "qelv · unretired at HT3",
@@ -6378,14 +6489,6 @@
    "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
    "undone": true,
    "at": "2026-12-03T17:09:01+00:00"
-  },
-  {
-   "id": 100,
-   "kind": "test:pass",
-   "summary": "hadley15 · LT3 → HT3",
-   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
-   "undone": true,
-   "at": "2026-12-03T15:07:47+00:00"
   }
  ]
 }
