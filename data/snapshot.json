@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T05:21:52+00:00",
+ "generated_at": "2026-12-13T15:47:14+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -2116,10 +2116,10 @@
   {
    "ign": "Jocler",
    "uuid": "cccc1df2-5925-4c79-8366-42661dead042",
-   "tier": "LT2",
+   "tier": "HT3",
    "retired": false,
-   "warns": 4.0,
-   "pending_warns": 1.5,
+   "warns": 0.0,
+   "pending_warns": 0.0,
    "defenses": 0.0,
    "points": 0,
    "points_spent": 0,
@@ -6011,6 +6011,14 @@
  ],
  "events": [
   {
+   "id": 161,
+   "kind": "test:demote",
+   "summary": "Jocler · LT2 → HT3 · warns/defenses reset",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-13T15:46:28+00:00"
+  },
+  {
    "id": 160,
    "kind": "test:pass",
    "summary": "BluKord · HT3 → LT2 · warns/defenses reset",
@@ -6481,14 +6489,6 @@
    "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
    "undone": false,
    "at": "2026-12-03T17:11:33+00:00"
-  },
-  {
-   "id": 101,
-   "kind": "test:pass",
-   "summary": "LucasInATung · HT3 → LT2 · warns/defenses reset · bridging to HT2",
-   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
-   "undone": true,
-   "at": "2026-12-03T17:09:01+00:00"
   }
  ]
 }
