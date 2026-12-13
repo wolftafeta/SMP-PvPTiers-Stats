@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T02:34:30+00:00",
+ "generated_at": "2026-12-13T05:17:14+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -1113,7 +1113,7 @@
    "total_points": 4,
    "points_record": {
     "wins": 2,
-    "losses": 0
+    "losses": 1
    },
    "warns_record": {
     "wins": 0,
@@ -1153,6 +1153,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1580375355989172278",
      "event_id": 144,
      "at": "2026-12-10T00:07:27+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "1-4",
+     "won": false,
+     "opponent": "qelv",
+     "opponent_tier": null,
+     "test_tier": "HT3",
+     "candidate_passed": true,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1581540267796861000",
+     "event_id": 157,
+     "at": "2026-12-13T05:16:24+00:00"
     }
    ],
    "purchases": []
@@ -3184,6 +3201,28 @@
    "purchases": []
   },
   {
+   "ign": "qelv",
+   "uuid": "857c4c7d-0650-48fd-92e0-a9316e35e917",
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [],
+   "purchases": []
+  },
+  {
    "ign": "qPylix",
    "uuid": "35c04d57-c78b-48aa-87c7-ffdd847b42fe",
    "tier": "HT3",
@@ -4131,6 +4170,46 @@
    "purchases": []
   },
   {
+   "ign": "supakrishboi",
+   "uuid": "372fd12b-0a50-4178-a82f-ea5510845b75",
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 1
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [
+    {
+     "kind": "points",
+     "score": "0-4",
+     "won": false,
+     "opponent": "qelv",
+     "opponent_tier": null,
+     "test_tier": "HT3",
+     "candidate_passed": true,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1581540267796861000",
+     "event_id": 157,
+     "at": "2026-12-13T05:16:24+00:00"
+    }
+   ],
+   "purchases": []
+  },
+  {
    "ign": "Swalified",
    "uuid": "c0c3b024-2bd9-44bb-9aaa-5588eb82b7e3",
    "tier": "HT3",
@@ -4498,7 +4577,7 @@
     "losses": 0
    },
    "warns_record": {
-    "wins": 3,
+    "wins": 4,
     "losses": 0
    },
    "fights": [
@@ -4552,6 +4631,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1581009921313472708",
      "event_id": 154,
      "at": "2026-12-11T18:08:59+00:00"
+    },
+    {
+     "kind": "warns",
+     "score": "4-0",
+     "won": true,
+     "opponent": "qelv",
+     "opponent_tier": "LT3",
+     "test_tier": "HT3",
+     "candidate_passed": true,
+     "warns_delta": -1.0,
+     "defenses_delta": 1.0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1581540267796861000",
+     "event_id": 157,
+     "at": "2026-12-13T05:16:24+00:00"
     }
    ],
    "purchases": []
@@ -4697,7 +4793,7 @@
    "uuid": "7ccf2a8b-36dd-41e7-bfd4-d258f9653471",
    "tier": "LT2",
    "retired": false,
-   "warns": 1.5,
+   "warns": 2.5,
    "pending_warns": 0.0,
    "defenses": 0.0,
    "points": 0,
@@ -4709,7 +4805,7 @@
    },
    "warns_record": {
     "wins": 3,
-    "losses": 2
+    "losses": 3
    },
    "fights": [
     {
@@ -4796,6 +4892,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577875067520425984",
      "event_id": 103,
      "at": "2026-12-03T17:14:32+00:00"
+    },
+    {
+     "kind": "warns",
+     "score": "2-4",
+     "won": false,
+     "opponent": "qelv",
+     "opponent_tier": "LT3",
+     "test_tier": "HT3",
+     "candidate_passed": true,
+     "warns_delta": 1.0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1581540267796861000",
+     "event_id": 157,
+     "at": "2026-12-13T05:16:24+00:00"
     }
    ],
    "purchases": []
@@ -5750,6 +5863,14 @@
  ],
  "events": [
   {
+   "id": 157,
+   "kind": "test:unretire",
+   "summary": "qelv · unretired at HT3",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-13T05:16:24+00:00"
+  },
+  {
    "id": 156,
    "kind": "test:fail",
    "summary": "rwrss · stays HT3",
@@ -6220,14 +6341,6 @@
    "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
    "undone": true,
    "at": "2026-12-03T07:06:20+00:00"
-  },
-  {
-   "id": 97,
-   "kind": "test:pass",
-   "summary": "LucasInATung · HT3 → LT2 · warns/defenses reset · bridging to HT2",
-   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
-   "undone": true,
-   "at": "2026-12-03T02:32:12+00:00"
   }
  ]
 }
