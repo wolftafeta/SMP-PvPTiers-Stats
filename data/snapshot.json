@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T13:20:19+00:00",
+ "generated_at": "2026-12-14T15:31:26+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -1254,6 +1254,46 @@
    "purchases": []
   },
   {
+   "ign": "FestiveClown",
+   "uuid": "6c7e8b01-fa2d-49d4-9daa-70a409751d44",
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 1,
+   "points_spent": 0,
+   "total_points": 1,
+   "points_record": {
+    "wins": 1,
+    "losses": 0
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [
+    {
+     "kind": "points",
+     "score": "4-3",
+     "won": true,
+     "opponent": "kamil51",
+     "opponent_tier": null,
+     "test_tier": "HT3",
+     "candidate_passed": true,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 1,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1582057236589707375",
+     "event_id": 166,
+     "at": "2026-12-14T15:30:40+00:00"
+    }
+   ],
+   "purchases": []
+  },
+  {
    "ign": "GLuther",
    "uuid": null,
    "tier": "HT3",
@@ -2304,6 +2344,28 @@
      "at": "2026-12-10T00:07:27+00:00"
     }
    ],
+   "purchases": []
+  },
+  {
+   "ign": "kamil51",
+   "uuid": "f7160179-e088-4cff-9035-a507c90cfe24",
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [],
    "purchases": []
   },
   {
@@ -6180,6 +6242,14 @@
  ],
  "events": [
   {
+   "id": 166,
+   "kind": "test:pass",
+   "summary": "kamil51 · LT3 → HT3",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-14T15:30:40+00:00"
+  },
+  {
    "id": 165,
    "kind": "test:fail",
    "summary": "Ebyyy_ · stays HT3",
@@ -6650,14 +6720,6 @@
    "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
    "undone": false,
    "at": "2026-12-04T11:40:37+00:00"
-  },
-  {
-   "id": 106,
-   "kind": "test:pass",
-   "summary": "aeroxial · LT3 → HT3",
-   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-12-03T21:41:53+00:00"
   }
  ]
 }
