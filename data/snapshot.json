@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T20:38:42+00:00",
+ "generated_at": "2026-12-14T03:19:22+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -4426,7 +4426,7 @@
    "total_points": 24,
    "points_record": {
     "wins": 8,
-    "losses": 0
+    "losses": 1
    },
    "warns_record": {
     "wins": 0,
@@ -4568,6 +4568,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1581499323387220171",
      "event_id": 156,
      "at": "2026-12-13T02:33:42+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "2-4",
+     "won": false,
+     "opponent": "vincenterviet",
+     "opponent_tier": null,
+     "test_tier": "HT3",
+     "candidate_passed": true,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1581873009352908942",
+     "event_id": 164,
+     "at": "2026-12-14T03:18:36+00:00"
     }
    ],
    "purchases": []
@@ -4928,6 +4945,28 @@
      "at": "2026-12-04T11:40:37+00:00"
     }
    ],
+   "purchases": []
+  },
+  {
+   "ign": "vincenterviet",
+   "uuid": "8d2e839e-5e83-424e-a597-403a0027b541",
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [],
    "purchases": []
   },
   {
@@ -6101,6 +6140,14 @@
  ],
  "events": [
   {
+   "id": 164,
+   "kind": "test:pass",
+   "summary": "vincenterviet · LT3 → HT3 · bridging to LT2",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-14T03:18:36+00:00"
+  },
+  {
    "id": 163,
    "kind": "test:fail",
    "summary": "Error455 · stays HT3",
@@ -6571,14 +6618,6 @@
    "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
    "undone": false,
    "at": "2026-12-03T17:38:27+00:00"
-  },
-  {
-   "id": 104,
-   "kind": "points",
-   "summary": "4-1 W oSilasghg · +3 pts → 38",
-   "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-12-03T17:21:29+00:00"
   }
  ]
 }
