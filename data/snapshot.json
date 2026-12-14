@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T03:19:22+00:00",
+ "generated_at": "2026-12-14T13:20:19+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -2222,6 +2222,46 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1581540755338559552",
      "event_id": 160,
      "at": "2026-12-13T05:21:04+00:00"
+    }
+   ],
+   "purchases": []
+  },
+  {
+   "ign": "k1kyino",
+   "uuid": "f39e17fb-c6eb-408d-a52a-ec484e04171a",
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 1
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [
+    {
+     "kind": "points",
+     "score": "1-4",
+     "won": false,
+     "opponent": "Ebyyy_",
+     "opponent_tier": null,
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1581770372125298810",
+     "event_id": 165,
+     "at": "2026-12-14T13:19:33+00:00"
     }
    ],
    "purchases": []
@@ -6140,6 +6180,14 @@
  ],
  "events": [
   {
+   "id": 165,
+   "kind": "test:fail",
+   "summary": "Ebyyy_ · stays HT3",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-14T13:19:33+00:00"
+  },
+  {
    "id": 164,
    "kind": "test:pass",
    "summary": "vincenterviet · LT3 → HT3 · bridging to LT2",
@@ -6610,14 +6658,6 @@
    "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
    "undone": false,
    "at": "2026-12-03T21:41:53+00:00"
-  },
-  {
-   "id": 105,
-   "kind": "points",
-   "summary": "4-1 W Swalified · +3 pts → 3",
-   "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-12-03T17:38:27+00:00"
   }
  ]
 }
