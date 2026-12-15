@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T08:29:11+00:00",
+ "generated_at": "2026-12-15T10:39:15+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -155,8 +155,8 @@
      "pending": false,
      "own_test": false,
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1582313352250531850",
-     "event_id": 168,
-     "at": "2026-12-15T08:28:22+00:00"
+     "event_id": 169,
+     "at": "2026-12-15T10:38:24+00:00"
     }
    ],
    "purchases": []
@@ -3070,8 +3070,8 @@
      "pending": false,
      "own_test": false,
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1582313352250531850",
-     "event_id": 168,
-     "at": "2026-12-15T08:28:22+00:00"
+     "event_id": 169,
+     "at": "2026-12-15T10:38:24+00:00"
     }
    ],
    "purchases": []
@@ -4526,8 +4526,8 @@
      "pending": false,
      "own_test": false,
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1582313352250531850",
-     "event_id": 168,
-     "at": "2026-12-15T08:28:22+00:00"
+     "event_id": 169,
+     "at": "2026-12-15T10:38:24+00:00"
     }
    ],
    "purchases": []
@@ -5117,8 +5117,8 @@
      "pending": false,
      "own_test": false,
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1582313352250531850",
-     "event_id": 168,
-     "at": "2026-12-15T08:28:22+00:00"
+     "event_id": 169,
+     "at": "2026-12-15T10:38:24+00:00"
     }
    ],
    "purchases": []
@@ -6373,11 +6373,19 @@
  ],
  "events": [
   {
-   "id": 168,
+   "id": 169,
    "kind": "test:fail",
    "summary": "Kaizerr · stays HT3",
    "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
    "undone": false,
+   "at": "2026-12-15T10:38:24+00:00"
+  },
+  {
+   "id": 168,
+   "kind": "test:fail",
+   "summary": "Kaizerr · stays HT3",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": true,
    "at": "2026-12-15T08:28:22+00:00"
   },
   {
@@ -6843,14 +6851,6 @@
    "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
    "undone": false,
    "at": "2026-12-04T20:44:31+00:00"
-  },
-  {
-   "id": 109,
-   "kind": "test:fail",
-   "summary": "Sulue · stays HT3",
-   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-12-04T17:33:31+00:00"
   }
  ]
 }
