@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T10:39:15+00:00",
+ "generated_at": "2026-12-15T18:21:10+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -1278,11 +1278,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 1,
+   "points": 2,
    "points_spent": 0,
-   "total_points": 1,
+   "total_points": 2,
    "points_record": {
-    "wins": 1,
+    "wins": 2,
     "losses": 0
    },
    "warns_record": {
@@ -1306,6 +1306,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1582057236589707375",
      "event_id": 166,
      "at": "2026-12-14T15:30:40+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-3",
+     "won": true,
+     "opponent": "qYei",
+     "opponent_tier": null,
+     "test_tier": "HT3",
+     "candidate_passed": true,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 1,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1582462335161864252",
+     "event_id": 170,
+     "at": "2026-12-15T18:20:22+00:00"
     }
    ],
    "purchases": []
@@ -3571,6 +3588,28 @@
   {
    "ign": "qPylix",
    "uuid": "35c04d57-c78b-48aa-87c7-ffdd847b42fe",
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [],
+   "purchases": []
+  },
+  {
+   "ign": "qYei",
+   "uuid": "e9b9f7a7-0f01-4b1d-a522-e05cc14a14de",
    "tier": "HT3",
    "retired": false,
    "warns": 0.0,
@@ -6373,6 +6412,14 @@
  ],
  "events": [
   {
+   "id": 170,
+   "kind": "test:pass",
+   "summary": "qYei · LT3 → HT3",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-15T18:20:22+00:00"
+  },
+  {
    "id": 169,
    "kind": "test:fail",
    "summary": "Kaizerr · stays HT3",
@@ -6843,14 +6890,6 @@
    "actor": "tafetawolf via #🏆┃high-results",
    "undone": false,
    "at": "2026-12-04T20:47:14+00:00"
-  },
-  {
-   "id": 110,
-   "kind": "test:fail",
-   "summary": "Seismical · stays HT3",
-   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-12-04T20:44:31+00:00"
   }
  ]
 }
