@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T07:32:35+00:00",
+ "generated_at": "2026-12-16T17:55:55+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -235,11 +235,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 20,
+   "points": 23,
    "points_spent": 0,
-   "total_points": 20,
+   "total_points": 23,
    "points_record": {
-    "wins": 10,
+    "wins": 11,
     "losses": 1
    },
    "warns_record": {
@@ -433,6 +433,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1581328905103483012",
      "event_id": 155,
      "at": "2026-12-12T15:16:32+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-1",
+     "won": true,
+     "opponent": "chantepluer",
+     "opponent_tier": null,
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 3,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1582818363627933761",
+     "event_id": 172,
+     "at": "2026-12-16T17:55:06+00:00"
     }
    ],
    "purchases": []
@@ -859,11 +876,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 2,
+   "points": 5,
    "points_spent": 0,
-   "total_points": 2,
+   "total_points": 5,
    "points_record": {
-    "wins": 1,
+    "wins": 2,
     "losses": 0
    },
    "warns_record": {
@@ -887,6 +904,23 @@
      "link": "https://discord.com/channels/981948043903533176/990386505920954378/1577053371167416413",
      "event_id": 71,
      "at": "2026-11-30T20:09:41+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-0",
+     "won": true,
+     "opponent": "chantepluer",
+     "opponent_tier": null,
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 3,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1582818363627933761",
+     "event_id": 172,
+     "at": "2026-12-16T17:55:06+00:00"
     }
    ],
    "purchases": []
@@ -6434,6 +6468,14 @@
  ],
  "events": [
   {
+   "id": 172,
+   "kind": "test:fail",
+   "summary": "chantepluer · stays HT3",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-16T17:55:05+00:00"
+  },
+  {
    "id": 171,
    "kind": "test:pass",
    "summary": "5uesy · LT3 → HT3",
@@ -6904,14 +6946,6 @@
    "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
    "undone": true,
    "at": "2026-12-05T11:03:37+00:00"
-  },
-  {
-   "id": 112,
-   "kind": "test:fail",
-   "summary": "Viruslmao · stays LT1",
-   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
-   "undone": true,
-   "at": "2026-12-05T11:03:23+00:00"
   }
  ]
 }
