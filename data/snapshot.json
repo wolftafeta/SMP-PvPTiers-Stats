@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T18:21:10+00:00",
+ "generated_at": "2026-12-16T07:32:35+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -58,6 +58,28 @@
      "at": "2026-12-13T05:20:09+00:00"
     }
    ],
+   "purchases": []
+  },
+  {
+   "ign": "5uesy",
+   "uuid": "fd5ff3c4-4bd1-4b8e-be75-b31032779d8b",
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [],
    "purchases": []
   },
   {
@@ -6412,6 +6434,14 @@
  ],
  "events": [
   {
+   "id": 171,
+   "kind": "test:pass",
+   "summary": "5uesy · LT3 → HT3",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-16T07:31:50+00:00"
+  },
+  {
    "id": 170,
    "kind": "test:pass",
    "summary": "qYei · LT3 → HT3",
@@ -6882,14 +6912,6 @@
    "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
    "undone": true,
    "at": "2026-12-05T11:03:23+00:00"
-  },
-  {
-   "id": 111,
-   "kind": "test:fail",
-   "summary": "Seismical · stays HT3",
-   "actor": "tafetawolf via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-12-04T20:47:14+00:00"
   }
  ]
 }
