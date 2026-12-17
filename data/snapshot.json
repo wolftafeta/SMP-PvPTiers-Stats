@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T09:34:49+00:00",
+ "generated_at": "2026-12-17T09:53:29+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -926,6 +926,28 @@
    "purchases": []
   },
   {
+   "ign": "drvzy",
+   "uuid": "2dab9e9a-a5c0-41fd-8f6e-c504c255ad8f",
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [],
+   "purchases": []
+  },
+  {
    "ign": "Ebyyy_",
    "uuid": "080ba6ed-e5e2-48ac-b8ab-e5899c014f1c",
    "tier": "HT3",
@@ -933,11 +955,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 3,
+   "points": 6,
    "points_spent": 0,
-   "total_points": 3,
+   "total_points": 6,
    "points_record": {
-    "wins": 2,
+    "wins": 3,
     "losses": 0
    },
    "warns_record": {
@@ -978,6 +1000,23 @@
      "link": null,
      "event_id": 52,
      "at": "2026-11-29T11:00:00+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-0",
+     "won": true,
+     "opponent": "drvzy",
+     "opponent_tier": null,
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 3,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1583059391500779663",
+     "event_id": 176,
+     "at": "2026-12-17T09:52:51+00:00"
     }
    ],
    "purchases": []
@@ -2407,8 +2446,8 @@
      "pending": false,
      "own_test": false,
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1581770372125298810",
-     "event_id": 165,
-     "at": "2026-12-14T13:19:33+00:00"
+     "event_id": 175,
+     "at": "2026-12-17T09:52:42+00:00"
     }
    ],
    "purchases": []
@@ -2443,11 +2482,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 3,
+   "points": 5,
    "points_spent": 0,
-   "total_points": 3,
+   "total_points": 5,
    "points_record": {
-    "wins": 1,
+    "wins": 2,
     "losses": 0
    },
    "warns_record": {
@@ -2471,6 +2510,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1580375355989172278",
      "event_id": 144,
      "at": "2026-12-10T00:07:27+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-2",
+     "won": true,
+     "opponent": "drvzy",
+     "opponent_tier": null,
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 2,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1583059391500779663",
+     "event_id": 176,
+     "at": "2026-12-17T09:52:51+00:00"
     }
    ],
    "purchases": []
@@ -4016,18 +4072,36 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 0,
+   "points": 2,
    "points_spent": 0,
-   "total_points": 0,
+   "total_points": 2,
    "points_record": {
-    "wins": 0,
+    "wins": 1,
     "losses": 0
    },
    "warns_record": {
     "wins": 0,
     "losses": 0
    },
-   "fights": [],
+   "fights": [
+    {
+     "kind": "points",
+     "score": "4-2",
+     "won": true,
+     "opponent": "Ebyyy_",
+     "opponent_tier": null,
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 2,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1581770372125298810",
+     "event_id": 175,
+     "at": "2026-12-17T09:52:42+00:00"
+    }
+   ],
    "purchases": []
   },
   {
@@ -6507,6 +6581,22 @@
  ],
  "events": [
   {
+   "id": 176,
+   "kind": "test:fail",
+   "summary": "drvzy · stays HT3",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-17T09:52:51+00:00"
+  },
+  {
+   "id": 175,
+   "kind": "test:fail",
+   "summary": "Ebyyy_ · stays HT3",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-17T09:52:42+00:00"
+  },
+  {
    "id": 174,
    "kind": "test:pass",
    "summary": "LiliaMeow · LT3 → HT3",
@@ -6583,7 +6673,7 @@
    "kind": "test:fail",
    "summary": "Ebyyy_ · stays HT3",
    "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
-   "undone": false,
+   "undone": true,
    "at": "2026-12-14T13:19:33+00:00"
   },
   {
@@ -6969,22 +7059,6 @@
    "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
    "undone": true,
    "at": "2026-12-06T16:07:05+00:00"
-  },
-  {
-   "id": 116,
-   "kind": "points",
-   "summary": "4-0 W SLIZMUSS · +3 pts → 24",
-   "actor": "tafetawolf via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-12-05T15:15:11+00:00"
-  },
-  {
-   "id": 115,
-   "kind": "test:fail",
-   "summary": "Igorsoon · stays HT3",
-   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-12-05T13:04:03+00:00"
   }
  ]
 }
