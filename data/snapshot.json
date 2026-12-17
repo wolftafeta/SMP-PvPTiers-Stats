@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T20:26:27+00:00",
+ "generated_at": "2026-12-17T09:34:49+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -2760,6 +2760,28 @@
   {
    "ign": "kyotojackson",
    "uuid": "1343e40b-d1af-4797-9bf3-584c2330f6fc",
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [],
+   "purchases": []
+  },
+  {
+   "ign": "LiliaMeow",
+   "uuid": "63ba5c02-728c-484a-8edb-bfd71e81632d",
    "tier": "HT3",
    "retired": false,
    "warns": 0.0,
@@ -6485,6 +6507,14 @@
  ],
  "events": [
   {
+   "id": 174,
+   "kind": "test:pass",
+   "summary": "LiliaMeow · LT3 → HT3",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-17T09:34:03+00:00"
+  },
+  {
    "id": 173,
    "kind": "points",
    "summary": "4-0 W FestiveClown · +3 pts → 5",
@@ -6955,14 +6985,6 @@
    "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
    "undone": false,
    "at": "2026-12-05T13:04:03+00:00"
-  },
-  {
-   "id": 114,
-   "kind": "test:fail",
-   "summary": "Seismical · stays HT3",
-   "actor": "tafetawolf via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-12-05T11:09:20+00:00"
   }
  ]
 }
