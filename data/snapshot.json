@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T17:11:45+00:00",
+ "generated_at": "2026-12-17T20:16:57+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -1146,11 +1146,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 5,
+   "points": 11,
    "points_spent": 0,
-   "total_points": 5,
+   "total_points": 11,
    "points_record": {
-    "wins": 3,
+    "wins": 5,
     "losses": 0
    },
    "warns_record": {
@@ -1208,6 +1208,40 @@
      "link": "https://discord.com/channels/981948043903533176/990386505920954378/1582856037097144422",
      "event_id": 173,
      "at": "2026-12-16T20:25:40+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-0",
+     "won": true,
+     "opponent": null,
+     "opponent_tier": null,
+     "test_tier": null,
+     "candidate_passed": null,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 3,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/981948043903533176/990386505920954378/1583215615525527683",
+     "event_id": 180,
+     "at": "2026-12-17T20:16:11+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-0",
+     "won": true,
+     "opponent": null,
+     "opponent_tier": null,
+     "test_tier": null,
+     "candidate_passed": null,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 3,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/981948043903533176/990386505920954378/1581904566562193500",
+     "event_id": 181,
+     "at": "2026-12-17T20:16:17+00:00"
     }
    ],
    "purchases": []
@@ -6699,6 +6733,22 @@
  ],
  "events": [
   {
+   "id": 181,
+   "kind": "points",
+   "summary": "4-0 W FestiveClown · +3 pts → 11",
+   "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-17T20:16:17+00:00"
+  },
+  {
+   "id": 180,
+   "kind": "points",
+   "summary": "4-0 W FestiveClown · +3 pts → 8",
+   "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-17T20:16:10+00:00"
+  },
+  {
    "id": 179,
    "kind": "points",
    "summary": "4-1 W Raxify · +3 pts → 6",
@@ -7161,22 +7211,6 @@
    "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
    "undone": false,
    "at": "2026-12-06T16:34:14+00:00"
-  },
-  {
-   "id": 121,
-   "kind": "test:fail",
-   "summary": "69Crispy_ · stays HT3",
-   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-12-06T16:07:39+00:00"
-  },
-  {
-   "id": 120,
-   "kind": "test:retire",
-   "summary": "ItsN1ko · retired at HT2",
-   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-12-06T16:07:34+00:00"
   }
  ]
 }
