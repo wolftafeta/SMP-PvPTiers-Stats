@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T10:23:23+00:00",
+ "generated_at": "2026-12-17T17:11:45+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -3957,11 +3957,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 3,
+   "points": 6,
    "points_spent": 15,
-   "total_points": 18,
+   "total_points": 21,
    "points_record": {
-    "wins": 1,
+    "wins": 2,
     "losses": 5
    },
    "warns_record": {
@@ -4070,6 +4070,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1581772163139244223",
      "event_id": 163,
      "at": "2026-12-13T20:37:52+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-1",
+     "won": true,
+     "opponent": null,
+     "opponent_tier": null,
+     "test_tier": null,
+     "candidate_passed": null,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 3,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/981948043903533176/990386505920954378/1583169489061806162",
+     "event_id": 179,
+     "at": "2026-12-17T17:10:58+00:00"
     }
    ],
    "purchases": [
@@ -6682,6 +6699,14 @@
  ],
  "events": [
   {
+   "id": 179,
+   "kind": "points",
+   "summary": "4-1 W Raxify · +3 pts → 6",
+   "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-17T17:10:58+00:00"
+  },
+  {
    "id": 178,
    "kind": "test:pass",
    "summary": "LenelFA · LT3 → HT3 · bridging to LT2",
@@ -7152,14 +7177,6 @@
    "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
    "undone": false,
    "at": "2026-12-06T16:07:34+00:00"
-  },
-  {
-   "id": 119,
-   "kind": "test:fail",
-   "summary": "LunaWasMe · stays HT3",
-   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-12-06T16:07:24+00:00"
   }
  ]
 }
