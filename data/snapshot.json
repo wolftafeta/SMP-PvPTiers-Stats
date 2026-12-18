@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T06:07:18+00:00",
+ "generated_at": "2026-12-18T18:52:53+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -4013,11 +4013,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 6,
+   "points": 9,
    "points_spent": 15,
-   "total_points": 21,
+   "total_points": 24,
    "points_record": {
-    "wins": 2,
+    "wins": 3,
     "losses": 5
    },
    "warns_record": {
@@ -4143,6 +4143,23 @@
      "link": "https://discord.com/channels/981948043903533176/990386505920954378/1583169489061806162",
      "event_id": 179,
      "at": "2026-12-17T17:10:58+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-0",
+     "won": true,
+     "opponent": null,
+     "opponent_tier": null,
+     "test_tier": null,
+     "candidate_passed": null,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 3,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/981948043903533176/990386505920954378/1583553378854633543",
+     "event_id": 183,
+     "at": "2026-12-18T18:52:07+00:00"
     }
    ],
    "purchases": [
@@ -6755,6 +6772,14 @@
  ],
  "events": [
   {
+   "id": 183,
+   "kind": "points",
+   "summary": "4-0 W Raxify · +3 pts → 9",
+   "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-18T18:52:06+00:00"
+  },
+  {
    "id": 182,
    "kind": "test:retire",
    "summary": "AsiqnUncle · retired at LT2",
@@ -7225,14 +7250,6 @@
    "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
    "undone": false,
    "at": "2026-12-07T03:51:47+00:00"
-  },
-  {
-   "id": 123,
-   "kind": "points",
-   "summary": "4-1 W Swalified · +3 pts → 9",
-   "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-12-06T16:34:43+00:00"
   }
  ]
 }
