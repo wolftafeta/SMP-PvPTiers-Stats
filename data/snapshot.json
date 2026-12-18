@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T20:16:57+00:00",
+ "generated_at": "2026-12-18T06:07:18+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -210,6 +210,28 @@
    "uuid": "93361fed-462d-41db-a8a3-4c74dc25813a",
    "tier": "HT3",
    "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [],
+   "purchases": []
+  },
+  {
+   "ign": "AsiqnUncle",
+   "uuid": "51a17acd-b519-4552-8bd6-406093963c0e",
+   "tier": "LT2",
+   "retired": true,
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
@@ -6733,6 +6755,14 @@
  ],
  "events": [
   {
+   "id": 182,
+   "kind": "test:retire",
+   "summary": "AsiqnUncle · retired at LT2",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-18T06:06:32+00:00"
+  },
+  {
    "id": 181,
    "kind": "points",
    "summary": "4-0 W FestiveClown · +3 pts → 11",
@@ -7203,14 +7233,6 @@
    "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
    "undone": false,
    "at": "2026-12-06T16:34:43+00:00"
-  },
-  {
-   "id": 122,
-   "kind": "points",
-   "summary": "4-1 W Swalified · +3 pts → 6",
-   "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-12-06T16:34:14+00:00"
   }
  ]
 }
