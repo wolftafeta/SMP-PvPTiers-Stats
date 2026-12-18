@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T21:49:21+00:00",
+ "generated_at": "2026-12-18T21:51:28+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -2328,11 +2328,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 5,
+   "points": 6,
    "points_spent": 0,
-   "total_points": 5,
+   "total_points": 6,
    "points_record": {
-    "wins": 2,
+    "wins": 3,
     "losses": 0
    },
    "warns_record": {
@@ -2373,6 +2373,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1583059391500779663",
      "event_id": 176,
      "at": "2026-12-17T09:52:51+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-3",
+     "won": true,
+     "opponent": "swordfull",
+     "opponent_tier": null,
+     "test_tier": "HT3",
+     "candidate_passed": true,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 1,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1583602430380220606",
+     "event_id": 186,
+     "at": "2026-12-18T21:50:41+00:00"
     }
    ],
    "purchases": []
@@ -5274,6 +5291,28 @@
    "purchases": []
   },
   {
+   "ign": "swordfull",
+   "uuid": "fb2d34ed-9952-4df8-aaba-d944076cf4e9",
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [],
+   "purchases": []
+  },
+  {
    "ign": "Tankrx",
    "uuid": "2c3cba7b-d6a2-4b68-98ff-44c580b30201",
    "tier": "LT2",
@@ -6806,6 +6845,14 @@
  ],
  "events": [
   {
+   "id": 186,
+   "kind": "test:pass",
+   "summary": "swordfull · LT3 → HT3",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-18T21:50:41+00:00"
+  },
+  {
    "id": 185,
    "kind": "points",
    "summary": "4-0 W FestiveClown · +3 pts → 14",
@@ -7276,14 +7323,6 @@
    "actor": "tafetawolf",
    "undone": false,
    "at": "2026-12-07T06:16:35+00:00"
-  },
-  {
-   "id": 126,
-   "kind": "test:fail",
-   "summary": "Tbotliam · stays HT3",
-   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-12-07T04:20:24+00:00"
   }
  ]
 }
