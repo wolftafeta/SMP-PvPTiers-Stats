@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T09:41:54+00:00",
+ "generated_at": "2026-12-20T11:37:26+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -1300,6 +1300,28 @@
      "at": "2026-12-18T21:51:44+00:00"
     }
    ],
+   "purchases": []
+  },
+  {
+   "ign": "Follow_The_Cross",
+   "uuid": "e82f8ea1-fb95-464e-9349-73f8ac311908",
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [],
    "purchases": []
   },
   {
@@ -3039,7 +3061,7 @@
    "total_points": 23,
    "points_record": {
     "wins": 11,
-    "losses": 2
+    "losses": 3
    },
    "warns_record": {
     "wins": 0,
@@ -3266,6 +3288,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1583059798239223870",
      "event_id": 177,
      "at": "2026-12-17T09:54:28+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "2-4",
+     "won": false,
+     "opponent": "Follow_The_Cross",
+     "opponent_tier": null,
+     "test_tier": "HT3",
+     "candidate_passed": true,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1584172677642326119",
+     "event_id": 190,
+     "at": "2026-12-20T11:36:39+00:00"
     }
    ],
    "purchases": []
@@ -6918,6 +6957,14 @@
  ],
  "events": [
   {
+   "id": 190,
+   "kind": "test:pass",
+   "summary": "Follow_The_Cross · LT3 → HT3 · bridging to LT2",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-20T11:36:39+00:00"
+  },
+  {
    "id": 189,
    "kind": "points",
    "summary": "4-0 W SLIZMUSS · +3 pts → 35",
@@ -7388,14 +7435,6 @@
    "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
    "undone": false,
    "at": "2026-12-07T14:28:41+00:00"
-  },
-  {
-   "id": 130,
-   "kind": "test:pass",
-   "summary": "Shyime · HT3 → HT3",
-   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
-   "undone": true,
-   "at": "2026-12-07T12:28:00+00:00"
   }
  ]
 }
