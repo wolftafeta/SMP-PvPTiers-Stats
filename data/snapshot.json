@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T21:52:30+00:00",
+ "generated_at": "2026-12-20T09:09:39+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -4064,11 +4064,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 12,
+   "points": 13,
    "points_spent": 15,
-   "total_points": 27,
+   "total_points": 28,
    "points_record": {
-    "wins": 4,
+    "wins": 5,
     "losses": 5
    },
    "warns_record": {
@@ -4228,6 +4228,23 @@
      "link": "https://discord.com/channels/981948043903533176/990386505920954378/1583584128782303355",
      "event_id": 184,
      "at": "2026-12-18T20:38:39+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-3",
+     "won": true,
+     "opponent": "xKartofa",
+     "opponent_tier": null,
+     "test_tier": "HT3",
+     "candidate_passed": true,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 1,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1584135487533355081",
+     "event_id": 188,
+     "at": "2026-12-20T09:08:53+00:00"
     }
    ],
    "purchases": [
@@ -6402,6 +6419,28 @@
    ]
   },
   {
+   "ign": "xKartofa",
+   "uuid": "c01a1632-f51a-425b-923c-49beb06a2c8f",
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [],
+   "purchases": []
+  },
+  {
    "ign": "Xpera",
    "uuid": "8c30d145-5631-43d3-9557-a0ee259d8d3b",
    "tier": "HT3",
@@ -6861,6 +6900,14 @@
   }
  ],
  "events": [
+  {
+   "id": 188,
+   "kind": "test:pass",
+   "summary": "xKartofa · LT3 → HT3",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-20T09:08:53+00:00"
+  },
   {
    "id": 187,
    "kind": "points",
@@ -7332,14 +7379,6 @@
    "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
    "undone": false,
    "at": "2026-12-07T12:27:52+00:00"
-  },
-  {
-   "id": 128,
-   "kind": "test:pass",
-   "summary": "Shyime · LT3 → HT3",
-   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
-   "undone": true,
-   "at": "2026-12-07T12:11:19+00:00"
   }
  ]
 }
