@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T03:29:38+00:00",
+ "generated_at": "2026-12-21T03:56:18+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -1337,7 +1337,7 @@
    "total_points": 7,
    "points_record": {
     "wins": 3,
-    "losses": 0
+    "losses": 1
    },
    "warns_record": {
     "wins": 0,
@@ -1394,6 +1394,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1584412301170057360",
      "event_id": 191,
      "at": "2026-12-21T03:28:49+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "1-4",
+     "won": false,
+     "opponent": "Jocler",
+     "opponent_tier": null,
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1584419015395119269",
+     "event_id": 192,
+     "at": "2026-12-21T03:55:30+00:00"
     }
    ],
    "purchases": []
@@ -4342,11 +4359,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 2,
+   "points": 5,
    "points_spent": 0,
-   "total_points": 2,
+   "total_points": 5,
    "points_record": {
-    "wins": 1,
+    "wins": 2,
     "losses": 1
    },
    "warns_record": {
@@ -4387,6 +4404,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1584412301170057360",
      "event_id": 191,
      "at": "2026-12-21T03:28:50+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-1",
+     "won": true,
+     "opponent": "Jocler",
+     "opponent_tier": null,
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 3,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1584419015395119269",
+     "event_id": 192,
+     "at": "2026-12-21T03:55:30+00:00"
     }
    ],
    "purchases": []
@@ -6991,6 +7025,14 @@
  ],
  "events": [
   {
+   "id": 192,
+   "kind": "test:fail",
+   "summary": "Jocler · stays HT3",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-21T03:55:30+00:00"
+  },
+  {
    "id": 191,
    "kind": "test:fail",
    "summary": "Jocler · stays HT3",
@@ -7461,14 +7503,6 @@
    "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
    "undone": false,
    "at": "2026-12-08T06:05:06+00:00"
-  },
-  {
-   "id": 132,
-   "kind": "points",
-   "summary": "4-2 W SLIZMUSS · +2 pts → 29",
-   "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-12-07T22:20:32+00:00"
   }
  ]
 }
