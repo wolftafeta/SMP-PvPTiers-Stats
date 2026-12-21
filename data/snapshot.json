@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T09:40:23+00:00",
+ "generated_at": "2026-12-21T11:44:06+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -1322,7 +1322,7 @@
   {
    "ign": "Follow_The_Cross",
    "uuid": "e82f8ea1-fb95-464e-9349-73f8ac311908",
-   "tier": "HT3",
+   "tier": "LT2",
    "retired": false,
    "warns": 0.0,
    "pending_warns": 0.0,
@@ -1335,10 +1335,79 @@
     "losses": 0
    },
    "warns_record": {
-    "wins": 0,
-    "losses": 0
+    "wins": 3,
+    "losses": 1
    },
-   "fights": [],
+   "fights": [
+    {
+     "kind": "warns",
+     "score": "4-2",
+     "won": true,
+     "opponent": "merryvinxd",
+     "opponent_tier": "HT3",
+     "test_tier": "LT2",
+     "candidate_passed": true,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": true,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1584536731091468439",
+     "event_id": 195,
+     "at": "2026-12-21T11:43:17+00:00"
+    },
+    {
+     "kind": "warns",
+     "score": "4-1",
+     "won": true,
+     "opponent": "Droodfull",
+     "opponent_tier": "HT3",
+     "test_tier": "LT2",
+     "candidate_passed": true,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": true,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1584536731091468439",
+     "event_id": 195,
+     "at": "2026-12-21T11:43:17+00:00"
+    },
+    {
+     "kind": "warns",
+     "score": "3-4",
+     "won": false,
+     "opponent": "LucasInATung",
+     "opponent_tier": "LT2",
+     "test_tier": "LT2",
+     "candidate_passed": true,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": true,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1584536731091468439",
+     "event_id": 195,
+     "at": "2026-12-21T11:43:17+00:00"
+    },
+    {
+     "kind": "warns",
+     "score": "4-0",
+     "won": true,
+     "opponent": "Tankrx",
+     "opponent_tier": "LT2",
+     "test_tier": "LT2",
+     "candidate_passed": true,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": true,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1584536731091468439",
+     "event_id": 195,
+     "at": "2026-12-21T11:43:17+00:00"
+    }
+   ],
    "purchases": []
   },
   {
@@ -2923,7 +2992,7 @@
     "losses": 0
    },
    "warns_record": {
-    "wins": 5,
+    "wins": 6,
     "losses": 0
    },
    "fights": [
@@ -3011,6 +3080,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1578375466484629517",
      "event_id": 107,
      "at": "2026-12-04T11:40:37+00:00"
+    },
+    {
+     "kind": "warns",
+     "score": "4-3",
+     "won": true,
+     "opponent": "Follow_The_Cross",
+     "opponent_tier": "HT3",
+     "test_tier": "LT2",
+     "candidate_passed": true,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1584536731091468439",
+     "event_id": 195,
+     "at": "2026-12-21T11:43:16+00:00"
     }
    ],
    "purchases": []
@@ -5525,11 +5611,11 @@
   {
    "ign": "Tankrx",
    "uuid": "2c3cba7b-d6a2-4b68-98ff-44c580b30201",
-   "tier": "LT2",
+   "tier": "HT3",
    "retired": false,
-   "warns": 2.5,
+   "warns": 0.0,
    "pending_warns": 0.0,
-   "defenses": 2.0,
+   "defenses": 0.0,
    "points": 0,
    "points_spent": 0,
    "total_points": 0,
@@ -5539,7 +5625,7 @@
    },
    "warns_record": {
     "wins": 2,
-    "losses": 2
+    "losses": 3
    },
    "fights": [
     {
@@ -5609,6 +5695,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1584505595296227483",
      "event_id": 194,
      "at": "2026-12-21T09:39:33+00:00"
+    },
+    {
+     "kind": "warns",
+     "score": "0-4",
+     "won": false,
+     "opponent": "Follow_The_Cross",
+     "opponent_tier": "HT3",
+     "test_tier": "LT2",
+     "candidate_passed": true,
+     "warns_delta": 2.0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1584536731091468439",
+     "event_id": 195,
+     "at": "2026-12-21T11:43:17+00:00"
     }
    ],
    "purchases": []
@@ -7094,6 +7197,22 @@
  ],
  "events": [
   {
+   "id": 196,
+   "kind": "test:demote",
+   "summary": "Tankrx · LT2 → HT3 · warns/defenses reset",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-21T11:43:50+00:00"
+  },
+  {
+   "id": 195,
+   "kind": "test:pass",
+   "summary": "Follow_The_Cross · HT3 → LT2 · warns/defenses reset",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-21T11:43:16+00:00"
+  },
+  {
    "id": 194,
    "kind": "test:fail",
    "summary": "swingleft · stays HT3",
@@ -7556,22 +7675,6 @@
    "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
    "undone": false,
    "at": "2026-12-09T17:25:29+00:00"
-  },
-  {
-   "id": 136,
-   "kind": "points",
-   "summary": "4-0 W oSilasghg · +3 pts → 58",
-   "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-12-09T17:00:46+00:00"
-  },
-  {
-   "id": 135,
-   "kind": "test:pass",
-   "summary": "kyotojackson · LT3 → HT3",
-   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-12-08T15:25:05+00:00"
   }
  ]
 }
