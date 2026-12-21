@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T15:23:14+00:00",
+ "generated_at": "2026-12-21T19:09:25+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -1185,11 +1185,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 17,
+   "points": 20,
    "points_spent": 0,
-   "total_points": 17,
+   "total_points": 20,
    "points_record": {
-    "wins": 7,
+    "wins": 8,
     "losses": 0
    },
    "warns_record": {
@@ -1315,6 +1315,23 @@
      "link": "https://discord.com/channels/981948043903533176/990386505920954378/1583602603684536373",
      "event_id": 187,
      "at": "2026-12-18T21:51:44+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-0",
+     "won": true,
+     "opponent": null,
+     "opponent_tier": null,
+     "test_tier": null,
+     "candidate_passed": null,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 3,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/981948043903533176/990386505920954378/1584648554721579019",
+     "event_id": 199,
+     "at": "2026-12-21T19:08:38+00:00"
     }
    ],
    "purchases": []
@@ -7231,6 +7248,14 @@
  ],
  "events": [
   {
+   "id": 199,
+   "kind": "points",
+   "summary": "4-0 W FestiveClown · +3 pts → 20",
+   "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-21T19:08:38+00:00"
+  },
+  {
    "id": 198,
    "kind": "points",
    "summary": "4-1 W Kaizerr__ · +3 pts → 9",
@@ -7701,14 +7726,6 @@
    "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
    "undone": false,
    "at": "2026-12-09T18:32:29+00:00"
-  },
-  {
-   "id": 139,
-   "kind": "test:pass",
-   "summary": "GottesRecht · LT3 → HT3",
-   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-12-09T18:08:42+00:00"
   }
  ]
 }
