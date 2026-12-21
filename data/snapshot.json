@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T11:44:06+00:00",
+ "generated_at": "2026-12-21T15:23:14+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -1418,11 +1418,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 10,
+   "points": 12,
    "points_spent": 0,
-   "total_points": 10,
+   "total_points": 12,
    "points_record": {
-    "wins": 4,
+    "wins": 5,
     "losses": 0
    },
    "warns_record": {
@@ -1497,6 +1497,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1584419015395119269",
      "event_id": 193,
      "at": "2026-12-21T07:25:49+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-2",
+     "won": true,
+     "opponent": null,
+     "opponent_tier": null,
+     "test_tier": null,
+     "candidate_passed": null,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 2,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/981948043903533176/990386505920954378/1584435710130135131",
+     "event_id": 197,
+     "at": "2026-12-21T15:22:27+00:00"
     }
    ],
    "purchases": []
@@ -2504,11 +2521,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 6,
+   "points": 9,
    "points_spent": 0,
-   "total_points": 6,
+   "total_points": 9,
    "points_record": {
-    "wins": 3,
+    "wins": 4,
     "losses": 0
    },
    "warns_record": {
@@ -2566,6 +2583,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1583602430380220606",
      "event_id": 186,
      "at": "2026-12-18T21:50:41+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-1",
+     "won": true,
+     "opponent": null,
+     "opponent_tier": null,
+     "test_tier": null,
+     "candidate_passed": null,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 3,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/981948043903533176/990386505920954378/1584433867253751819",
+     "event_id": 198,
+     "at": "2026-12-21T15:23:04+00:00"
     }
    ],
    "purchases": []
@@ -7197,6 +7231,22 @@
  ],
  "events": [
   {
+   "id": 198,
+   "kind": "points",
+   "summary": "4-1 W Kaizerr__ · +3 pts → 9",
+   "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-21T15:23:04+00:00"
+  },
+  {
+   "id": 197,
+   "kind": "points",
+   "summary": "4-2 W GLuther · +2 pts → 12",
+   "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-21T15:22:27+00:00"
+  },
+  {
    "id": 196,
    "kind": "test:demote",
    "summary": "Tankrx · LT2 → HT3 · warns/defenses reset",
@@ -7659,22 +7709,6 @@
    "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
    "undone": false,
    "at": "2026-12-09T18:08:42+00:00"
-  },
-  {
-   "id": 138,
-   "kind": "test:pass",
-   "summary": "chalkyxv · LT3 → HT3",
-   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-12-09T18:05:35+00:00"
-  },
-  {
-   "id": 137,
-   "kind": "test:pass",
-   "summary": "Jevreji · LT3 → HT3",
-   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-12-09T17:25:29+00:00"
   }
  ]
 }
