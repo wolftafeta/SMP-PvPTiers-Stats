@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T19:09:25+00:00",
+ "generated_at": "2026-12-22T08:06:50+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -740,6 +740,46 @@
     "losses": 0
    },
    "fights": [],
+   "purchases": []
+  },
+  {
+   "ign": "Ebyyy",
+   "uuid": null,
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 3,
+   "points_spent": 0,
+   "total_points": 3,
+   "points_record": {
+    "wins": 1,
+    "losses": 0
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [
+    {
+     "kind": "points",
+     "score": "4-1",
+     "won": true,
+     "opponent": "k1kyino",
+     "opponent_tier": null,
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 3,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1584844447714381836",
+     "event_id": 200,
+     "at": "2026-12-22T08:06:02+00:00"
+    }
+   ],
    "purchases": []
   },
   {
@@ -1893,13 +1933,31 @@
    "total_points": 0,
    "points_record": {
     "wins": 0,
-    "losses": 0
+    "losses": 1
    },
    "warns_record": {
     "wins": 0,
     "losses": 0
    },
-   "fights": [],
+   "fights": [
+    {
+     "kind": "points",
+     "score": "1-4",
+     "won": false,
+     "opponent": "k1kyino",
+     "opponent_tier": null,
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1584844447714381836",
+     "event_id": 200,
+     "at": "2026-12-22T08:06:02+00:00"
+    }
+   ],
    "purchases": []
   },
   {
@@ -7248,6 +7306,14 @@
  ],
  "events": [
   {
+   "id": 200,
+   "kind": "test:fail",
+   "summary": "k1kyino · stays HT3",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-22T08:06:02+00:00"
+  },
+  {
    "id": 199,
    "kind": "points",
    "summary": "4-0 W FestiveClown · +3 pts → 20",
@@ -7718,14 +7784,6 @@
    "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
    "undone": false,
    "at": "2026-12-09T19:05:17+00:00"
-  },
-  {
-   "id": 140,
-   "kind": "points",
-   "summary": "4-1 W Swalified · +3 pts → 12",
-   "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-12-09T18:32:29+00:00"
   }
  ]
 }
