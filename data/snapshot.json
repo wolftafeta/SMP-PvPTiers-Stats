@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T08:11:04+00:00",
+ "generated_at": "2026-12-22T14:01:15+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -327,6 +327,28 @@
      "at": "2026-10-29T11:00:00+00:00"
     }
    ],
+   "purchases": []
+  },
+  {
+   "ign": "AvoidMyGost",
+   "uuid": "13eaa34c-d3bf-434d-b284-615c338dd09b",
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [],
    "purchases": []
   },
   {
@@ -5509,11 +5531,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 26,
+   "points": 27,
    "points_spent": 0,
-   "total_points": 26,
+   "total_points": 27,
    "points_record": {
-    "wins": 9,
+    "wins": 10,
     "losses": 1
    },
    "warns_record": {
@@ -5690,6 +5712,23 @@
      "link": "https://discord.com/channels/981948043903533176/990386505920954378/1582088229212135598",
      "event_id": 167,
      "at": "2026-12-14T17:34:45+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-3",
+     "won": true,
+     "opponent": "AvoidMyGost",
+     "opponent_tier": null,
+     "test_tier": "HT3",
+     "candidate_passed": true,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 1,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1584933639127564401",
+     "event_id": 203,
+     "at": "2026-12-22T14:00:28+00:00"
     }
    ],
    "purchases": []
@@ -7362,6 +7401,14 @@
  ],
  "events": [
   {
+   "id": 203,
+   "kind": "test:pass",
+   "summary": "AvoidMyGost · LT3 → HT3",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-22T14:00:27+00:00"
+  },
+  {
    "id": 202,
    "kind": "test:fail",
    "summary": "Jollylulu · stays HT3",
@@ -7832,14 +7879,6 @@
    "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
    "undone": false,
    "at": "2026-12-10T00:07:27+00:00"
-  },
-  {
-   "id": 143,
-   "kind": "test:fail",
-   "summary": "Tankrx · stays LT2",
-   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-12-09T23:53:57+00:00"
   }
  ]
 }
