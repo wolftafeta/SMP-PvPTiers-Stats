@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T08:06:50+00:00",
+ "generated_at": "2026-12-22T08:09:33+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -790,11 +790,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 6,
+   "points": 8,
    "points_spent": 0,
-   "total_points": 6,
+   "total_points": 8,
    "points_record": {
-    "wins": 3,
+    "wins": 4,
     "losses": 0
    },
    "warns_record": {
@@ -852,6 +852,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1583059391500779663",
      "event_id": 176,
      "at": "2026-12-17T09:52:51+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-2",
+     "won": true,
+     "opponent": "Jollylulu",
+     "opponent_tier": null,
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 2,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1584845129594962012",
+     "event_id": 201,
+     "at": "2026-12-22T08:08:45+00:00"
     }
    ],
    "purchases": []
@@ -1475,11 +1492,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 12,
+   "points": 14,
    "points_spent": 0,
-   "total_points": 12,
+   "total_points": 14,
    "points_record": {
-    "wins": 5,
+    "wins": 6,
     "losses": 0
    },
    "warns_record": {
@@ -1571,6 +1588,23 @@
      "link": "https://discord.com/channels/981948043903533176/990386505920954378/1584435710130135131",
      "event_id": 197,
      "at": "2026-12-21T15:22:27+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-2",
+     "won": true,
+     "opponent": "Jollylulu",
+     "opponent_tier": null,
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 2,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1584845129594962012",
+     "event_id": 201,
+     "at": "2026-12-22T08:08:45+00:00"
     }
    ],
    "purchases": []
@@ -2524,6 +2558,28 @@
      "at": "2026-12-13T05:21:04+00:00"
     }
    ],
+   "purchases": []
+  },
+  {
+   "ign": "Jollylulu",
+   "uuid": "2799b8b4-d430-4a90-927b-a3f1b679b60b",
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [],
    "purchases": []
   },
   {
@@ -7306,6 +7362,14 @@
  ],
  "events": [
   {
+   "id": 201,
+   "kind": "test:fail",
+   "summary": "Jollylulu · stays HT3",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-22T08:08:44+00:00"
+  },
+  {
    "id": 200,
    "kind": "test:fail",
    "summary": "k1kyino · stays HT3",
@@ -7776,14 +7840,6 @@
    "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
    "undone": false,
    "at": "2026-12-09T19:07:24+00:00"
-  },
-  {
-   "id": 141,
-   "kind": "points",
-   "summary": "4-0 W Swalified · +3 pts → 15",
-   "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-12-09T19:05:17+00:00"
   }
  ]
 }
