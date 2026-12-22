@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T08:09:33+00:00",
+ "generated_at": "2026-12-22T08:11:04+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -867,8 +867,8 @@
      "pending": false,
      "own_test": false,
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1584845129594962012",
-     "event_id": 201,
-     "at": "2026-12-22T08:08:45+00:00"
+     "event_id": 202,
+     "at": "2026-12-22T08:10:14+00:00"
     }
    ],
    "purchases": []
@@ -1603,8 +1603,8 @@
      "pending": false,
      "own_test": false,
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1584845129594962012",
-     "event_id": 201,
-     "at": "2026-12-22T08:08:45+00:00"
+     "event_id": 202,
+     "at": "2026-12-22T08:10:14+00:00"
     }
    ],
    "purchases": []
@@ -7362,11 +7362,19 @@
  ],
  "events": [
   {
-   "id": 201,
+   "id": 202,
    "kind": "test:fail",
    "summary": "Jollylulu · stays HT3",
    "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
    "undone": false,
+   "at": "2026-12-22T08:10:14+00:00"
+  },
+  {
+   "id": 201,
+   "kind": "test:fail",
+   "summary": "Jollylulu · stays HT3",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": true,
    "at": "2026-12-22T08:08:44+00:00"
   },
   {
@@ -7832,14 +7840,6 @@
    "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
    "undone": false,
    "at": "2026-12-09T23:53:57+00:00"
-  },
-  {
-   "id": 142,
-   "kind": "points",
-   "summary": "4-0 W Swalified · +3 pts → 18",
-   "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-12-09T19:07:24+00:00"
   }
  ]
 }
