@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T15:11:50+00:00",
+ "generated_at": "2026-12-23T18:24:42+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -5218,11 +5218,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 37,
+   "points": 40,
    "points_spent": 0,
-   "total_points": 37,
+   "total_points": 40,
    "points_record": {
-    "wins": 14,
+    "wins": 15,
     "losses": 0
    },
    "warns_record": {
@@ -5467,6 +5467,23 @@
      "link": "https://discord.com/channels/981948043903533176/990386505920954378/1585023099949293620",
      "event_id": 205,
      "at": "2026-12-22T19:56:14+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-0",
+     "won": true,
+     "opponent": null,
+     "opponent_tier": null,
+     "test_tier": null,
+     "candidate_passed": null,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 3,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/981948043903533176/990386505920954378/1585362217891663877",
+     "event_id": 208,
+     "at": "2026-12-23T18:23:55+00:00"
     }
    ],
    "purchases": []
@@ -7491,6 +7508,14 @@
  ],
  "events": [
   {
+   "id": 208,
+   "kind": "points",
+   "summary": "4-0 W SLIZMUSS · +3 pts → 40",
+   "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-23T18:23:54+00:00"
+  },
+  {
    "id": 207,
    "kind": "points",
    "summary": "4-1 W Droodfull · +3 pts → 8",
@@ -7961,14 +7986,6 @@
    "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
    "undone": false,
    "at": "2026-12-10T23:50:12+00:00"
-  },
-  {
-   "id": 148,
-   "kind": "test:fail",
-   "summary": "Raxify · stays HT3",
-   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-12-10T16:49:10+00:00"
   }
  ]
 }
