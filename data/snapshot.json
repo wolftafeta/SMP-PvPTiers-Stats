@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T19:57:01+00:00",
+ "generated_at": "2026-12-23T11:18:06+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -20,6 +20,28 @@
   ]
  },
  "players": [
+  {
+   "ign": "2Tqnic",
+   "uuid": "b43547cd-ffd1-4119-a3e1-dacc6122cc5d",
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [],
+   "purchases": []
+  },
   {
    "ign": "5qas",
    "uuid": "3ce4e834-4017-4d0f-a39e-f82e1882a412",
@@ -1264,11 +1286,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 23,
+   "points": 24,
    "points_spent": 0,
-   "total_points": 23,
+   "total_points": 24,
    "points_record": {
-    "wins": 9,
+    "wins": 10,
     "losses": 0
    },
    "warns_record": {
@@ -1428,6 +1450,23 @@
      "link": "https://discord.com/channels/981948043903533176/990386505920954378/1584990486559727697",
      "event_id": 204,
      "at": "2026-12-22T17:46:42+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-3",
+     "won": true,
+     "opponent": "2Tqnic",
+     "opponent_tier": null,
+     "test_tier": "HT3",
+     "candidate_passed": true,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 1,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1585254968703852634",
+     "event_id": 206,
+     "at": "2026-12-23T11:17:20+00:00"
     }
    ],
    "purchases": []
@@ -7435,6 +7474,14 @@
  ],
  "events": [
   {
+   "id": 206,
+   "kind": "test:pass",
+   "summary": "2Tqnic · LT3 → HT3",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-23T11:17:18+00:00"
+  },
+  {
    "id": 205,
    "kind": "points",
    "summary": "4-2 W SLIZMUSS · +2 pts → 37",
@@ -7905,14 +7952,6 @@
    "actor": "tafetawolf",
    "undone": false,
    "at": "2026-12-10T16:46:32+00:00"
-  },
-  {
-   "id": 146,
-   "kind": "test:pass",
-   "summary": "woollymammoths · HT3 → HT2 · warns/defenses reset",
-   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
-   "undone": true,
-   "at": "2026-12-10T16:12:53+00:00"
   }
  ]
 }
