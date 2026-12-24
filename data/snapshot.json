@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T05:12:44+00:00",
+ "generated_at": "2026-12-24T19:26:44+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -1303,11 +1303,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 24,
+   "points": 27,
    "points_spent": 0,
-   "total_points": 24,
+   "total_points": 27,
    "points_record": {
-    "wins": 10,
+    "wins": 11,
     "losses": 0
    },
    "warns_record": {
@@ -1484,6 +1484,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1585254968703852634",
      "event_id": 206,
      "at": "2026-12-23T11:17:20+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-0",
+     "won": true,
+     "opponent": null,
+     "opponent_tier": null,
+     "test_tier": null,
+     "candidate_passed": null,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 3,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/981948043903533176/990386505920954378/1585740167044534383",
+     "event_id": 210,
+     "at": "2026-12-24T19:25:57+00:00"
     }
    ],
    "purchases": []
@@ -7547,6 +7564,14 @@
  ],
  "events": [
   {
+   "id": 210,
+   "kind": "points",
+   "summary": "4-0 W FestiveClown · +3 pts → 27",
+   "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-24T19:25:57+00:00"
+  },
+  {
    "id": 209,
    "kind": "test:pass",
    "summary": "thechungiest123 · LT3 → HT3 · bridging to LT2",
@@ -8017,14 +8042,6 @@
    "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
    "undone": false,
    "at": "2026-12-11T16:33:31+00:00"
-  },
-  {
-   "id": 150,
-   "kind": "points",
-   "summary": "4-0 W Swalified · +3 pts → 21",
-   "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-12-11T12:33:38+00:00"
   }
  ]
 }
