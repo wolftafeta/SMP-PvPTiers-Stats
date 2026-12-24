@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T20:18:20+00:00",
+ "generated_at": "2026-12-24T20:44:10+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -639,7 +639,7 @@
    "retired": false,
    "warns": 0.0,
    "pending_warns": 0.0,
-   "defenses": 0.0,
+   "defenses": 1.0,
    "points": 0,
    "points_spent": 15,
    "total_points": 15,
@@ -648,7 +648,7 @@
     "losses": 0
    },
    "warns_record": {
-    "wins": 11,
+    "wins": 12,
     "losses": 0
    },
    "fights": [
@@ -838,6 +838,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1585753297057218582",
      "event_id": 211,
      "at": "2026-12-24T20:17:28+00:00"
+    },
+    {
+     "kind": "warns",
+     "score": "4-0",
+     "won": true,
+     "opponent": "ZunaMeow",
+     "opponent_tier": "HT2",
+     "test_tier": "LT1",
+     "candidate_passed": false,
+     "warns_delta": -2.0,
+     "defenses_delta": 1.0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1585753295140421642",
+     "event_id": 212,
+     "at": "2026-12-24T20:43:22+00:00"
     }
    ],
    "purchases": [
@@ -7698,7 +7715,7 @@
    },
    "warns_record": {
     "wins": 0,
-    "losses": 1
+    "losses": 2
    },
    "fights": [
     {
@@ -7717,12 +7734,37 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1585753297057218582",
      "event_id": 211,
      "at": "2026-12-24T20:17:28+00:00"
+    },
+    {
+     "kind": "warns",
+     "score": "0-4",
+     "won": false,
+     "opponent": "DogTM",
+     "opponent_tier": "HT2",
+     "test_tier": "LT1",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": true,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1585753295140421642",
+     "event_id": 212,
+     "at": "2026-12-24T20:43:22+00:00"
     }
    ],
    "purchases": []
   }
  ],
  "events": [
+  {
+   "id": 212,
+   "kind": "test:fail",
+   "summary": "ZunaMeow · stays HT2",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-24T20:43:22+00:00"
+  },
   {
    "id": 211,
    "kind": "test:pass",
@@ -8194,14 +8236,6 @@
    "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
    "undone": false,
    "at": "2026-12-11T17:43:41+00:00"
-  },
-  {
-   "id": 152,
-   "kind": "test:fail",
-   "summary": "Droodfull · stays HT3",
-   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-12-11T16:34:58+00:00"
   }
  ]
 }
