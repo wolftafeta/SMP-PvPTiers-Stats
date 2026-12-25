@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T08:42:04+00:00",
+ "generated_at": "2026-12-25T10:39:48+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -23,6 +23,28 @@
   {
    "ign": "2Tqnic",
    "uuid": "b43547cd-ffd1-4119-a3e1-dacc6122cc5d",
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [],
+   "purchases": []
+  },
+  {
+   "ign": "3Starzz",
+   "uuid": "f0edcd26-8f3e-443f-80f8-45f27513a2f7",
    "tier": "HT3",
    "retired": false,
    "warns": 0.0,
@@ -1037,7 +1059,7 @@
    "total_points": 8,
    "points_record": {
     "wins": 4,
-    "losses": 0
+    "losses": 1
    },
    "warns_record": {
     "wins": 0,
@@ -1111,6 +1133,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1584845129594962012",
      "event_id": 202,
      "at": "2026-12-22T08:10:14+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "2-4",
+     "won": false,
+     "opponent": "3Starzz",
+     "opponent_tier": null,
+     "test_tier": "HT3",
+     "candidate_passed": true,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1585970105458626600",
+     "event_id": 214,
+     "at": "2026-12-25T10:39:00+00:00"
     }
    ],
    "purchases": []
@@ -7797,6 +7836,14 @@
  ],
  "events": [
   {
+   "id": 214,
+   "kind": "test:pass",
+   "summary": "3Starzz · LT3 → HT3 · bridging to LT2",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-25T10:39:00+00:00"
+  },
+  {
    "id": 213,
    "kind": "test:pass",
    "summary": "BizzareGooner420 · LT3 → HT3",
@@ -8267,14 +8314,6 @@
    "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
    "undone": false,
    "at": "2026-12-12T15:16:32+00:00"
-  },
-  {
-   "id": 154,
-   "kind": "test:pass",
-   "summary": "hep1s · HT3 → LT2 · warns/defenses reset",
-   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-12-11T18:08:59+00:00"
   }
  ]
 }
