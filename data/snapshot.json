@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T10:39:48+00:00",
+ "generated_at": "2026-12-25T18:46:45+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -20,6 +20,28 @@
   ]
  },
  "players": [
+  {
+   "ign": "1banana1",
+   "uuid": "04a95166-a0e0-48bb-8404-6ae3d88b671d",
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [],
+   "purchases": []
+  },
   {
    "ign": "2Tqnic",
    "uuid": "b43547cd-ffd1-4119-a3e1-dacc6122cc5d",
@@ -4140,11 +4162,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 2.0,
-   "points": 64,
+   "points": 67,
    "points_spent": 0,
-   "total_points": 64,
+   "total_points": 67,
    "points_record": {
-    "wins": 23,
+    "wins": 24,
     "losses": 1
    },
    "warns_record": {
@@ -4576,6 +4598,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1581772163139244223",
      "event_id": 163,
      "at": "2026-12-13T20:37:52+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-1",
+     "won": true,
+     "opponent": "1banana1",
+     "opponent_tier": null,
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 3,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1586092648299499591",
+     "event_id": 215,
+     "at": "2026-12-25T18:45:56+00:00"
     }
    ],
    "purchases": []
@@ -5489,11 +5528,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 40,
+   "points": 43,
    "points_spent": 0,
-   "total_points": 40,
+   "total_points": 43,
    "points_record": {
-    "wins": 15,
+    "wins": 16,
     "losses": 0
    },
    "warns_record": {
@@ -5755,6 +5794,23 @@
      "link": "https://discord.com/channels/981948043903533176/990386505920954378/1585362217891663877",
      "event_id": 208,
      "at": "2026-12-23T18:23:55+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-0",
+     "won": true,
+     "opponent": "1banana1",
+     "opponent_tier": null,
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 3,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1586092648299499591",
+     "event_id": 215,
+     "at": "2026-12-25T18:45:56+00:00"
     }
    ],
    "purchases": []
@@ -7836,6 +7892,14 @@
  ],
  "events": [
   {
+   "id": 215,
+   "kind": "test:fail",
+   "summary": "1banana1 · stays HT3",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-25T18:45:56+00:00"
+  },
+  {
    "id": 214,
    "kind": "test:pass",
    "summary": "3Starzz · LT3 → HT3 · bridging to LT2",
@@ -8306,14 +8370,6 @@
    "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
    "undone": false,
    "at": "2026-12-13T02:33:42+00:00"
-  },
-  {
-   "id": 155,
-   "kind": "test:pass",
-   "summary": "rayknowuhh · LT3 → HT3",
-   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-12-12T15:16:32+00:00"
   }
  ]
 }
