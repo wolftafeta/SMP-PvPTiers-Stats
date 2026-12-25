@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T20:44:10+00:00",
+ "generated_at": "2026-12-25T08:42:04+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -416,6 +416,28 @@
   {
    "ign": "BigHippo131",
    "uuid": "e95a7349-9efd-4772-b673-7cf20f4533f1",
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [],
+   "purchases": []
+  },
+  {
+   "ign": "BizzareGooner420",
+   "uuid": "9acb2dfa-685a-4dad-9552-608ba591f943",
    "tier": "HT3",
    "retired": false,
    "warns": 0.0,
@@ -3681,11 +3703,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 23,
+   "points": 24,
    "points_spent": 0,
-   "total_points": 23,
+   "total_points": 24,
    "points_record": {
-    "wins": 11,
+    "wins": 12,
     "losses": 3
    },
    "warns_record": {
@@ -3930,6 +3952,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1584172677642326119",
      "event_id": 190,
      "at": "2026-12-20T11:36:39+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-3",
+     "won": true,
+     "opponent": "BizzareGooner420",
+     "opponent_tier": null,
+     "test_tier": "HT3",
+     "candidate_passed": true,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 1,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1585940481689395302",
+     "event_id": 213,
+     "at": "2026-12-25T08:41:17+00:00"
     }
    ],
    "purchases": []
@@ -7758,6 +7797,14 @@
  ],
  "events": [
   {
+   "id": 213,
+   "kind": "test:pass",
+   "summary": "BizzareGooner420 · LT3 → HT3",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-25T08:41:17+00:00"
+  },
+  {
    "id": 212,
    "kind": "test:fail",
    "summary": "ZunaMeow · stays HT2",
@@ -8228,14 +8275,6 @@
    "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
    "undone": false,
    "at": "2026-12-11T18:08:59+00:00"
-  },
-  {
-   "id": 153,
-   "kind": "points",
-   "summary": "4-0 W Sulue · +3 pts → 3",
-   "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-12-11T17:43:41+00:00"
   }
  ]
 }
