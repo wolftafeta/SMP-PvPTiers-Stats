@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T06:31:30+00:00",
+ "generated_at": "2026-12-26T08:37:48+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -298,8 +298,8 @@
    "uuid": null,
    "tier": "LT2",
    "retired": false,
-   "warns": 0.0,
-   "pending_warns": 1.0,
+   "warns": 3.0,
+   "pending_warns": 0.0,
    "defenses": 0.0,
    "points": 0,
    "points_spent": 0,
@@ -310,7 +310,7 @@
    },
    "warns_record": {
     "wins": 0,
-    "losses": 1
+    "losses": 2
    },
    "fights": [
     {
@@ -324,11 +324,28 @@
      "warns_delta": 1.0,
      "defenses_delta": 0,
      "points_delta": 0,
-     "pending": true,
+     "pending": false,
      "own_test": false,
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1585753297057218582",
      "event_id": 211,
      "at": "2026-12-24T20:17:28+00:00"
+    },
+    {
+     "kind": "warns",
+     "score": "2-4",
+     "won": false,
+     "opponent": "DogTM",
+     "opponent_tier": "HT3",
+     "test_tier": "LT1",
+     "candidate_passed": false,
+     "warns_delta": 2.0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1586301751445823579",
+     "event_id": 217,
+     "at": "2026-12-26T08:36:49+00:00"
     }
    ],
    "purchases": []
@@ -714,8 +731,8 @@
     "losses": 0
    },
    "warns_record": {
-    "wins": 12,
-    "losses": 0
+    "wins": 18,
+    "losses": 1
    },
    "fights": [
     {
@@ -921,6 +938,125 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1585753295140421642",
      "event_id": 212,
      "at": "2026-12-24T20:43:22+00:00"
+    },
+    {
+     "kind": "warns",
+     "score": "4-1",
+     "won": true,
+     "opponent": "GLuther",
+     "opponent_tier": "HT3",
+     "test_tier": "LT1",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": true,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1586301751445823579",
+     "event_id": 217,
+     "at": "2026-12-26T08:36:49+00:00"
+    },
+    {
+     "kind": "warns",
+     "score": "4-0",
+     "won": true,
+     "opponent": "HarrisGamer12",
+     "opponent_tier": "HT3",
+     "test_tier": "LT1",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": true,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1586301751445823579",
+     "event_id": 217,
+     "at": "2026-12-26T08:36:49+00:00"
+    },
+    {
+     "kind": "warns",
+     "score": "4-1",
+     "won": true,
+     "opponent": "Jocler",
+     "opponent_tier": "HT3",
+     "test_tier": "LT1",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": true,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1586301751445823579",
+     "event_id": 217,
+     "at": "2026-12-26T08:36:49+00:00"
+    },
+    {
+     "kind": "warns",
+     "score": "4-1",
+     "won": true,
+     "opponent": "xzTito",
+     "opponent_tier": "LT3",
+     "test_tier": "LT1",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": true,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1586301751445823579",
+     "event_id": 217,
+     "at": "2026-12-26T08:36:49+00:00"
+    },
+    {
+     "kind": "warns",
+     "score": "4-2",
+     "won": true,
+     "opponent": "Agusix7Top",
+     "opponent_tier": "LT2",
+     "test_tier": "LT1",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": true,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1586301751445823579",
+     "event_id": 217,
+     "at": "2026-12-26T08:36:49+00:00"
+    },
+    {
+     "kind": "warns",
+     "score": "4-0",
+     "won": true,
+     "opponent": "ZunaMeow",
+     "opponent_tier": "HT2",
+     "test_tier": "LT1",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": true,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1586301751445823579",
+     "event_id": 217,
+     "at": "2026-12-26T08:36:49+00:00"
+    },
+    {
+     "kind": "warns",
+     "score": "1-4",
+     "won": false,
+     "opponent": "Viruslmao",
+     "opponent_tier": "LT1",
+     "test_tier": "LT1",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": true,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1586301751445823579",
+     "event_id": 217,
+     "at": "2026-12-26T08:36:49+00:00"
     }
    ],
    "purchases": [
@@ -1851,7 +1987,7 @@
    "total_points": 17,
    "points_record": {
     "wins": 7,
-    "losses": 0
+    "losses": 1
    },
    "warns_record": {
     "wins": 0,
@@ -1976,6 +2112,23 @@
      "link": "https://discord.com/channels/981948043903533176/990386505920954378/1586238447398551705",
      "event_id": 216,
      "at": "2026-12-26T06:30:44+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "1-4",
+     "won": false,
+     "opponent": "DogTM",
+     "opponent_tier": null,
+     "test_tier": "LT1",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1586301751445823579",
+     "event_id": 217,
+     "at": "2026-12-26T08:36:49+00:00"
     }
    ],
    "purchases": []
@@ -2338,7 +2491,7 @@
    "total_points": 0,
    "points_record": {
     "wins": 0,
-    "losses": 2
+    "losses": 3
    },
    "warns_record": {
     "wins": 0,
@@ -2378,6 +2531,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1585525415349325924",
      "event_id": 209,
      "at": "2026-12-24T05:11:58+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "0-4",
+     "won": false,
+     "opponent": "DogTM",
+     "opponent_tier": null,
+     "test_tier": "LT1",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1586301751445823579",
+     "event_id": 217,
+     "at": "2026-12-26T08:36:49+00:00"
     }
    ],
    "purchases": []
@@ -2870,7 +3040,7 @@
    "total_points": 0,
    "points_record": {
     "wins": 0,
-    "losses": 0
+    "losses": 1
    },
    "warns_record": {
     "wins": 0,
@@ -2944,6 +3114,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1581540755338559552",
      "event_id": 160,
      "at": "2026-12-13T05:21:04+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "1-4",
+     "won": false,
+     "opponent": "DogTM",
+     "opponent_tier": null,
+     "test_tier": "LT1",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1586301751445823579",
+     "event_id": 217,
+     "at": "2026-12-26T08:36:49+00:00"
     }
    ],
    "purchases": []
@@ -6666,7 +6853,7 @@
    "retired": false,
    "warns": 0.0,
    "pending_warns": 0.0,
-   "defenses": 0.0,
+   "defenses": 1.0,
    "points": 0,
    "points_spent": 0,
    "total_points": 0,
@@ -6675,10 +6862,28 @@
     "losses": 0
    },
    "warns_record": {
-    "wins": 0,
+    "wins": 1,
     "losses": 0
    },
-   "fights": [],
+   "fights": [
+    {
+     "kind": "warns",
+     "score": "4-1",
+     "won": true,
+     "opponent": "DogTM",
+     "opponent_tier": "HT3",
+     "test_tier": "LT1",
+     "candidate_passed": false,
+     "warns_delta": -1.0,
+     "defenses_delta": 1.0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1586301751445823579",
+     "event_id": 217,
+     "at": "2026-12-26T08:36:49+00:00"
+    }
+   ],
    "purchases": []
   },
   {
@@ -7448,7 +7653,7 @@
    "total_points": 0,
    "points_record": {
     "wins": 0,
-    "losses": 0
+    "losses": 1
    },
    "warns_record": {
     "wins": 1,
@@ -7488,6 +7693,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1576541514652192990",
      "event_id": 58,
      "at": "2026-11-29T11:32:36+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "1-4",
+     "won": false,
+     "opponent": "DogTM",
+     "opponent_tier": null,
+     "test_tier": "LT1",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1586301751445823579",
+     "event_id": 217,
+     "at": "2026-12-26T08:36:49+00:00"
     }
    ],
    "purchases": []
@@ -7854,8 +8076,8 @@
    "uuid": "de9ad780-e34e-488c-9f98-8dbcf4fd03a8",
    "tier": "HT2",
    "retired": false,
-   "warns": 0.0,
-   "pending_warns": 2.0,
+   "warns": 4.0,
+   "pending_warns": 0.0,
    "defenses": 0.0,
    "points": 0,
    "points_spent": 0,
@@ -7866,7 +8088,7 @@
    },
    "warns_record": {
     "wins": 0,
-    "losses": 2
+    "losses": 3
    },
    "fights": [
     {
@@ -7880,7 +8102,7 @@
      "warns_delta": 2.0,
      "defenses_delta": 0,
      "points_delta": 0,
-     "pending": true,
+     "pending": false,
      "own_test": false,
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1585753297057218582",
      "event_id": 211,
@@ -7902,12 +8124,37 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1585753295140421642",
      "event_id": 212,
      "at": "2026-12-24T20:43:22+00:00"
+    },
+    {
+     "kind": "warns",
+     "score": "0-4",
+     "won": false,
+     "opponent": "DogTM",
+     "opponent_tier": "HT3",
+     "test_tier": "LT1",
+     "candidate_passed": false,
+     "warns_delta": 2.0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1586301751445823579",
+     "event_id": 217,
+     "at": "2026-12-26T08:36:49+00:00"
     }
    ],
    "purchases": []
   }
  ],
  "events": [
+  {
+   "id": 217,
+   "kind": "test:fail",
+   "summary": "DogTM · stays HT2",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-26T08:36:49+00:00"
+  },
   {
    "id": 216,
    "kind": "points",
@@ -8379,14 +8626,6 @@
    "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
    "undone": true,
    "at": "2026-12-13T05:18:20+00:00"
-  },
-  {
-   "id": 157,
-   "kind": "test:unretire",
-   "summary": "qelv · unretired at HT3",
-   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
-   "undone": true,
-   "at": "2026-12-13T05:16:24+00:00"
   }
  ]
 }
