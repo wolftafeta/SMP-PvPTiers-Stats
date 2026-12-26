@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T18:46:45+00:00",
+ "generated_at": "2026-12-26T06:31:30+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -1846,11 +1846,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 14,
+   "points": 17,
    "points_spent": 0,
-   "total_points": 14,
+   "total_points": 17,
    "points_record": {
-    "wins": 6,
+    "wins": 7,
     "losses": 0
    },
    "warns_record": {
@@ -1959,6 +1959,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1584845129594962012",
      "event_id": 202,
      "at": "2026-12-22T08:10:14+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-0",
+     "won": true,
+     "opponent": null,
+     "opponent_tier": null,
+     "test_tier": null,
+     "candidate_passed": null,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 3,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/981948043903533176/990386505920954378/1586238447398551705",
+     "event_id": 216,
+     "at": "2026-12-26T06:30:44+00:00"
     }
    ],
    "purchases": []
@@ -7892,6 +7909,14 @@
  ],
  "events": [
   {
+   "id": 216,
+   "kind": "points",
+   "summary": "4-0 W GLuther · +3 pts → 17",
+   "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-26T06:30:44+00:00"
+  },
+  {
    "id": 215,
    "kind": "test:fail",
    "summary": "1banana1 · stays HT3",
@@ -8362,14 +8387,6 @@
    "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
    "undone": true,
    "at": "2026-12-13T05:16:24+00:00"
-  },
-  {
-   "id": 156,
-   "kind": "test:fail",
-   "summary": "rwrss · stays HT3",
-   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-12-13T02:33:42+00:00"
   }
  ]
 }
