@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T13:50:51+00:00",
+ "generated_at": "2026-12-30T14:58:16+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -4126,11 +4126,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 34,
+   "points": 36,
    "points_spent": 0,
-   "total_points": 34,
+   "total_points": 36,
    "points_record": {
-    "wins": 17,
+    "wins": 18,
     "losses": 4
    },
    "warns_record": {
@@ -4494,6 +4494,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1587443779776946229",
      "event_id": 225,
      "at": "2026-12-30T11:54:56+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-2",
+     "won": true,
+     "opponent": null,
+     "opponent_tier": null,
+     "test_tier": null,
+     "candidate_passed": null,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 2,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/981948043903533176/990386505920954378/1587847004455833827",
+     "event_id": 230,
+     "at": "2026-12-30T14:57:30+00:00"
     }
    ],
    "purchases": []
@@ -8493,6 +8510,14 @@
  ],
  "events": [
   {
+   "id": 230,
+   "kind": "points",
+   "summary": "4-2 W merryvinxd · +2 pts → 36",
+   "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-30T14:57:29+00:00"
+  },
+  {
    "id": 229,
    "kind": "test:pass",
    "summary": "l2ner · LT3 → HT3 · bridging to LT2",
@@ -8963,14 +8988,6 @@
    "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
    "undone": false,
    "at": "2026-12-16T07:31:50+00:00"
-  },
-  {
-   "id": 170,
-   "kind": "test:pass",
-   "summary": "qYei · LT3 → HT3",
-   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-12-15T18:20:22+00:00"
   }
  ]
 }
