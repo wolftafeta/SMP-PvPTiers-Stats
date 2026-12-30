@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T11:54:55+00:00",
+ "generated_at": "2026-12-30T11:55:48+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -1381,11 +1381,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 31,
+   "points": 33,
    "points_spent": 0,
-   "total_points": 31,
+   "total_points": 33,
    "points_record": {
-    "wins": 12,
+    "wins": 13,
     "losses": 4
    },
    "warns_record": {
@@ -1664,6 +1664,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1584505595296227483",
      "event_id": 194,
      "at": "2026-12-21T09:39:33+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-2",
+     "won": true,
+     "opponent": null,
+     "opponent_tier": null,
+     "test_tier": null,
+     "candidate_passed": null,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 2,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/981948043903533176/990386505920954378/1587467934543118380",
+     "event_id": 226,
+     "at": "2026-12-30T11:55:01+00:00"
     }
    ],
    "purchases": []
@@ -4063,11 +4080,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 33,
+   "points": 34,
    "points_spent": 0,
-   "total_points": 33,
+   "total_points": 34,
    "points_record": {
-    "wins": 16,
+    "wins": 17,
     "losses": 4
    },
    "warns_record": {
@@ -4414,6 +4431,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1587438640626147363",
      "event_id": 224,
      "at": "2026-12-30T11:54:50+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-3",
+     "won": true,
+     "opponent": "xjvk",
+     "opponent_tier": null,
+     "test_tier": "HT3",
+     "candidate_passed": true,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 1,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1587443779776946229",
+     "event_id": 225,
+     "at": "2026-12-30T11:54:56+00:00"
     }
    ],
    "purchases": []
@@ -5934,8 +5968,8 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 43,
-   "points_spent": 0,
+   "points": 18,
+   "points_spent": 25,
    "total_points": 43,
    "points_record": {
     "wins": 16,
@@ -6219,7 +6253,14 @@
      "at": "2026-12-25T18:45:56+00:00"
     }
    ],
-   "purchases": []
+   "purchases": [
+    {
+     "amount": 25,
+     "item": "only t2s",
+     "at": "2026-12-30T11:55:42+00:00",
+     "event_id": 227
+    }
+   ]
   },
   {
    "ign": "slovzy",
@@ -7833,6 +7874,28 @@
    ]
   },
   {
+   "ign": "xjvk",
+   "uuid": "819c46c0-4e90-4ece-bfd3-87f3235a82e4",
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [],
+   "purchases": []
+  },
+  {
    "ign": "xKartofa",
    "uuid": "c01a1632-f51a-425b-923c-49beb06a2c8f",
    "tier": "HT3",
@@ -8384,6 +8447,30 @@
  ],
  "events": [
   {
+   "id": 227,
+   "kind": "manual:shop",
+   "summary": "SLIZMUSS: only t2s",
+   "actor": "tafetawolf",
+   "undone": false,
+   "at": "2026-12-30T11:55:42+00:00"
+  },
+  {
+   "id": 226,
+   "kind": "points",
+   "summary": "4-2 W euclidw · +2 pts → 33",
+   "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-30T11:55:01+00:00"
+  },
+  {
+   "id": 225,
+   "kind": "test:pass",
+   "summary": "xjvk · LT3 → HT3",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-30T11:54:56+00:00"
+  },
+  {
    "id": 224,
    "kind": "test:pass",
    "summary": "M4AYU · LT3 → HT3",
@@ -8838,30 +8925,6 @@
    "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
    "undone": true,
    "at": "2026-12-15T08:28:22+00:00"
-  },
-  {
-   "id": 167,
-   "kind": "points",
-   "summary": "4-2 W Swalified · +2 pts → 26",
-   "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-12-14T17:34:45+00:00"
-  },
-  {
-   "id": 166,
-   "kind": "test:pass",
-   "summary": "kamil51 · LT3 → HT3",
-   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-12-14T15:30:40+00:00"
-  },
-  {
-   "id": 165,
-   "kind": "test:fail",
-   "summary": "Ebyyy_ · stays HT3",
-   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
-   "undone": true,
-   "at": "2026-12-14T13:19:33+00:00"
   }
  ]
 }
