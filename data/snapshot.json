@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T11:55:48+00:00",
+ "generated_at": "2026-12-30T11:56:55+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -1166,7 +1166,7 @@
   },
   {
    "ign": "Ebyyy",
-   "uuid": null,
+   "uuid": "e6dcc5ed-09b5-4c77-834c-12bba62ab32e",
    "tier": "HT3",
    "retired": false,
    "warns": 0.0,
@@ -2209,8 +2209,8 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 28,
-   "points_spent": 0,
+   "points": 3,
+   "points_spent": 25,
    "total_points": 28,
    "points_record": {
     "wins": 12,
@@ -2443,7 +2443,14 @@
      "at": "2026-12-10T23:50:13+00:00"
     }
    ],
-   "purchases": []
+   "purchases": [
+    {
+     "amount": 25,
+     "item": "t2 only",
+     "at": "2026-12-30T11:56:25+00:00",
+     "event_id": 228
+    }
+   ]
   },
   {
    "ign": "GottesRecht",
@@ -8447,6 +8454,14 @@
  ],
  "events": [
   {
+   "id": 228,
+   "kind": "manual:shop",
+   "summary": "Gnomity: t2 only",
+   "actor": "tafetawolf",
+   "undone": false,
+   "at": "2026-12-30T11:56:25+00:00"
+  },
+  {
    "id": 227,
    "kind": "manual:shop",
    "summary": "SLIZMUSS: only t2s",
@@ -8917,14 +8932,6 @@
    "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
    "undone": false,
    "at": "2026-12-15T10:38:24+00:00"
-  },
-  {
-   "id": 168,
-   "kind": "test:fail",
-   "summary": "Kaizerr · stays HT3",
-   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
-   "undone": true,
-   "at": "2026-12-15T08:28:22+00:00"
   }
  ]
 }
