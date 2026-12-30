@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T14:58:16+00:00",
+ "generated_at": "2026-12-30T17:34:39+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -8150,11 +8150,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 12,
+   "points": 15,
    "points_spent": 15,
-   "total_points": 27,
+   "total_points": 30,
    "points_record": {
-    "wins": 11,
+    "wins": 12,
     "losses": 1
    },
    "warns_record": {
@@ -8365,6 +8365,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1580285067652239413",
      "event_id": 139,
      "at": "2026-12-09T18:08:42+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-1",
+     "won": true,
+     "opponent": null,
+     "opponent_tier": null,
+     "test_tier": null,
+     "candidate_passed": null,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 3,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/981948043903533176/990386505920954378/1587886333651722385",
+     "event_id": 231,
+     "at": "2026-12-30T17:33:52+00:00"
     }
    ],
    "purchases": [
@@ -8509,6 +8526,14 @@
   }
  ],
  "events": [
+  {
+   "id": 231,
+   "kind": "points",
+   "summary": "4-1 W ZO0MING · +3 pts → 15",
+   "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-30T17:33:48+00:00"
+  },
   {
    "id": 230,
    "kind": "points",
@@ -8980,14 +9005,6 @@
    "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
    "undone": false,
    "at": "2026-12-16T17:55:05+00:00"
-  },
-  {
-   "id": 171,
-   "kind": "test:pass",
-   "summary": "5uesy · LT3 → HT3",
-   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-12-16T07:31:50+00:00"
   }
  ]
 }
