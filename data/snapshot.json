@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T08:37:48+00:00",
+ "generated_at": "2026-12-30T11:54:55+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -1217,7 +1217,7 @@
    "total_points": 8,
    "points_record": {
     "wins": 4,
-    "losses": 1
+    "losses": 2
    },
    "warns_record": {
     "wins": 0,
@@ -1308,6 +1308,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1585970105458626600",
      "event_id": 214,
      "at": "2026-12-25T10:39:00+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "2-4",
+     "won": false,
+     "opponent": "3Starzz",
+     "opponent_tier": null,
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1587237869553197120",
+     "event_id": 222,
+     "at": "2026-12-30T11:54:34+00:00"
     }
    ],
    "purchases": []
@@ -1681,11 +1698,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 27,
+   "points": 30,
    "points_spent": 0,
-   "total_points": 27,
+   "total_points": 30,
    "points_record": {
-    "wins": 11,
+    "wins": 12,
     "losses": 0
    },
    "warns_record": {
@@ -1879,6 +1896,23 @@
      "link": "https://discord.com/channels/981948043903533176/990386505920954378/1585740167044534383",
      "event_id": 210,
      "at": "2026-12-24T19:25:57+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-1",
+     "won": true,
+     "opponent": null,
+     "opponent_tier": null,
+     "test_tier": null,
+     "candidate_passed": null,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 3,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/981948043903533176/990386505920954378/1587436036970250443",
+     "event_id": 223,
+     "at": "2026-12-30T11:54:44+00:00"
     }
    ],
    "purchases": []
@@ -1976,7 +2010,7 @@
   },
   {
    "ign": "GLuther",
-   "uuid": null,
+   "uuid": "3ce4e834-4017-4d0f-a39e-f82e1882a412",
    "tier": "HT3",
    "retired": false,
    "warns": 0.0,
@@ -1987,7 +2021,7 @@
    "total_points": 17,
    "points_record": {
     "wins": 7,
-    "losses": 1
+    "losses": 2
    },
    "warns_record": {
     "wins": 0,
@@ -2129,6 +2163,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1586301751445823579",
      "event_id": 217,
      "at": "2026-12-26T08:36:49+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "2-4",
+     "won": false,
+     "opponent": "3Starzz",
+     "opponent_tier": null,
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1587237869553197120",
+     "event_id": 222,
+     "at": "2026-12-30T11:54:34+00:00"
     }
    ],
    "purchases": []
@@ -3633,6 +3684,28 @@
    "purchases": []
   },
   {
+   "ign": "L2_Ace",
+   "uuid": "e1c8f9ff-55d3-4bcb-a749-980f182a934d",
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [],
+   "purchases": []
+  },
+  {
    "ign": "LenelFA",
    "uuid": "14c3d15b-0eef-4b9e-8eb0-1d0edd45cf30",
    "tier": "HT3",
@@ -3864,6 +3937,28 @@
    "purchases": []
   },
   {
+   "ign": "M4AYU",
+   "uuid": "cc1b8582-dbc6-43f1-adea-50018fe2456a",
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [],
+   "purchases": []
+  },
+  {
    "ign": "MATEOXXW",
    "uuid": "0aa4a4be-7ab9-4573-9000-ec3cd31c0876",
    "tier": "HT3",
@@ -3968,12 +4063,12 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 24,
+   "points": 33,
    "points_spent": 0,
-   "total_points": 24,
+   "total_points": 33,
    "points_record": {
-    "wins": 12,
-    "losses": 3
+    "wins": 16,
+    "losses": 4
    },
    "warns_record": {
     "wins": 0,
@@ -4234,8 +4329,115 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1585940481689395302",
      "event_id": 213,
      "at": "2026-12-25T08:41:17+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-0",
+     "won": true,
+     "opponent": "L2_Ace",
+     "opponent_tier": null,
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 3,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1586427833868357722",
+     "event_id": 218,
+     "at": "2026-12-30T11:54:08+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-1",
+     "won": true,
+     "opponent": null,
+     "opponent_tier": null,
+     "test_tier": null,
+     "candidate_passed": null,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 3,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/981948043903533176/990386505920954378/1587000223669157942",
+     "event_id": 219,
+     "at": "2026-12-30T11:54:14+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "1-4",
+     "won": false,
+     "opponent": "MiAowEEn",
+     "opponent_tier": null,
+     "test_tier": "HT3",
+     "candidate_passed": true,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1587058929748279326",
+     "event_id": 220,
+     "at": "2026-12-30T11:54:20+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-2",
+     "won": true,
+     "opponent": null,
+     "opponent_tier": null,
+     "test_tier": null,
+     "candidate_passed": null,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 2,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/981948043903533176/990386505920954378/1587091786453622916",
+     "event_id": 221,
+     "at": "2026-12-30T11:54:25+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-3",
+     "won": true,
+     "opponent": "M4AYU",
+     "opponent_tier": null,
+     "test_tier": "HT3",
+     "candidate_passed": true,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 1,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1587438640626147363",
+     "event_id": 224,
+     "at": "2026-12-30T11:54:50+00:00"
     }
    ],
+   "purchases": []
+  },
+  {
+   "ign": "MiAowEEn",
+   "uuid": "cea33e3e-6b33-4a37-ad61-3e8d58de7425",
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [],
    "purchases": []
   },
   {
@@ -6048,7 +6250,7 @@
    "retired": false,
    "warns": 0.0,
    "pending_warns": 0.0,
-   "defenses": 1.0,
+   "defenses": 2.0,
    "points": 0,
    "points_spent": 0,
    "total_points": 0,
@@ -6057,7 +6259,7 @@
     "losses": 0
    },
    "warns_record": {
-    "wins": 1,
+    "wins": 2,
     "losses": 0
    },
    "fights": [
@@ -6077,6 +6279,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1582313352250531850",
      "event_id": 169,
      "at": "2026-12-15T10:38:24+00:00"
+    },
+    {
+     "kind": "warns",
+     "score": "4-1",
+     "won": true,
+     "opponent": "3Starzz",
+     "opponent_tier": "HT3",
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": -1.0,
+     "defenses_delta": 1.0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1587237869553197120",
+     "event_id": 222,
+     "at": "2026-12-30T11:54:34+00:00"
     }
    ],
    "purchases": []
@@ -6094,7 +6313,7 @@
    "total_points": 3,
    "points_record": {
     "wins": 1,
-    "losses": 0
+    "losses": 1
    },
    "warns_record": {
     "wins": 0,
@@ -6117,6 +6336,23 @@
      "link": "https://discord.com/channels/981948043903533176/990386505920954378/1581003176780370007",
      "event_id": 153,
      "at": "2026-12-11T17:43:42+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "2-4",
+     "won": false,
+     "opponent": "L2_Ace",
+     "opponent_tier": null,
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1586427833868357722",
+     "event_id": 218,
+     "at": "2026-12-30T11:54:08+00:00"
     }
    ],
    "purchases": []
@@ -8148,6 +8384,62 @@
  ],
  "events": [
   {
+   "id": 224,
+   "kind": "test:pass",
+   "summary": "M4AYU · LT3 → HT3",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-30T11:54:50+00:00"
+  },
+  {
+   "id": 223,
+   "kind": "points",
+   "summary": "4-1 W FestiveClown · +3 pts → 30",
+   "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-30T11:54:44+00:00"
+  },
+  {
+   "id": 222,
+   "kind": "test:fail",
+   "summary": "3Starzz · stays HT3",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-30T11:54:32+00:00"
+  },
+  {
+   "id": 221,
+   "kind": "points",
+   "summary": "4-2 W merryvinxd · +2 pts → 32",
+   "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-30T11:54:25+00:00"
+  },
+  {
+   "id": 220,
+   "kind": "test:pass",
+   "summary": "MiAowEEn · LT3 → HT3 · bridging to LT2",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-30T11:54:20+00:00"
+  },
+  {
+   "id": 219,
+   "kind": "points",
+   "summary": "4-1 W merryvinxd · +3 pts → 30",
+   "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-30T11:54:14+00:00"
+  },
+  {
+   "id": 218,
+   "kind": "test:fail",
+   "summary": "L2_Ace · stays HT3",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-30T11:54:08+00:00"
+  },
+  {
    "id": 217,
    "kind": "test:fail",
    "summary": "DogTM · stays HT2",
@@ -8570,62 +8862,6 @@
    "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
    "undone": true,
    "at": "2026-12-14T13:19:33+00:00"
-  },
-  {
-   "id": 164,
-   "kind": "test:pass",
-   "summary": "vincenterviet · LT3 → HT3 · bridging to LT2",
-   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-12-14T03:18:36+00:00"
-  },
-  {
-   "id": 163,
-   "kind": "test:fail",
-   "summary": "Error455 · stays HT3",
-   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-12-13T20:37:52+00:00"
-  },
-  {
-   "id": 162,
-   "kind": "test:fail",
-   "summary": "wonexxY · stays HT3",
-   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-12-13T16:46:31+00:00"
-  },
-  {
-   "id": 161,
-   "kind": "test:demote",
-   "summary": "Jocler · LT2 → HT3 · warns/defenses reset",
-   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-12-13T15:46:28+00:00"
-  },
-  {
-   "id": 160,
-   "kind": "test:pass",
-   "summary": "BluKord · HT3 → LT2 · warns/defenses reset",
-   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-12-13T05:21:04+00:00"
-  },
-  {
-   "id": 159,
-   "kind": "test:unretire",
-   "summary": "qelv · unretired at HT3",
-   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-12-13T05:20:09+00:00"
-  },
-  {
-   "id": 158,
-   "kind": "test:pass",
-   "summary": "BluKord · HT3 → LT2 · warns/defenses reset",
-   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
-   "undone": true,
-   "at": "2026-12-13T05:18:20+00:00"
   }
  ]
 }
