@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T04:43:10+00:00",
+ "generated_at": "2026-12-31T10:37:06+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -1732,11 +1732,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 30,
+   "points": 33,
    "points_spent": 0,
-   "total_points": 30,
+   "total_points": 33,
    "points_record": {
-    "wins": 12,
+    "wins": 13,
     "losses": 0
    },
    "warns_record": {
@@ -1947,6 +1947,23 @@
      "link": "https://discord.com/channels/981948043903533176/990386505920954378/1587436036970250443",
      "event_id": 223,
      "at": "2026-12-30T11:54:44+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-1",
+     "won": true,
+     "opponent": null,
+     "opponent_tier": null,
+     "test_tier": null,
+     "candidate_passed": null,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 3,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/981948043903533176/990386505920954378/1588143524652654756",
+     "event_id": 235,
+     "at": "2026-12-31T10:36:18+00:00"
     }
    ],
    "purchases": []
@@ -8544,6 +8561,14 @@
  ],
  "events": [
   {
+   "id": 235,
+   "kind": "points",
+   "summary": "4-1 W FestiveClown · +3 pts → 33",
+   "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2026-12-31T10:36:17+00:00"
+  },
+  {
    "id": 234,
    "kind": "points",
    "summary": "4-1 W GLuther · +3 pts → 20",
@@ -9014,14 +9039,6 @@
    "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
    "undone": false,
    "at": "2026-12-17T09:52:51+00:00"
-  },
-  {
-   "id": 175,
-   "kind": "test:fail",
-   "summary": "Ebyyy_ · stays HT3",
-   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-12-17T09:52:42+00:00"
   }
  ]
 }
