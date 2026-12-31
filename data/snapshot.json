@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T14:20:45+00:00",
+ "generated_at": "2026-12-31T15:43:08+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -6560,8 +6560,8 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 0.0,
-   "points": 27,
-   "points_spent": 0,
+   "points": 2,
+   "points_spent": 25,
    "total_points": 27,
    "points_record": {
     "wins": 10,
@@ -6760,7 +6760,14 @@
      "at": "2026-12-22T14:00:28+00:00"
     }
    ],
-   "purchases": []
+   "purchases": [
+    {
+     "amount": 25,
+     "item": "lt2 only",
+     "at": "2026-12-31T15:40:49+00:00",
+     "event_id": 237
+    }
+   ]
   },
   {
    "ign": "swingleft",
@@ -8578,6 +8585,14 @@
  ],
  "events": [
   {
+   "id": 237,
+   "kind": "manual:shop",
+   "summary": "Swalified: lt2 only",
+   "actor": "tafetawolf",
+   "undone": false,
+   "at": "2026-12-31T15:40:49+00:00"
+  },
+  {
    "id": 236,
    "kind": "points",
    "summary": "4-0 W oSilasghg · +3 pts → 70",
@@ -9048,14 +9063,6 @@
    "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
    "undone": false,
    "at": "2026-12-17T10:22:36+00:00"
-  },
-  {
-   "id": 177,
-   "kind": "test:fail",
-   "summary": "yqvk · stays HT3",
-   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-12-17T09:54:28+00:00"
   }
  ]
 }
