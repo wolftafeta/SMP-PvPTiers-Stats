@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T08:43:22+00:00",
+ "generated_at": "2027-01-01T10:12:58+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -4716,11 +4716,11 @@
    "warns": 0.0,
    "pending_warns": 0.0,
    "defenses": 2.0,
-   "points": 70,
+   "points": 73,
    "points_spent": 0,
-   "total_points": 70,
+   "total_points": 73,
    "points_record": {
-    "wins": 25,
+    "wins": 26,
     "losses": 1
    },
    "warns_record": {
@@ -5186,6 +5186,23 @@
      "link": "https://discord.com/channels/981948043903533176/990386505920954378/1588199896060788867",
      "event_id": 236,
      "at": "2026-12-31T14:19:58+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "4-1",
+     "won": true,
+     "opponent": null,
+     "opponent_tier": null,
+     "test_tier": null,
+     "candidate_passed": null,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 3,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/981948043903533176/990386505920954378/1588499899001872527",
+     "event_id": 239,
+     "at": "2027-01-01T10:12:12+00:00"
     }
    ],
    "purchases": []
@@ -8602,6 +8619,14 @@
  ],
  "events": [
   {
+   "id": 239,
+   "kind": "points",
+   "summary": "4-1 W oSilasghg · +3 pts → 73",
+   "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2027-01-01T10:12:11+00:00"
+  },
+  {
    "id": 238,
    "kind": "points",
    "summary": "4-2 W FestiveClown · +2 pts → 35",
@@ -9072,14 +9097,6 @@
    "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
    "undone": false,
    "at": "2026-12-17T20:16:10+00:00"
-  },
-  {
-   "id": 179,
-   "kind": "points",
-   "summary": "4-1 W Raxify · +3 pts → 6",
-   "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-12-17T17:10:58+00:00"
   }
  ]
 }
