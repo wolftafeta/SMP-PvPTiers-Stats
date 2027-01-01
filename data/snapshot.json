@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T10:14:31+00:00",
+ "generated_at": "2027-01-01T11:04:41+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -346,6 +346,63 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1586301751445823579",
      "event_id": 217,
      "at": "2026-12-26T08:36:49+00:00"
+    }
+   ],
+   "purchases": []
+  },
+  {
+   "ign": "AgusixMoser",
+   "uuid": "68c99c91-b4a3-474d-8116-81d4bbbd886f",
+   "tier": "LT2",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 1.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "warns_record": {
+    "wins": 1,
+    "losses": 1
+   },
+   "fights": [
+    {
+     "kind": "warns",
+     "score": "2-4",
+     "won": false,
+     "opponent": "DogTM",
+     "opponent_tier": "LT2",
+     "test_tier": "HT2",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": true,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577770204627476561",
+     "event_id": 89,
+     "at": "2026-12-02T20:06:45+00:00"
+    },
+    {
+     "kind": "warns",
+     "score": "4-0",
+     "won": true,
+     "opponent": "LenelFA",
+     "opponent_tier": "HT3",
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": -1.0,
+     "defenses_delta": 1.0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1588513083306016820",
+     "event_id": 241,
+     "at": "2027-01-01T11:03:53+00:00"
     }
    ],
    "purchases": []
@@ -4589,46 +4646,6 @@
    "purchases": []
   },
   {
-   "ign": "MilanesaCyborg",
-   "uuid": "68c99c91-b4a3-474d-8116-81d4bbbd886f",
-   "tier": "LT2",
-   "retired": false,
-   "warns": 0.0,
-   "pending_warns": 0.0,
-   "defenses": 0.0,
-   "points": 0,
-   "points_spent": 0,
-   "total_points": 0,
-   "points_record": {
-    "wins": 0,
-    "losses": 0
-   },
-   "warns_record": {
-    "wins": 0,
-    "losses": 1
-   },
-   "fights": [
-    {
-     "kind": "warns",
-     "score": "2-4",
-     "won": false,
-     "opponent": "DogTM",
-     "opponent_tier": "LT2",
-     "test_tier": "HT2",
-     "candidate_passed": false,
-     "warns_delta": 0,
-     "defenses_delta": 0,
-     "points_delta": 0,
-     "pending": false,
-     "own_test": true,
-     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1577770204627476561",
-     "event_id": 89,
-     "at": "2026-12-02T20:06:45+00:00"
-    }
-   ],
-   "purchases": []
-  },
-  {
    "ign": "Mohitsamanaat",
    "uuid": null,
    "tier": "LT2",
@@ -5244,6 +5261,46 @@
     "losses": 0
    },
    "fights": [],
+   "purchases": []
+  },
+  {
+   "ign": "Pepalux",
+   "uuid": "5ed3d08f-0dea-4676-99b3-a2d1e38cfa88",
+   "tier": "HT3",
+   "retired": false,
+   "warns": 0.0,
+   "pending_warns": 0.0,
+   "defenses": 0.0,
+   "points": 0,
+   "points_spent": 0,
+   "total_points": 0,
+   "points_record": {
+    "wins": 0,
+    "losses": 1
+   },
+   "warns_record": {
+    "wins": 0,
+    "losses": 0
+   },
+   "fights": [
+    {
+     "kind": "points",
+     "score": "0-4",
+     "won": false,
+     "opponent": "LenelFA",
+     "opponent_tier": null,
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1588513083306016820",
+     "event_id": 241,
+     "at": "2027-01-01T11:03:53+00:00"
+    }
+   ],
    "purchases": []
   },
   {
@@ -6076,7 +6133,7 @@
    "total_points": 0,
    "points_record": {
     "wins": 0,
-    "losses": 1
+    "losses": 2
    },
    "warns_record": {
     "wins": 0,
@@ -6099,6 +6156,23 @@
      "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1583066878274961409",
      "event_id": 178,
      "at": "2026-12-17T10:22:37+00:00"
+    },
+    {
+     "kind": "points",
+     "score": "0-4",
+     "won": false,
+     "opponent": "LenelFA",
+     "opponent_tier": null,
+     "test_tier": "LT2",
+     "candidate_passed": false,
+     "warns_delta": 0,
+     "defenses_delta": 0,
+     "points_delta": 0,
+     "pending": false,
+     "own_test": false,
+     "link": "https://discord.com/channels/1406384519539462244/1576229599405277316/1588513083306016820",
+     "event_id": 241,
+     "at": "2027-01-01T11:03:53+00:00"
     }
    ],
    "purchases": []
@@ -8636,6 +8710,14 @@
  ],
  "events": [
   {
+   "id": 241,
+   "kind": "test:fail",
+   "summary": "LenelFA · stays HT3",
+   "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
+   "undone": false,
+   "at": "2027-01-01T11:03:53+00:00"
+  },
+  {
    "id": 240,
    "kind": "points",
    "summary": "4-0 W oSilasghg · +3 pts → 76",
@@ -9106,14 +9188,6 @@
    "actor": "[1.21+] SMP PvP Community #🏆┃high-results#0000 via #🏆┃high-results",
    "undone": false,
    "at": "2026-12-18T06:06:32+00:00"
-  },
-  {
-   "id": 181,
-   "kind": "points",
-   "summary": "4-0 W FestiveClown · +3 pts → 11",
-   "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-12-17T20:16:17+00:00"
   }
  ]
 }
