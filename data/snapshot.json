@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T04:27:22+00:00",
+ "generated_at": "2027-01-02T04:28:52+00:00",
  "brand": "PvPTiers SMP",
  "rules": {
   "demotion_warns": 3.0,
@@ -6518,8 +6518,8 @@
      "pending": false,
      "own_test": false,
      "link": "https://discord.com/channels/981948043903533176/990386505920954378/1588775303206141953",
-     "event_id": 243,
-     "at": "2027-01-02T04:26:36+00:00"
+     "event_id": 244,
+     "at": "2027-01-02T04:28:04+00:00"
     }
    ],
    "purchases": []
@@ -8522,11 +8522,19 @@
  ],
  "events": [
   {
-   "id": 243,
+   "id": 244,
    "kind": "points",
    "summary": "4-0 W supakrishboi · +3 pts → 3",
    "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
    "undone": false,
+   "at": "2027-01-02T04:28:04+00:00"
+  },
+  {
+   "id": 243,
+   "kind": "points",
+   "summary": "4-0 W supakrishboi · +3 pts → 3",
+   "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
+   "undone": true,
    "at": "2027-01-02T04:26:36+00:00"
   },
   {
@@ -8992,14 +9000,6 @@
    "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
    "undone": false,
    "at": "2026-12-18T21:48:34+00:00"
-  },
-  {
-   "id": 184,
-   "kind": "points",
-   "summary": "4-1 W Raxify · +3 pts → 12",
-   "actor": "[1.21+] SMP PvP Community #⚔┃ht3-plus-fights-logs#0000 via #🏆┃high-results",
-   "undone": false,
-   "at": "2026-12-18T20:38:39+00:00"
   }
  ]
 }
